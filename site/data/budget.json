@@ -1,13 +1,13 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-11-28T08:50Z",
+ "read_at": "2026-11-28T12:51Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 80,
-  "left": 9920
+  "used": 120,
+  "left": 9880
  },
  "download_credits": {
   "left": 60
@@ -222,6 +222,12 @@
   {
    "when": "2026-11-28T08:48Z",
    "what": "Block 15: Mozambican marrabenta and 1980s Chicago acid house, each sung and instrumental; 4 generations, a best take on style in each, no retry. The counter fell by exactly 40",
+   "song_credits": 40,
+   "asked_by": "Dinis: four songs every four hours, budget no object"
+  },
+  {
+   "when": "2026-11-28T12:49Z",
+   "what": "Block 16: Brazilian frevo and Rio funk carioca, each sung and instrumental; 4 generations, a best take on style in each, no retry. The counter fell by exactly 40",
    "song_credits": 40,
    "asked_by": "Dinis: four songs every four hours, budget no object"
   }

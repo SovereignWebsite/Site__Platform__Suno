@@ -23,8 +23,305 @@
   }
  ],
  "source": "Read from the team's Suno library through Suno's MCP connection by suno.b@SovereignWebsite.dinis, 23 November 2026. Takes are paired by the generation they came from (same creation time). Version labels are short descriptions of each prompt.",
- "updated": "2026-11-28T09:00Z",
+ "updated": "2026-11-28T13:00Z",
  "songs": [
+  {
+   "slug": "not-chicago",
+   "title": "Not Chicago",
+   "about": "Block 16, style 1: a Brazilian frevo on block 15's acid house instrumental that came back as modern hard dance, and its instrumental.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "blocks",
+   "brief": {
+    "asked_by": "Dinis Cruz, 26 November 2026, in suno.b's session (block 16 of the four-hourly blocks, the 12:47 UTC wake on 28 November)",
+    "words": "write a lyric, kind of a funny one and witty lyric about the work that has happened since or in the last 24 hours ... for each style, always do one with the lyrics and one instrumental. So basically, do 4 songs per block of 4 hours.",
+    "thinking": [
+     "Block 15: the 1980s Chicago acid house instrumental's take A came back as polished modern hard dance (2 of 5); take B was on style and is the one published. 'Nineteen eighty-five' in the lyric stands for the 1980s asked for; no year was named in the prompt.",
+     "Frevo: Recife carnival brass, Lusophone."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-11-28T12:49Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Brazilian frevo from Recife, very fast carnival march, blazing brass section with trumpets, trombones and saxophones in rapid runs, snare drum and surdo driving the beat, cheerful male lead vocal, crowd answers in the chorus, street carnival energy, 150 bpm",
+      "negative_style": "electronic, synth, trap, rap, autotune, rock guitar, slow, ballad, modern pop production",
+      "vocal_gender": "male",
+      "controls": "style influence 0.85"
+     },
+     "style": "Brazilian frevo, 150 bpm",
+     "takes": [
+      {
+       "id": "baa257b2-76d2-432b-8fd2-2c572feb8785",
+       "duration_s": 49,
+       "suno_title": "Not Chicago",
+       "cover": "https://cdn2.suno.ai/image_baa257b2-76d2-432b-8fd2-2c572feb8785.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 149,
+        "key": "C major",
+        "lead": [
+         "male lead",
+         "group call and response"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 4,
+        "energy": 5,
+        "mix_clean": 4,
+        "vocals": true,
+        "stops": [],
+        "sections": [],
+        "summary": "Fast frevo march with brass; complete to the Hey, then a short brass flourish.",
+        "complete_song": true
+       }
+      },
+      {
+       "id": "dbf476e0-9398-4268-8135-ee1289d6faea",
+       "duration_s": 50,
+       "suno_title": "Not Chicago",
+       "cover": "https://cdn2.suno.ai/image_dbf476e0-9398-4268-8135-ee1289d6faea.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 150,
+        "key": "A# major",
+        "lead": [
+         "male lead",
+         "crowd responses"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 4,
+        "energy": 5,
+        "mix_clean": 5,
+        "vocals": true,
+        "stops": [],
+        "sections": [],
+        "summary": "Frevo carnival march, male lead and chorus; reaches the final Hey.",
+        "complete_song": true
+       }
+      }
+     ],
+     "best": "dbf476e0-9398-4268-8135-ee1289d6faea",
+     "result": "Both takes complete and on style; take B has the cleaner mix (19 against 18). Take B published; take A private. Both are short, about 50 seconds."
+    },
+    {
+     "n": 2,
+     "made": "2026-11-28T12:49Z",
+     "label": "Instrumental",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, instrumental",
+      "style": "Brazilian frevo instrumental from Recife, very fast carnival march, blazing brass section carries the melody with trumpets, trombones and saxophones in rapid runs, snare drum and surdo driving the beat, street carnival energy, clean recording, 150 bpm",
+      "negative_style": "vocals, singing, humming, choir, shouts, electronic, synth, rock guitar, slow, modern production",
+      "controls": "style influence 0.9, variety 0"
+     },
+     "style": "Brazilian frevo, instrumental, 150 bpm",
+     "takes": [
+      {
+       "id": "9f6cc9c7-0bd7-4c04-8f91-7ab996e479fb",
+       "duration_s": 98,
+       "suno_title": "Not Chicago (instrumental)",
+       "cover": "https://cdn2.suno.ai/image_9f6cc9c7-0bd7-4c04-8f91-7ab996e479fb.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 150,
+        "key": "F major",
+        "lead": [
+         "brass",
+         "reeds"
+        ],
+        "style_match": 5,
+        "melody_strength": 5,
+        "energy": 5,
+        "mix_clean": 5,
+        "vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "Frevo instrumental with a brass and reed melody; no voices."
+       }
+      },
+      {
+       "id": "0657c259-f5f4-4e64-b216-efcbca771bc1",
+       "duration_s": 96,
+       "suno_title": "Not Chicago (instrumental)",
+       "cover": "https://cdn2.suno.ai/image_0657c259-f5f4-4e64-b216-efcbca771bc1.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 153,
+        "key": "F major",
+        "lead": [
+         "brass"
+        ],
+        "style_match": 5,
+        "melody_strength": 5,
+        "energy": 5,
+        "mix_clean": 5,
+        "vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "Frevo instrumental, continuous brass melody; no voices."
+       }
+      }
+     ],
+     "best": "9f6cc9c7-0bd7-4c04-8f91-7ab996e479fb",
+     "result": "Both 5 of 5 on every count; a tie, so take A. Take A published; take B private."
+    }
+   ]
+  },
+  {
+   "slug": "twenty-back-in",
+   "title": "Twenty Back In",
+   "about": "Block 16, style 2: Rio funk carioca on the playlist rebuild that doubles as the trash check (every song went back in), and its instrumental.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "blocks",
+   "brief": {
+    "asked_by": "Dinis Cruz, 26 November 2026, in suno.b's session (block 16 of the four-hourly blocks, the 12:47 UTC wake on 28 November)",
+    "words": "write a lyric, kind of a funny one and witty lyric about the work that has happened since or in the last 24 hours ... for each style, always do one with the lyrics and one instrumental. So basically, do 4 songs per block of 4 hours.",
+    "thinking": [
+     "Each wake removes the twenty playlist songs and adds back the newest twenty; Suno refuses a trashed song, so a clean add is also the trash check. At block 15 all twenty went back in, none refused.",
+     "Funk carioca: Rio's electronic baile sound, Lusophone and electronic."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-11-28T12:49Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Rio de Janeiro funk carioca, booming tamborzão drum machine beat, heavy 808 bass, chopped percussion, energetic chanted male MC lead vocal, crowd shouts answering, baile party energy, 130 bpm",
+      "negative_style": "acoustic, folk, rock guitar, orchestral, ballad, slow, lo-fi, female lead",
+      "vocal_gender": "male",
+      "controls": "style influence 0.85"
+     },
+     "style": "Rio funk carioca, 130 bpm",
+     "takes": [
+      {
+       "id": "55938833-789f-461f-9671-3eb1521ff9cf",
+       "duration_s": 56,
+       "suno_title": "Twenty Back In",
+       "cover": "https://cdn2.suno.ai/image_55938833-789f-461f-9671-3eb1521ff9cf.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 130,
+        "key": "G minor",
+        "lead": [
+         "male MC"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 5,
+        "energy": 5,
+        "mix_clean": 5,
+        "vocals": true,
+        "stops": [],
+        "sections": [],
+        "summary": "Funk carioca, clear chanted male MC; the vocal stops mid-line and the track ends abruptly.",
+        "complete_song": false
+       }
+      },
+      {
+       "id": "db3762f8-36b2-4ad9-83bd-4c9f859457d3",
+       "duration_s": 67,
+       "suno_title": "Twenty Back In",
+       "cover": "https://cdn2.suno.ai/image_db3762f8-36b2-4ad9-83bd-4c9f859457d3.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 131,
+        "key": "A minor",
+        "lead": [
+         "male MC"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 4,
+        "energy": 5,
+        "mix_clean": 5,
+        "vocals": true,
+        "stops": [],
+        "sections": [],
+        "summary": "Funk carioca; long instrumental breaks, ends abruptly after an isolated Hey.",
+        "complete_song": false
+       }
+      }
+     ],
+     "best": "55938833-789f-461f-9671-3eb1521ff9cf",
+     "result": "Both takes on style with a male MC, but neither finishes the lyric. Take A scores higher. Take A published; take B private."
+    },
+    {
+     "n": 2,
+     "made": "2026-11-28T12:49Z",
+     "label": "Instrumental",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, instrumental",
+      "style": "Rio de Janeiro funk carioca instrumental, booming tamborzão drum machine beat, heavy 808 bass, chopped percussion, catchy synth lead carries the hook, baile party energy, 130 bpm",
+      "negative_style": "vocals, singing, humming, MC, rap, chants, vocal chops, shouts, acoustic, rock guitar, orchestral, lo-fi",
+      "controls": "style influence 0.9, variety 0"
+     },
+     "style": "Rio funk carioca, instrumental, 130 bpm",
+     "takes": [
+      {
+       "id": "87f40aa3-88ef-4d29-aefc-93e917bbce25",
+       "duration_s": 121,
+       "suno_title": "Twenty Back In (instrumental)",
+       "cover": "https://cdn2.suno.ai/image_87f40aa3-88ef-4d29-aefc-93e917bbce25.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 131,
+        "key": "G minor",
+        "lead": [
+         "synth hook",
+         "tamborzão percussion",
+         "808 bass"
+        ],
+        "style_match": 5,
+        "melody_strength": 4.5,
+        "energy": 4.8,
+        "mix_clean": 4.6,
+        "vocals": true,
+        "stops": [],
+        "sections": [],
+        "summary": "Funk carioca with a synth hook and heavy 808; hype chants and vocal chops audible."
+       }
+      },
+      {
+       "id": "70ff32bc-5318-4a95-8f75-0cfff7e07515",
+       "duration_s": 121,
+       "suno_title": "Twenty Back In (instrumental)",
+       "cover": "https://cdn2.suno.ai/image_70ff32bc-5318-4a95-8f75-0cfff7e07515.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 131,
+        "key": "G minor",
+        "lead": [
+         "synth lead hook"
+        ],
+        "style_match": 1,
+        "melody_strength": 4,
+        "energy": 5,
+        "mix_clean": 4,
+        "vocals": true,
+        "stops": [],
+        "sections": [],
+        "summary": "Four-on-the-floor global dance, not funk carioca; shouts and a female vocal sample."
+       }
+      }
+     ],
+     "best": "87f40aa3-88ef-4d29-aefc-93e917bbce25",
+     "result": "Take A on style (5 of 5) with chants and vocal chops, as funk carioca usually has; take B missed the style (1 of 5). Take A published; take B private."
+    }
+   ]
+  },
   {
    "slug": "a-man-at-last",
    "title": "A Man at Last",
