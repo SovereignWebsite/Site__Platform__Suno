@@ -23,8 +23,356 @@
   }
  ],
  "source": "Read from the team's Suno library through Suno's MCP connection by suno.b@SovereignWebsite.dinis, 23 November 2026. Takes are paired by the generation they came from (same creation time). Version labels are short descriptions of each prompt.",
- "updated": "2026-11-28T13:00Z",
+ "updated": "2026-11-28T17:00Z",
  "songs": [
+  {
+   "slug": "the-band-gets-to-the-end",
+   "title": "The Band Gets to the End",
+   "about": "Block 17, style 1: late 1960s Brazilian Tropicália testing the learning that band styles with a sung lead finish the lyric, and its instrumental.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "blocks",
+   "brief": {
+    "asked_by": "Dinis Cruz, 26 November 2026, in suno.b's session (block 17 of the four-hourly blocks, the 16:47 UTC wake on 28 November)",
+    "words": "write a lyric, kind of a funny one and witty lyric about the work that has happened since or in the last 24 hours ... for each style, always do one with the lyrics and one instrumental. So basically, do 4 songs per block of 4 hours.",
+    "thinking": [
+     "Learning from blocks 12 to 16: chanted electronic styles (kuduro, UK garage, acid house, funk carioca) lost the end of the lyric in most takes; band styles with a sung lead (semba, marrabenta, frevo, funaná) finished.",
+     "Tropicália: a Brazilian band with a sung lead, to test it."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-11-28T16:48Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "late 1960s Brazilian Tropicália, psychedelic samba-rock band, fuzzy electric guitar, warm acoustic guitar, hand percussion, playful orchestral strings and horns, warm male lead vocal, group harmonies in the chorus, sunny and experimental, clean vintage recording, 116 bpm",
+      "negative_style": "trap, rap, autotune, EDM, synth, heavy metal, modern pop production, slow ballad",
+      "vocal_gender": "male",
+      "controls": "style influence 0.85"
+     },
+     "style": "late 1960s Tropicália, 116 bpm",
+     "takes": [
+      {
+       "id": "dd6e68fc-0f94-420c-b716-94334dd5a468",
+       "duration_s": 96,
+       "suno_title": "The Band Gets to the End",
+       "cover": "https://cdn2.suno.ai/image_dd6e68fc-0f94-420c-b716-94334dd5a468.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 116,
+        "key": "G major",
+        "lead": [
+         "male spoken-recited lead",
+         "group harmonies"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 4,
+        "energy": 4,
+        "mix_clean": 3,
+        "vocals": true,
+        "stops": [],
+        "sections": [],
+        "summary": "Tropicália palette, male lead; all lines sung, then an abrupt cut after the final Hey.",
+        "complete_song": false
+       }
+      },
+      {
+       "id": "e6cb5482-b8c1-4a98-9a89-ebd4cbcce168",
+       "duration_s": 103,
+       "suno_title": "The Band Gets to the End",
+       "cover": "https://cdn2.suno.ai/image_e6cb5482-b8c1-4a98-9a89-ebd4cbcce168.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 120,
+        "key": "C major",
+        "lead": [
+         "male and female leads"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 5,
+        "energy": 4,
+        "mix_clean": 4,
+        "vocals": true,
+        "stops": [],
+        "sections": [],
+        "summary": "Tropicália, clear words, shared male and female lead; ends cleanly on a group Hey.",
+        "complete_song": true
+       }
+      }
+     ],
+     "best": "e6cb5482-b8c1-4a98-9a89-ebd4cbcce168",
+     "result": "Take B is complete and scores higher (18), though the lead is shared with a female voice despite vocal_gender male. Take A cut off. Take B published; take A private."
+    },
+    {
+     "n": 2,
+     "made": "2026-11-28T16:48Z",
+     "label": "Instrumental",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, instrumental",
+      "style": "late 1960s Brazilian Tropicália instrumental, psychedelic samba-rock band, fuzzy electric guitar carries the melody, warm acoustic guitar, hand percussion, playful orchestral strings and horns, sunny and experimental, clean vintage recording, 116 bpm",
+      "negative_style": "vocals, singing, humming, choir, shouts, trap, EDM, synth, heavy metal, modern production",
+      "controls": "style influence 0.9, variety 0"
+     },
+     "style": "late 1960s Tropicália, instrumental, 116 bpm",
+     "takes": [
+      {
+       "id": "0d965d66-7068-4316-a657-8035d93cc402",
+       "duration_s": 67,
+       "suno_title": "The Band Gets to the End (instrumental)",
+       "cover": "https://cdn2.suno.ai/image_0d965d66-7068-4316-a657-8035d93cc402.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 115,
+        "key": "C major",
+        "lead": [
+         "combo organ",
+         "electric keys",
+         "brass accents"
+        ],
+        "style_match": 4.7,
+        "melody_strength": 4.5,
+        "energy": 4.6,
+        "mix_clean": 4.8,
+        "vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "Vintage Brazilian samba-funk and Tropicália feel with an organ lead, not the fuzzy guitar; no voices."
+       }
+      },
+      {
+       "id": "09f90a3b-b94a-4232-85cd-edc89c689e3d",
+       "duration_s": 149,
+       "suno_title": "The Band Gets to the End (instrumental)",
+       "cover": "https://cdn2.suno.ai/image_09f90a3b-b94a-4232-85cd-edc89c689e3d.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 118,
+        "key": "G major",
+        "lead": [
+         "accordion"
+        ],
+        "style_match": 0,
+        "melody_strength": 5,
+        "energy": 4,
+        "mix_clean": 1,
+        "vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "An old-style Italian folk dance with accordion, crackly and lo-fi; not Tropicália."
+       }
+      }
+     ],
+     "best": "0d965d66-7068-4316-a657-8035d93cc402",
+     "result": "Take A on style with an organ lead; take B missed completely (0 of 5). Take A published; take B private."
+    }
+   ]
+  },
+  {
+   "slug": "sixty-untouched",
+   "title": "Sixty Untouched",
+   "about": "Block 17, style 2: Bahia samba-reggae on the 60 Premier downloads that wait, unspent, for Dinis's word, and its instrumental.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "blocks",
+   "brief": {
+    "asked_by": "Dinis Cruz, 26 November 2026, in suno.b's session (block 17 of the four-hourly blocks, the 16:47 UTC wake on 28 November)",
+    "words": "write a lyric, kind of a funny one and witty lyric about the work that has happened since or in the last 24 hours ... for each style, always do one with the lyrics and one instrumental. So basically, do 4 songs per block of 4 hours.",
+    "thinking": [
+     "Since the move to Premier (about 01:51 UTC, 28 November) the account shows 60 download credits, none spent; wakes never spend downloads, and suno.b downloads only at Dinis's word in its own session. 9,880 song credits before this block; 40 a block.",
+     "Samba-reggae: Salvador's drum corps with a sung lead. The first try was refused because 'skank' is also an artist's name; made again with 'offbeat guitar chops'."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-11-28T16:48Z",
+     "label": "With the lyric, refused",
+     "model": "v6",
+     "credits": 0,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Bahia samba-reggae from Salvador, thunderous surdo drum corps and snare, reggae-swung groove, electric guitar skank, bass, powerful warm male lead vocal, group answers in the chorus, street parade energy, clean recording, 100 bpm",
+      "negative_style": "trap, rap, autotune, EDM, synth, rock, heavy metal, slow ballad, modern pop production",
+      "vocal_gender": "male",
+      "controls": "style influence 0.85"
+     },
+     "style": "Bahia samba-reggae, 100 bpm",
+     "takes": [],
+     "refused": {
+      "ids": [
+       "091bcd14-13f1-451a-ac22-3d1d2e307831",
+       "3dbe7d91-bf9d-465c-9008-300cefd5419c"
+      ],
+      "error": "Suno refused it: 'Your tags contain artist name skank - we don't reference specific artists on Suno'. No credits charged (the counter fell by 40 for the block's four generations that ran)."
+     },
+     "best": null,
+     "result": "Refused by Suno before generation; made again (version 3)."
+    },
+    {
+     "n": 2,
+     "made": "2026-11-28T16:48Z",
+     "label": "Instrumental, refused",
+     "model": "v6",
+     "credits": 0,
+     "prompt": {
+      "mode": "custom, instrumental",
+      "style": "Bahia samba-reggae instrumental from Salvador, thunderous surdo drum corps and snare, reggae-swung groove, electric guitar carries the melody over the skank, bass, brass stabs, street parade energy, clean recording, 100 bpm",
+      "negative_style": "vocals, singing, humming, choir, shouts, chants, trap, EDM, synth, heavy metal, modern production",
+      "controls": "style influence 0.9, variety 0"
+     },
+     "style": "Bahia samba-reggae, instrumental, 100 bpm",
+     "takes": [],
+     "refused": {
+      "ids": [
+       "6cc68460-0af7-4c77-af64-116ab6366c40",
+       "4634f413-5514-472c-b3d7-d7d308a5a7fa"
+      ],
+      "error": "Suno refused it: 'Your tags contain artist name skank - we don't reference specific artists on Suno'. No credits charged (the counter fell by 40 for the block's four generations that ran)."
+     },
+     "best": null,
+     "result": "Refused by Suno before generation; made again (version 4)."
+    },
+    {
+     "n": 3,
+     "made": "2026-11-28T16:49Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Bahia samba-reggae from Salvador, thunderous surdo drum corps and snare, reggae-swung groove, offbeat electric guitar chops, bass, powerful warm male lead vocal, group answers in the chorus, street parade energy, clean recording, 100 bpm",
+      "negative_style": "trap, rap, autotune, EDM, synth, rock, heavy metal, slow ballad, modern pop production",
+      "vocal_gender": "male",
+      "controls": "style influence 0.85"
+     },
+     "style": "Bahia samba-reggae, 100 bpm",
+     "takes": [
+      {
+       "id": "eb870586-312e-4b0a-8b9d-c6ae46cc6da9",
+       "duration_s": 70,
+       "suno_title": "Sixty Untouched",
+       "cover": "https://cdn2.suno.ai/image_eb870586-312e-4b0a-8b9d-c6ae46cc6da9.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 102,
+        "key": "G minor",
+        "lead": [
+         "male lead",
+         "group answers"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 5,
+        "energy": 5,
+        "mix_clean": 5,
+        "vocals": true,
+        "stops": [],
+        "sections": [],
+        "summary": "Samba-reggae, male lead and group answers; complete to the Hey, then a percussion outro.",
+        "complete_song": true
+       }
+      },
+      {
+       "id": "96318984-dc51-4531-b9d9-0d05ad14342e",
+       "duration_s": 73,
+       "suno_title": "Sixty Untouched",
+       "cover": "https://cdn2.suno.ai/image_96318984-dc51-4531-b9d9-0d05ad14342e.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 102,
+        "key": "G minor",
+        "lead": [
+         "male lead",
+         "group answers"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 4,
+        "energy": 5,
+        "mix_clean": 4,
+        "vocals": true,
+        "stops": [],
+        "sections": [],
+        "summary": "Samba-reggae; the last chorus may be cut short, the ending unresolved.",
+        "complete_song": false
+       }
+      }
+     ],
+     "best": "eb870586-312e-4b0a-8b9d-c6ae46cc6da9",
+     "result": "Take A: 5 of 5 on every count and complete. Take A published; take B private."
+    },
+    {
+     "n": 4,
+     "made": "2026-11-28T16:49Z",
+     "label": "Instrumental",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, instrumental",
+      "style": "Bahia samba-reggae instrumental from Salvador, thunderous surdo drum corps and snare, reggae-swung groove, electric guitar carries the melody over offbeat guitar chops, bass, brass stabs, street parade energy, clean recording, 100 bpm",
+      "negative_style": "vocals, singing, humming, choir, shouts, chants, trap, EDM, synth, heavy metal, modern production",
+      "controls": "style influence 0.9, variety 0"
+     },
+     "style": "Bahia samba-reggae, instrumental, 100 bpm",
+     "takes": [
+      {
+       "id": "7888c468-db84-4889-b566-a86fdbc78c55",
+       "duration_s": 165,
+       "suno_title": "Sixty Untouched (instrumental)",
+       "cover": "https://cdn2.suno.ai/image_7888c468-db84-4889-b566-a86fdbc78c55.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 101,
+        "key": "G minor",
+        "lead": [
+         "electric guitar",
+         "brass"
+        ],
+        "style_match": 5,
+        "melody_strength": 5,
+        "energy": 5,
+        "mix_clean": 5,
+        "vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "Samba-reggae instrumental, surdo corps, continuous guitar melody, brass stabs; no voices. The beat tracker read 200 bpm (double time)."
+       }
+      },
+      {
+       "id": "0f9f92f2-f47b-44c7-8f29-0cea3443d4a6",
+       "duration_s": 182,
+       "suno_title": "Sixty Untouched (instrumental)",
+       "cover": "https://cdn2.suno.ai/image_0f9f92f2-f47b-44c7-8f29-0cea3443d4a6.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 101,
+        "key": "G minor",
+        "lead": [
+         "brass",
+         "electric guitar"
+        ],
+        "style_match": 5,
+        "melody_strength": 3,
+        "energy": 4,
+        "mix_clean": 4,
+        "vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "Samba-reggae instrumental with intermittent brass hooks; no voices."
+       }
+      }
+     ],
+     "best": "7888c468-db84-4889-b566-a86fdbc78c55",
+     "result": "Take A: 5 of 5 on every count. Take A published; take B private."
+    }
+   ]
+  },
   {
    "slug": "not-chicago",
    "title": "Not Chicago",

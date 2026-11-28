@@ -78,3 +78,5 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-11-28 08:49 | audio-listen x8 | style, lyrics, completeness, melody, mix of all eight takes | 0 | 9,920 | 60 | to pick the best takes |
 | 2026-11-28 12:49 | audio-create x4 | Block 16: Not Chicago (frevo, sung and instrumental) and Twenty Back In (funk carioca, sung and instrumental) | 40 | 9,880 | 60 | Dinis: four songs every four hours |
 | 2026-11-28 12:50 | audio-listen x8 | style, lyrics, completeness, melody, mix of all eight takes | 0 | 9,880 | 60 | to pick the best takes |
+| 2026-11-28 16:48 to 16:49 | audio-create x6 (2 refused, not charged) | Block 17: The Band Gets to the End (Tropicália, sung and instrumental) and Sixty Untouched (samba-reggae, sung and instrumental) | 40 | 9,840 | 60 | Dinis: four songs every four hours |
+| 2026-11-28 16:49 to 16:50 | audio-listen x8 | style, lyrics, completeness, melody, mix of all eight takes | 0 | 9,840 | 60 | to pick the best takes |

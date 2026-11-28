@@ -1,13 +1,13 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-11-28T12:51Z",
+ "read_at": "2026-11-28T16:51Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 120,
-  "left": 9880
+  "used": 160,
+  "left": 9840
  },
  "download_credits": {
   "left": 60
@@ -228,6 +228,12 @@
   {
    "when": "2026-11-28T12:49Z",
    "what": "Block 16: Brazilian frevo and Rio funk carioca, each sung and instrumental; 4 generations, a best take on style in each, no retry. The counter fell by exactly 40",
+   "song_credits": 40,
+   "asked_by": "Dinis: four songs every four hours, budget no object"
+  },
+  {
+   "when": "2026-11-28T16:48Z to 16:49Z",
+   "what": "Block 17: Brazilian Tropicália and Bahia samba-reggae, each sung and instrumental; 6 generations asked, 2 refused by Suno ('skank' read as an artist name) and not charged; the counter fell by exactly 40",
    "song_credits": 40,
    "asked_by": "Dinis: four songs every four hours, budget no object"
   }
