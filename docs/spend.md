@@ -80,3 +80,4 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-11-28 12:50 | audio-listen x8 | style, lyrics, completeness, melody, mix of all eight takes | 0 | 9,880 | 60 | to pick the best takes |
 | 2026-11-28 16:48 to 16:49 | audio-create x6 (2 refused, not charged) | Block 17: The Band Gets to the End (Tropicália, sung and instrumental) and Sixty Untouched (samba-reggae, sung and instrumental) | 40 | 9,840 | 60 | Dinis: four songs every four hours |
 | 2026-11-28 16:49 to 16:50 | audio-listen x8 | style, lyrics, completeness, melody, mix of all eight takes | 0 | 9,840 | 60 | to pick the best takes |
+| 2026-11-28 18:37 to 18:47 | audio-download x39 (wav) | the 4 liked songs not made from another song, and the best sung take of 35 other songs, for SoundCloud | 0 | 9,840 | 27 | Dinis: upload the liked songs and the best sung takes to SoundCloud |
