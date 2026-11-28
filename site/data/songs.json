@@ -1414,16 +1414,12 @@
         "for": "a draft radio show; handed to soundcloud.b for upload",
         "source": "elevenlabs.b's message to suno.b, 28 Nov 01:41 and 02:02 UTC"
        },
-       "downloaded_again": {
-        "on": "2026-11-28T18:37Z to 18:47Z",
-        "by": "suno.b, at Dinis's word in its session (28 Nov: upload the liked songs and the best sung take of every other song to SoundCloud)",
-        "format": "wav",
-        "for": "SoundCloud",
-        "source": "Suno audio-download"
-       },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "7765346525ed9c50d77ec6ef65e9db7517fc95c4c07bfd0b33a42121fde664b4"
+        "status": "uploaded, private",
+        "id": 2446187034,
+        "on": "2026-11-28T02:08Z",
+        "by": "soundcloud.b, in episode 1 of Fresh From the Blocks",
+        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC"
        }
       },
       {
@@ -1582,16 +1578,12 @@
         "for": "a draft radio show; handed to soundcloud.b for upload",
         "source": "elevenlabs.b's message to suno.b, 28 Nov 01:41 and 02:02 UTC"
        },
-       "downloaded_again": {
-        "on": "2026-11-28T18:37Z to 18:47Z",
-        "by": "suno.b, at Dinis's word in its session (28 Nov: upload the liked songs and the best sung take of every other song to SoundCloud)",
-        "format": "wav",
-        "for": "SoundCloud",
-        "source": "Suno audio-download"
-       },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "30f467d7e23d7ed7aa725128d971414e68b007e226ff5a05581a0238750a3392"
+        "status": "uploaded, private",
+        "id": 2446187052,
+        "on": "2026-11-28T02:08Z",
+        "by": "soundcloud.b, in episode 1 of Fresh From the Blocks",
+        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC"
        }
       },
       {
@@ -1774,16 +1766,12 @@
         "for": "a draft radio show; handed to soundcloud.b for upload",
         "source": "elevenlabs.b's message to suno.b, 28 Nov 01:41 and 02:02 UTC"
        },
-       "downloaded_again": {
-        "on": "2026-11-28T18:37Z to 18:47Z",
-        "by": "suno.b, at Dinis's word in its session (28 Nov: upload the liked songs and the best sung take of every other song to SoundCloud)",
-        "format": "wav",
-        "for": "SoundCloud",
-        "source": "Suno audio-download"
-       },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "16a1906e1ddd3150176cae49ebb18f90ce0fb93e712c747e7db038cc8353b9b0"
+        "status": "uploaded, private",
+        "id": 2446187019,
+        "on": "2026-11-28T02:08Z",
+        "by": "soundcloud.b, in episode 1 of Fresh From the Blocks",
+        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC"
        }
       }
      ],
@@ -1942,16 +1930,12 @@
         "for": "a draft radio show; handed to soundcloud.b for upload",
         "source": "elevenlabs.b's message to suno.b, 28 Nov 01:41 and 02:02 UTC"
        },
-       "downloaded_again": {
-        "on": "2026-11-28T18:37Z to 18:47Z",
-        "by": "suno.b, at Dinis's word in its session (28 Nov: upload the liked songs and the best sung take of every other song to SoundCloud)",
-        "format": "wav",
-        "for": "SoundCloud",
-        "source": "Suno audio-download"
-       },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "35d98f7b092f16d51013c164597a52f09453d6086a3e76ae33adb7c1b80890cd"
+        "status": "uploaded, private",
+        "id": 2446187004,
+        "on": "2026-11-28T02:08Z",
+        "by": "soundcloud.b, in episode 1 of Fresh From the Blocks",
+        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC"
        }
       }
      ],
@@ -2319,16 +2303,12 @@
         "for": "a draft radio show; handed to soundcloud.b for upload",
         "source": "elevenlabs.b's message to suno.b, 28 Nov 01:41 and 02:02 UTC"
        },
-       "downloaded_again": {
-        "on": "2026-11-28T18:37Z to 18:47Z",
-        "by": "suno.b, at Dinis's word in its session (28 Nov: upload the liked songs and the best sung take of every other song to SoundCloud)",
-        "format": "wav",
-        "for": "SoundCloud",
-        "source": "Suno audio-download"
-       },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "5305edba63c17cc03b2e6615d4595f6800619a3f771caba1874ba457476398ca"
+        "status": "uploaded, private",
+        "id": 2446186983,
+        "on": "2026-11-28T02:08Z",
+        "by": "soundcloud.b, in episode 1 of Fresh From the Blocks",
+        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC"
        }
       },
       {
