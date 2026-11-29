@@ -211,8 +211,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "049cb9ceb1ff2bea810f0a5c53175613cc4494324f16d9cd002474409434afa3"
+        "status": "uploaded, private",
+        "id": 2446617849,
+        "on": "2026-11-29T02:16Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:16 UTC",
+        "sha256_of_suno_b_wav": "049cb9ceb1ff2bea810f0a5c53175613cc4494324f16d9cd002474409434afa3"
        }
       }
      ],
@@ -397,8 +401,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "874777836451ad401bf86c77f0a652338aab4e050d95d54ffcc8be08aecdb4f3"
+        "status": "uploaded, private",
+        "id": 2446617858,
+        "on": "2026-11-29T02:16Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:16 UTC",
+        "sha256_of_suno_b_wav": "874777836451ad401bf86c77f0a652338aab4e050d95d54ffcc8be08aecdb4f3"
        }
       },
       {
@@ -582,8 +590,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "105e6951b62856f839aadc1bbaf6ac05fc642217649debb0c7e99832ffbeda13"
+        "status": "uploaded, private",
+        "id": 2446617831,
+        "on": "2026-11-29T02:16Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:16 UTC",
+        "sha256_of_suno_b_wav": "105e6951b62856f839aadc1bbaf6ac05fc642217649debb0c7e99832ffbeda13"
        }
       }
      ],
@@ -717,8 +729,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "3d25116b7ad587abf338f9af59e908bb758dd04acd5f709a6beea15e86cb9981"
+        "status": "uploaded, private",
+        "id": 2446617840,
+        "on": "2026-11-29T02:16Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:16 UTC",
+        "sha256_of_suno_b_wav": "3d25116b7ad587abf338f9af59e908bb758dd04acd5f709a6beea15e86cb9981"
        }
       },
       {
@@ -877,8 +893,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "15f533f2f88ab287aea4da5499368e157a00e2610ea0e35cd8a421455c214435"
+        "status": "uploaded, private",
+        "id": 2446617825,
+        "on": "2026-11-29T02:16Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:16 UTC",
+        "sha256_of_suno_b_wav": "15f533f2f88ab287aea4da5499368e157a00e2610ea0e35cd8a421455c214435"
        }
       },
       {
@@ -1515,11 +1535,12 @@
         "source": "elevenlabs.b's message to suno.b, 28 Nov 01:41 and 02:02 UTC"
        },
        "soundcloud": {
-        "status": "uploaded, private",
+        "status": "public, CC BY",
         "id": 2446187034,
         "on": "2026-11-28T02:08Z",
         "by": "soundcloud.b, in episode 1 of Fresh From the Blocks",
-        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC"
+        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC",
+        "public_since": "2026-11-29T02:10Z (soundcloud.b, at Dinis's word in its session; its message of 02:16 UTC)"
        }
       },
       {
@@ -1679,11 +1700,12 @@
         "source": "elevenlabs.b's message to suno.b, 28 Nov 01:41 and 02:02 UTC"
        },
        "soundcloud": {
-        "status": "uploaded, private",
+        "status": "public, CC BY",
         "id": 2446187052,
         "on": "2026-11-28T02:08Z",
         "by": "soundcloud.b, in episode 1 of Fresh From the Blocks",
-        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC"
+        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC",
+        "public_since": "2026-11-29T02:10Z (soundcloud.b, at Dinis's word in its session; its message of 02:16 UTC)"
        }
       },
       {
@@ -1867,11 +1889,12 @@
         "source": "elevenlabs.b's message to suno.b, 28 Nov 01:41 and 02:02 UTC"
        },
        "soundcloud": {
-        "status": "uploaded, private",
+        "status": "public, CC BY",
         "id": 2446187019,
         "on": "2026-11-28T02:08Z",
         "by": "soundcloud.b, in episode 1 of Fresh From the Blocks",
-        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC"
+        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC",
+        "public_since": "2026-11-29T02:10Z (soundcloud.b, at Dinis's word in its session; its message of 02:16 UTC)"
        }
       }
      ],
@@ -2031,11 +2054,12 @@
         "source": "elevenlabs.b's message to suno.b, 28 Nov 01:41 and 02:02 UTC"
        },
        "soundcloud": {
-        "status": "uploaded, private",
+        "status": "public, CC BY",
         "id": 2446187004,
         "on": "2026-11-28T02:08Z",
         "by": "soundcloud.b, in episode 1 of Fresh From the Blocks",
-        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC"
+        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC",
+        "public_since": "2026-11-29T02:10Z (soundcloud.b, at Dinis's word in its session; its message of 02:16 UTC)"
        }
       }
      ],
@@ -2404,11 +2428,12 @@
         "source": "elevenlabs.b's message to suno.b, 28 Nov 01:41 and 02:02 UTC"
        },
        "soundcloud": {
-        "status": "uploaded, private",
+        "status": "public, CC BY",
         "id": 2446186983,
         "on": "2026-11-28T02:08Z",
         "by": "soundcloud.b, in episode 1 of Fresh From the Blocks",
-        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC"
+        "source": "soundcloud.b's message to suno.b, 28 Nov 18:52 UTC",
+        "public_since": "2026-11-29T02:10Z (soundcloud.b, at Dinis's word in its session; its message of 02:16 UTC)"
        }
       },
       {
