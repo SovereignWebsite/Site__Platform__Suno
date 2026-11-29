@@ -1,13 +1,13 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-11-28T18:48Z",
+ "read_at": "2026-11-29T00:50Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 160,
-  "left": 9840
+  "used": 170,
+  "left": 9830
  },
  "download_credits": {
   "left": 27
@@ -242,6 +242,12 @@
    "what": "39 downloads (wav) for SoundCloud, 5 of them already downloaded by elevenlabs.b; Suno counted 33 download credits spent (60 to 27)",
    "song_credits": 0,
    "download_credits": 33
+  },
+  {
+   "when": "2026-11-29T00:48Z",
+   "what": "Wake 1 of the eight-hourly routine: Thirty-Four in the Sack (Trinidad parang, Christmas), sung; the counter fell by 10",
+   "song_credits": 10,
+   "asked_by": "Dinis: one Christmas-flavoured sung song every 8 hours, budget no object"
   }
  ],
  "limit_note": "No working limit: Dinis, 25 Nov, \"the point here is to use all the credits\". Downloads only for takes picked for release. From 28 Nov, Dinis: upload the liked songs and the best sung take of each other song to SoundCloud, so each SoundCloud song takes one download."

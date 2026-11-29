@@ -23,8 +23,97 @@
   }
  ],
  "source": "Read from the team's Suno library through Suno's MCP connection by suno.b@SovereignWebsite.dinis, 23 November 2026. Takes are paired by the generation they came from (same creation time). Version labels are short descriptions of each prompt.",
- "updated": "2026-11-28T17:00Z",
+ "updated": "2026-11-29T01:00Z",
  "songs": [
+  {
+   "slug": "thirty-four-in-the-sack",
+   "title": "Thirty-Four in the Sack",
+   "about": "Trinidad parang, the island's Christmas music, about the 39 songs downloaded for SoundCloud, the 34 still waiting for a login, and the end of the instrumentals.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "christmas",
+   "brief": {
+    "asked_by": "Dinis Cruz, 28 November 2026, in suno.b's session (the first eight-hourly wake, 00:47 UTC on 29 November)",
+    "words": "Yes stop the instrumentals / Can you also change to 8h wakes (3 songs per day), and can you now add a twist of adding a Christmas theme and flavour / Yes can you start uploading the songs to sound loud?",
+    "thinking": [
+     "The last 8 hours: 39 songs downloaded as WAV for SoundCloud (download credits 60 to 27); five of them were already up for episode 1; six liked takes held back as possible remixes; 34 wait on Dinis's SoundCloud login; instrumentals stopped, one song every eight hours.",
+     "Parang: Trinidad's Christmas music, string band and maracas, so the Christmas flavour comes from the style itself. A short lyric ending on a shout."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-11-29T00:48Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Trinidad parang Christmas music, cuatro strumming, maracas, mandolin and violin lines, box bass, sleigh bells, festive call and response chorus, warm male lead, joyful, 120 bpm",
+      "negative_style": null,
+      "vocal_gender": "male"
+     },
+     "style": "Trinidad parang, Christmas, 120 bpm",
+     "takes": [
+      {
+       "id": "cd383bf9-b40a-4947-8513-8fcfa0f81004",
+       "duration_s": 82,
+       "suno_title": "Thirty-Four in the Sack",
+       "cover": "https://cdn2.suno.ai/image_cd383bf9-b40a-4947-8513-8fcfa0f81004.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 118.5,
+        "key": "G major",
+        "lead": [
+         "male lead",
+         "call and response chorus"
+        ],
+        "style_match": 5,
+        "christmas": 5,
+        "lyrics_clear": 5,
+        "melody": 4,
+        "mix_clean": 5,
+        "vocals": true,
+        "stray_vocals": false,
+        "summary": "A strong match for parang: cuatro-led rhythm, maracas, bells, string fills, call and response; distinctly festive. Male lead, clear words; cuts off as the final shout begins.",
+        "complete_song": false,
+        "stops": [],
+        "sections": []
+       }
+      },
+      {
+       "id": "0bde6cfe-eace-43d5-a0ea-18d848b09ec5",
+       "duration_s": 76,
+       "suno_title": "Thirty-Four in the Sack",
+       "cover": "https://cdn2.suno.ai/image_0bde6cfe-eace-43d5-a0ea-18d848b09ec5.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 120,
+        "key": "G major",
+        "lead": [
+         "male lead",
+         "call and response chorus"
+        ],
+        "style_match": 1,
+        "christmas": 2,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 4,
+        "vocals": true,
+        "stray_vocals": false,
+        "summary": "Only partly parang: a theatrical swing in 5/4 with piano, brass and upright bass; faint sleigh bells. Male lead; reaches the final shout and resolves.",
+        "complete_song": true,
+        "stops": [],
+        "sections": []
+       }
+      }
+     ],
+     "best": "cd383bf9-b40a-4947-8513-8fcfa0f81004",
+     "result": "Take A is it: parang 5 of 5, Christmas 5 of 5, clean mix, but it cuts off as the final shout starts. Take B finishes on the shout but missed the style (1 of 5). Take A published; take B private."
+    }
+   ]
+  },
   {
    "slug": "the-band-gets-to-the-end",
    "title": "The Band Gets to the End",
