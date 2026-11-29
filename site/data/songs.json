@@ -115,8 +115,13 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b to upload",
-        "sha256": "510e7b9fda8b22835cedd5671328130de829869ab585fe97c2b515317ca653f9"
+        "status": "public, CC BY",
+        "id": 2446901331,
+        "on": "2026-11-29T16:55Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 16:55 UTC",
+        "sha256_of_suno_b_wav": "510e7b9fda8b22835cedd5671328130de829869ab585fe97c2b515317ca653f9",
+        "episode": "towards episode 8 (third of five)"
        }
       }
      ],
@@ -8866,8 +8871,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "held: an original generation, not a remix, but the lyric names several people; waiting on Dinis",
-        "sha256": "b32c32eea3290ba1b71f482e3c826b42971ac3295f96a96ea65083e4db0cfac7"
+        "status": "public, CC BY",
+        "id": 2446624602,
+        "on": "about 2026-11-29T02:45Z",
+        "by": "soundcloud.b, at Dinis's word (in suno.b's session: the people named are the team; the song is already on Spotify)",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 16:55 UTC",
+        "sha256_of_suno_b_wav": "b32c32eea3290ba1b71f482e3c826b42971ac3295f96a96ea65083e4db0cfac7"
        }
       }
      ],
