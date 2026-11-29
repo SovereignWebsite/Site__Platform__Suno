@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-11-29T08:52Z",
+ "read_at": "2026-11-29T16:52Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 180,
-  "left": 9820
+  "used": 190,
+  "left": 9810
  },
  "download_credits": {
-  "left": 25
+  "left": 24
  },
  "cost": {
   "generation": 10,
@@ -264,6 +264,18 @@
   {
    "when": "2026-11-29T08:51Z",
    "what": "1 download (wav) for SoundCloud: Keep the Liked Ones take B",
+   "song_credits": 0,
+   "download_credits": 1
+  },
+  {
+   "when": "2026-11-29T16:48Z",
+   "what": "Wake 3 of the eight-hourly routine: Tell Us Which Ones (Venezuelan gaita zuliana, Christmas), sung",
+   "song_credits": 10,
+   "asked_by": "Dinis: one Christmas-flavoured sung song every 8 hours, budget no object"
+  },
+  {
+   "when": "2026-11-29T16:51Z",
+   "what": "1 download (wav) for SoundCloud: Tell Us Which Ones take B",
    "song_credits": 0,
    "download_credits": 1
   }

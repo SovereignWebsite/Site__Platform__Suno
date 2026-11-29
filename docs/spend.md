@@ -87,3 +87,6 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-11-29 08:48 | audio-create x1 | Keep the Liked Ones (Filipino rondalla, Christmas, sung) | 10 | 9,820 | 26 | Dinis: one Christmas song every 8 hours |
 | 2026-11-29 08:49 | audio-listen x2 | style, Christmas, lyrics, completeness, melody, mix of both takes | 0 | 9,820 | 26 | to pick the best take |
 | 2026-11-29 08:51 | audio-download x1 (wav) | Keep the Liked Ones take B, for SoundCloud | 0 | 9,820 | 25 | Dinis: the best sung take to SoundCloud |
+| 2026-11-29 16:48 | audio-create x1 | Tell Us Which Ones (Venezuelan gaita zuliana, Christmas, sung) | 10 | 9,810 | 25 | Dinis: one Christmas song every 8 hours |
+| 2026-11-29 16:49 | audio-listen x2 | style, Christmas, lyrics, completeness, melody, mix of both takes | 0 | 9,810 | 25 | to pick the best take |
+| 2026-11-29 16:51 | audio-download x1 (wav) | Tell Us Which Ones take B, for SoundCloud | 0 | 9,810 | 24 | Dinis: the best sung take to SoundCloud |
