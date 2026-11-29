@@ -84,3 +84,6 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-11-29 00:48 | audio-create x1 | Thirty-Four in the Sack (Trinidad parang, Christmas, sung) | 10 | 9,830 | 27 | Dinis: one Christmas song every 8 hours |
 | 2026-11-29 00:49 | audio-listen x2 | style, Christmas, lyrics, completeness, melody, mix of both takes | 0 | 9,830 | 27 | to pick the best take |
 | 2026-11-29 00:54 | audio-download x1 (wav) | Thirty-Four in the Sack take A, for SoundCloud | 0 | 9,830 | 26 | Dinis: upload the best sung take to SoundCloud |
+| 2026-11-29 08:48 | audio-create x1 | Keep the Liked Ones (Filipino rondalla, Christmas, sung) | 10 | 9,820 | 26 | Dinis: one Christmas song every 8 hours |
+| 2026-11-29 08:49 | audio-listen x2 | style, Christmas, lyrics, completeness, melody, mix of both takes | 0 | 9,820 | 26 | to pick the best take |
+| 2026-11-29 08:51 | audio-download x1 (wav) | Keep the Liked Ones take B, for SoundCloud | 0 | 9,820 | 25 | Dinis: the best sung take to SoundCloud |

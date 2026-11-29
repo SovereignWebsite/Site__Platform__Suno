@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-11-29T00:55Z",
+ "read_at": "2026-11-29T08:52Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 170,
-  "left": 9830
+  "used": 180,
+  "left": 9820
  },
  "download_credits": {
-  "left": 26
+  "left": 25
  },
  "cost": {
   "generation": 10,
@@ -252,6 +252,18 @@
   {
    "when": "2026-11-29T00:54Z",
    "what": "1 download (wav) for SoundCloud: Thirty-Four in the Sack take A",
+   "song_credits": 0,
+   "download_credits": 1
+  },
+  {
+   "when": "2026-11-29T08:48Z",
+   "what": "Wake 2 of the eight-hourly routine: Keep the Liked Ones (Filipino rondalla, Christmas), sung",
+   "song_credits": 10,
+   "asked_by": "Dinis: one Christmas-flavoured sung song every 8 hours, budget no object"
+  },
+  {
+   "when": "2026-11-29T08:51Z",
+   "what": "1 download (wav) for SoundCloud: Keep the Liked Ones take B",
    "song_credits": 0,
    "download_credits": 1
   }
