@@ -211,12 +211,13 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "uploaded, private",
+        "status": "public, CC BY",
         "id": 2446617849,
         "on": "2026-11-29T02:16Z",
         "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
         "source": "soundcloud.b's message to suno.b, 29 Nov 02:16 UTC",
-        "sha256_of_suno_b_wav": "049cb9ceb1ff2bea810f0a5c53175613cc4494324f16d9cd002474409434afa3"
+        "sha256_of_suno_b_wav": "049cb9ceb1ff2bea810f0a5c53175613cc4494324f16d9cd002474409434afa3",
+        "public_since": "by 2026-11-29T02:25Z (soundcloud.b, at Dinis's word in its session)"
        }
       }
      ],
@@ -401,12 +402,13 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "uploaded, private",
+        "status": "public, CC BY",
         "id": 2446617858,
         "on": "2026-11-29T02:16Z",
         "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
         "source": "soundcloud.b's message to suno.b, 29 Nov 02:16 UTC",
-        "sha256_of_suno_b_wav": "874777836451ad401bf86c77f0a652338aab4e050d95d54ffcc8be08aecdb4f3"
+        "sha256_of_suno_b_wav": "874777836451ad401bf86c77f0a652338aab4e050d95d54ffcc8be08aecdb4f3",
+        "public_since": "by 2026-11-29T02:25Z (soundcloud.b, at Dinis's word in its session)"
        }
       },
       {
@@ -590,12 +592,13 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "uploaded, private",
+        "status": "public, CC BY",
         "id": 2446617831,
         "on": "2026-11-29T02:16Z",
         "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
         "source": "soundcloud.b's message to suno.b, 29 Nov 02:16 UTC",
-        "sha256_of_suno_b_wav": "105e6951b62856f839aadc1bbaf6ac05fc642217649debb0c7e99832ffbeda13"
+        "sha256_of_suno_b_wav": "105e6951b62856f839aadc1bbaf6ac05fc642217649debb0c7e99832ffbeda13",
+        "public_since": "by 2026-11-29T02:25Z (soundcloud.b, at Dinis's word in its session)"
        }
       }
      ],
@@ -729,12 +732,13 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "uploaded, private",
+        "status": "public, CC BY",
         "id": 2446617840,
         "on": "2026-11-29T02:16Z",
         "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
         "source": "soundcloud.b's message to suno.b, 29 Nov 02:16 UTC",
-        "sha256_of_suno_b_wav": "3d25116b7ad587abf338f9af59e908bb758dd04acd5f709a6beea15e86cb9981"
+        "sha256_of_suno_b_wav": "3d25116b7ad587abf338f9af59e908bb758dd04acd5f709a6beea15e86cb9981",
+        "public_since": "by 2026-11-29T02:25Z (soundcloud.b, at Dinis's word in its session)"
        }
       },
       {
@@ -893,12 +897,13 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "uploaded, private",
+        "status": "public, CC BY",
         "id": 2446617825,
         "on": "2026-11-29T02:16Z",
         "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
         "source": "soundcloud.b's message to suno.b, 29 Nov 02:16 UTC",
-        "sha256_of_suno_b_wav": "15f533f2f88ab287aea4da5499368e157a00e2610ea0e35cd8a421455c214435"
+        "sha256_of_suno_b_wav": "15f533f2f88ab287aea4da5499368e157a00e2610ea0e35cd8a421455c214435",
+        "public_since": "by 2026-11-29T02:25Z (soundcloud.b, at Dinis's word in its session)"
        }
       },
       {
@@ -1056,8 +1061,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "300de64ecc92b61231e49640bc6df48e9bcfeafea06bc4e16c9f353e61b7db2b"
+        "status": "public, CC BY",
+        "id": 2446618431,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "300de64ecc92b61231e49640bc6df48e9bcfeafea06bc4e16c9f353e61b7db2b"
        }
       },
       {
@@ -1216,8 +1225,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "56d92760209bd57fc92405b913c63065875cfb11b5d0b3fc10de0191b3bd0b17"
+        "status": "public, CC BY",
+        "id": 2446618443,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "56d92760209bd57fc92405b913c63065875cfb11b5d0b3fc10de0191b3bd0b17"
        }
       },
       {
@@ -1376,8 +1389,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "03cf78c092593289463d0e44bd47a2371fc8aeb20bf2c803b0cb62b51dc032f0"
+        "status": "public, CC BY",
+        "id": 2446618458,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "03cf78c092593289463d0e44bd47a2371fc8aeb20bf2c803b0cb62b51dc032f0"
        }
       },
       {
@@ -2290,8 +2307,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "14dcb3882b808b85be24a72f215d4e29a0b5db2271fb19b7e294392a118412e9"
+        "status": "public, CC BY",
+        "id": 2446618470,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "14dcb3882b808b85be24a72f215d4e29a0b5db2271fb19b7e294392a118412e9"
        }
       }
      ],
@@ -2621,8 +2642,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "3f7b36b80913a6553235469e8116dfc272a3ed7d9567aa3661211267d16da3c0"
+        "status": "public, CC BY",
+        "id": 2446618494,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "3f7b36b80913a6553235469e8116dfc272a3ed7d9567aa3661211267d16da3c0"
        }
       }
      ],
@@ -2760,8 +2785,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "e203a77f4de297319983fb0b5d0b84cb1f6fa79319f292735bad601445cf746a"
+        "status": "public, CC BY",
+        "id": 2446618758,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "e203a77f4de297319983fb0b5d0b84cb1f6fa79319f292735bad601445cf746a"
        }
       },
       {
@@ -2920,8 +2949,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "77bd6e140088cbe76a61281c48c45101daee3745a7fa272bfe2ff074203534c1"
+        "status": "public, CC BY",
+        "id": 2446618767,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "77bd6e140088cbe76a61281c48c45101daee3745a7fa272bfe2ff074203534c1"
        }
       },
       {
@@ -3109,8 +3142,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "5cd4524ed4f84315884afcd2a51047f1415edeb821aa4d0391b22225865b331d"
+        "status": "public, CC BY",
+        "id": 2446618779,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "5cd4524ed4f84315884afcd2a51047f1415edeb821aa4d0391b22225865b331d"
        }
       }
      ],
@@ -3247,8 +3284,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "5e0d9eec4bf689705dcc39a907629f65d6dc6073a0a96ba6ed95560abcf2d444"
+        "status": "public, CC BY",
+        "id": 2446618791,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "5e0d9eec4bf689705dcc39a907629f65d6dc6073a0a96ba6ed95560abcf2d444"
        }
       },
       {
@@ -3435,8 +3476,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "8edc950df191bf2a707d2cdeb3b17571403b291b9586120c581989cb2966f937"
+        "status": "public, CC BY",
+        "id": 2446618800,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "8edc950df191bf2a707d2cdeb3b17571403b291b9586120c581989cb2966f937"
        }
       }
      ],
@@ -3573,8 +3618,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "bc8cb7ab8c9387fb508e6c6d31f6f7a1e2c51682a27f59d5d14b9ec651dcc725"
+        "status": "public, CC BY",
+        "id": 2446619013,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "bc8cb7ab8c9387fb508e6c6d31f6f7a1e2c51682a27f59d5d14b9ec651dcc725"
        }
       }
      ],
@@ -3706,8 +3755,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "d25ef16958717a08db04cd987a162e58244fb8486358f839efd4c6a3db2137d9"
+        "status": "public, CC BY",
+        "id": 2446619025,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "d25ef16958717a08db04cd987a162e58244fb8486358f839efd4c6a3db2137d9"
        }
       }
      ],
@@ -3836,8 +3889,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "0537c5cbba57b5f264721a0140a83e8574d0b37906d2fe7b0f77542732507d52"
+        "status": "public, CC BY",
+        "id": 2446619037,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "0537c5cbba57b5f264721a0140a83e8574d0b37906d2fe7b0f77542732507d52"
        }
       }
      ],
@@ -3985,8 +4042,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "c7abd2f111731e62c0a79d3ac53fbd968b1791057e2bcfc699af4215f1ed9e36"
+        "status": "public, CC BY",
+        "id": 2446619058,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "c7abd2f111731e62c0a79d3ac53fbd968b1791057e2bcfc699af4215f1ed9e36"
        }
       }
      ],
@@ -4136,8 +4197,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "f88ee788ae26df189ff57aff0546d0662277399c36d6fc81b1211d99ba67361a"
+        "status": "public, CC BY",
+        "id": 2446619067,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "f88ee788ae26df189ff57aff0546d0662277399c36d6fc81b1211d99ba67361a"
        }
       }
      ],
@@ -4340,8 +4405,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "909264ba46ad68d540b7ce8554cb553e06827f4f8fee3f1ba2c2a7f3b5e77303"
+        "status": "public, CC BY",
+        "id": 2446619259,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "909264ba46ad68d540b7ce8554cb553e06827f4f8fee3f1ba2c2a7f3b5e77303"
        }
       },
       {
@@ -4635,8 +4704,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "032ab0659b0473d235e7ac74ff7df90a2c5c5d79dc62623981b66ec5a6d28546"
+        "status": "public, CC BY",
+        "id": 2446619265,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "032ab0659b0473d235e7ac74ff7df90a2c5c5d79dc62623981b66ec5a6d28546"
        }
       }
      ],
@@ -4774,8 +4847,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "62129bb71c0466c61cf153f9a8c87aa07aa6495d80adf43bf17900a64e4cee09"
+        "status": "public, CC BY",
+        "id": 2446619274,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "62129bb71c0466c61cf153f9a8c87aa07aa6495d80adf43bf17900a64e4cee09"
        }
       },
       {
@@ -4935,8 +5012,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "f06ac33e2a1475d41c914a55d3edff2708db530cdf01d6ffc3c2c1dbaadfcb56"
+        "status": "public, CC BY",
+        "id": 2446619292,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "f06ac33e2a1475d41c914a55d3edff2708db530cdf01d6ffc3c2c1dbaadfcb56"
        }
       },
       {
@@ -5120,8 +5201,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "e8305a8aaf74066f8ca695f9b6664f3250ae8eb3334fb33ec806de738adec49e"
+        "status": "public, CC BY",
+        "id": 2446619301,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "e8305a8aaf74066f8ca695f9b6664f3250ae8eb3334fb33ec806de738adec49e"
        }
       }
      ],
@@ -5257,8 +5342,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "e60c4eca69cefe2b755bb8a94d876f07a8f91ad473975acb6341d40973fbbeb4"
+        "status": "public, CC BY",
+        "id": 2446619532,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "e60c4eca69cefe2b755bb8a94d876f07a8f91ad473975acb6341d40973fbbeb4"
        }
       },
       {
@@ -5415,8 +5504,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "59af39168d81bf4ce08e48afb2b4a8cdfab39f10bb54cf83cd979663917fef67"
+        "status": "public, CC BY",
+        "id": 2446619547,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "59af39168d81bf4ce08e48afb2b4a8cdfab39f10bb54cf83cd979663917fef67"
        }
       },
       {
@@ -5644,8 +5737,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "e1287bda8b4bf491265d6fe8c3e7cd160f733e5f7d2772f4d71693e089abbbe6"
+        "status": "public, CC BY",
+        "id": 2446619571,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "e1287bda8b4bf491265d6fe8c3e7cd160f733e5f7d2772f4d71693e089abbbe6"
        }
       },
       {
@@ -5809,8 +5906,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "d6cb6168edaf0b6887dd7aa4f6ae936c32e0bc9c340f51b1491e74e2172b1118"
+        "status": "public, CC BY",
+        "id": 2446619580,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "d6cb6168edaf0b6887dd7aa4f6ae936c32e0bc9c340f51b1491e74e2172b1118"
        }
       }
      ],
@@ -5991,8 +6092,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "78661d8daf39c9b47de4f9d635c039f500ee22d45cbc5f687594ff999ebbbd94"
+        "status": "public, CC BY",
+        "id": 2446619592,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "78661d8daf39c9b47de4f9d635c039f500ee22d45cbc5f687594ff999ebbbd94"
        }
       },
       {
@@ -6144,8 +6249,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "5eccf105c3947b7b660923e80006dc9882db13740d9f6942ab685537f8c3e7ad"
+        "status": "public, CC BY",
+        "id": 2446619886,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "5eccf105c3947b7b660923e80006dc9882db13740d9f6942ab685537f8c3e7ad"
        }
       }
      ],
@@ -7855,8 +7964,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "f2eb2ff6b8dacd8858b446f88f8f3c7f49e52d169d4ef07431969c526ff50c15"
+        "status": "public, CC BY",
+        "id": 2446619895,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "f2eb2ff6b8dacd8858b446f88f8f3c7f49e52d169d4ef07431969c526ff50c15"
        }
       },
       {
@@ -8046,8 +8159,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "060fedc85273176874516f74fa2026665c114c68dec3effe3f641e2e11c648ae"
+        "status": "public, CC BY",
+        "id": 2446619904,
+        "on": "2026-11-29T02:25Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:25 UTC",
+        "sha256_of_suno_b_wav": "060fedc85273176874516f74fa2026665c114c68dec3effe3f641e2e11c648ae"
        }
       }
      ],
@@ -8540,7 +8657,7 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
+        "status": "held: an original generation, not a remix, but the lyric names several people; waiting on Dinis",
         "sha256": "b32c32eea3290ba1b71f482e3c826b42971ac3295f96a96ea65083e4db0cfac7"
        }
       }
