@@ -89,8 +89,12 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "waiting for Dinis's SoundCloud login",
-        "sha256": "0e18458a92c1a40e8db1bd4307ccf83ee4cdb08c6f257283da1417e9e7ee9501"
+        "status": "public, CC BY",
+        "id": 2446620519,
+        "on": "2026-11-29T02:27Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 29 Nov 02:27 UTC",
+        "sha256_of_suno_b_wav": "0e18458a92c1a40e8db1bd4307ccf83ee4cdb08c6f257283da1417e9e7ee9501"
        }
       },
       {
