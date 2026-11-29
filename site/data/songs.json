@@ -80,6 +80,17 @@
         "complete_song": false,
         "stops": [],
         "sections": []
+       },
+       "downloaded": {
+        "on": "2026-11-29T00:54Z",
+        "by": "suno.b, at Dinis's word in its session (28 Nov: upload the best sung take of every song to SoundCloud)",
+        "format": "wav",
+        "for": "SoundCloud",
+        "source": "Suno audio-download"
+       },
+       "soundcloud": {
+        "status": "waiting for Dinis's SoundCloud login",
+        "sha256": "0e18458a92c1a40e8db1bd4307ccf83ee4cdb08c6f257283da1417e9e7ee9501"
        }
       },
       {

@@ -83,3 +83,4 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-11-28 18:37 to 18:47 | audio-download x39 (wav) | the 4 liked songs not made from another song, and the best sung take of 35 other songs, for SoundCloud | 0 | 9,840 | 27 | Dinis: upload the liked songs and the best sung takes to SoundCloud |
 | 2026-11-29 00:48 | audio-create x1 | Thirty-Four in the Sack (Trinidad parang, Christmas, sung) | 10 | 9,830 | 27 | Dinis: one Christmas song every 8 hours |
 | 2026-11-29 00:49 | audio-listen x2 | style, Christmas, lyrics, completeness, melody, mix of both takes | 0 | 9,830 | 27 | to pick the best take |
+| 2026-11-29 00:54 | audio-download x1 (wav) | Thirty-Four in the Sack take A, for SoundCloud | 0 | 9,830 | 26 | Dinis: upload the best sung take to SoundCloud |
