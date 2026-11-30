@@ -115,8 +115,13 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b to upload",
-        "sha256": "4dd1873f9e38cad0cbbc21634c041f3e1423626a3999ad7572787b4bd58d1568"
+        "status": "public, CC BY",
+        "id": 2447248182,
+        "on": "2026-11-30T08:55Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 30 Nov 08:55 UTC",
+        "sha256_of_suno_b_wav": "4dd1873f9e38cad0cbbc21634c041f3e1423626a3999ad7572787b4bd58d1568",
+        "episode": "episode 8 (fifth of five; the block went to elevenlabs.b)"
        }
       }
      ],
