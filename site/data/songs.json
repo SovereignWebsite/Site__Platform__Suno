@@ -115,8 +115,13 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b to upload",
-        "sha256": "d84f03ffad0e1ec3a694984a3892eeeb5124634881e56cc9f12490da52673bca"
+        "status": "public, CC BY",
+        "id": 2447547567,
+        "on": "2026-11-30T16:55Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 30 Nov 16:55 UTC",
+        "sha256_of_suno_b_wav": "d84f03ffad0e1ec3a694984a3892eeeb5124634881e56cc9f12490da52673bca",
+        "episode": "towards episode 9 (first of five)"
        }
       }
      ],
@@ -221,7 +226,13 @@
         "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
         "source": "soundcloud.b's message to suno.b, 30 Nov 08:55 UTC",
         "sha256_of_suno_b_wav": "4dd1873f9e38cad0cbbc21634c041f3e1423626a3999ad7572787b4bd58d1568",
-        "episode": "episode 8 (fifth of five; the block went to elevenlabs.b)"
+        "episode": "episode 8 (fifth of five; the block went to elevenlabs.b)",
+        "episode_published": {
+         "title": "Fresh From the Blocks, episode 8",
+         "soundcloud_id": 2447249283,
+         "url": "https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-8",
+         "source": "soundcloud.b, 30 Nov 16:55 UTC"
+        }
        }
       }
      ],
@@ -300,7 +311,13 @@
         "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
         "source": "soundcloud.b's message to suno.b, 30 Nov 00:56 UTC",
         "sha256_of_suno_b_wav": "185297250cce375b7770f77a3162a8124bbf016d3f664eccfe6969297696f2f3",
-        "episode": "towards episode 8 (fourth of five)"
+        "episode": "towards episode 8 (fourth of five)",
+        "episode_published": {
+         "title": "Fresh From the Blocks, episode 8",
+         "soundcloud_id": 2447249283,
+         "url": "https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-8",
+         "source": "soundcloud.b, 30 Nov 16:55 UTC"
+        }
        }
       },
       {
@@ -431,7 +448,13 @@
         "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
         "source": "soundcloud.b's message to suno.b, 29 Nov 16:55 UTC",
         "sha256_of_suno_b_wav": "510e7b9fda8b22835cedd5671328130de829869ab585fe97c2b515317ca653f9",
-        "episode": "towards episode 8 (third of five)"
+        "episode": "towards episode 8 (third of five)",
+        "episode_published": {
+         "title": "Fresh From the Blocks, episode 8",
+         "soundcloud_id": 2447249283,
+         "url": "https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-8",
+         "source": "soundcloud.b, 30 Nov 16:55 UTC"
+        }
        }
       }
      ],
@@ -536,7 +559,13 @@
         "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
         "source": "soundcloud.b's message to suno.b, 29 Nov 08:55 UTC",
         "sha256_of_suno_b_wav": "4887b177b95570fa7aded5812ab25159f9da9c893d446c9e44f11dbc86e1032c",
-        "episode": "towards episode 8 (second of five)"
+        "episode": "towards episode 8 (second of five)",
+        "episode_published": {
+         "title": "Fresh From the Blocks, episode 8",
+         "soundcloud_id": 2447249283,
+         "url": "https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-8",
+         "source": "soundcloud.b, 30 Nov 16:55 UTC"
+        }
        }
       }
      ],
