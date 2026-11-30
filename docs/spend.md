@@ -90,3 +90,6 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-11-29 16:48 | audio-create x1 | Tell Us Which Ones (Venezuelan gaita zuliana, Christmas, sung) | 10 | 9,810 | 25 | Dinis: one Christmas song every 8 hours |
 | 2026-11-29 16:49 | audio-listen x2 | style, Christmas, lyrics, completeness, melody, mix of both takes | 0 | 9,810 | 25 | to pick the best take |
 | 2026-11-29 16:51 | audio-download x1 (wav) | Tell Us Which Ones take B, for SoundCloud | 0 | 9,810 | 24 | Dinis: the best sung take to SoundCloud |
+| 2026-11-30 00:49 | audio-create x1 | Two More to Go (Peruvian Andean huaylía, Christmas, sung) | 10 | 9,800 | 24 | Dinis: one Christmas song every 8 hours |
+| 2026-11-30 00:49 | audio-listen x2 | style, Christmas, lyrics, completeness, melody, mix of both takes | 0 | 9,800 | 24 | to pick the best take |
+| 2026-11-30 00:51 | audio-download x1 (wav) | Two More to Go take A, for SoundCloud | 0 | 9,800 | 23 | Dinis: the best sung take to SoundCloud |
