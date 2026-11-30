@@ -96,3 +96,6 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-11-30 08:48 | audio-create x1 | Episode Eight (Louisiana zydeco, Christmas, sung) | 10 | 9,790 | 23 | Dinis: one Christmas song every 8 hours |
 | 2026-11-30 08:48 | audio-listen x2 | style, Christmas, lyrics, completeness, melody, mix of both takes | 0 | 9,790 | 23 | to pick the best take |
 | 2026-11-30 08:51 | audio-download x1 (wav) | Episode Eight take B, for SoundCloud | 0 | 9,790 | 22 | Dinis: the best sung take to SoundCloud |
+| 2026-11-30 16:48 | audio-create x1 | One for Nine (Ghanaian highlife, Christmas, sung) | 10 | 9,780 | 22 | Dinis: one Christmas song every 8 hours |
+| 2026-11-30 16:48 | audio-listen x2 | style, Christmas, lyrics, completeness, melody, mix of both takes | 0 | 9,780 | 22 | to pick the best take |
+| 2026-11-30 16:51 | audio-download x1 (wav) | One for Nine take B, for SoundCloud | 0 | 9,780 | 21 | Dinis: the best sung take to SoundCloud |

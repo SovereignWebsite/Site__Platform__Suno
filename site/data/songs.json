@@ -23,8 +23,108 @@
   }
  ],
  "source": "Read from the team's Suno library through Suno's MCP connection by suno.b@SovereignWebsite.dinis, 23 November 2026. Takes are paired by the generation they came from (same creation time). Version labels are short descriptions of each prompt.",
- "updated": "2026-11-30T09:00Z",
+ "updated": "2026-11-30T17:00Z",
  "songs": [
+  {
+   "slug": "one-for-nine",
+   "title": "One for Nine",
+   "about": "Ghanaian highlife for Christmas, the first song of episode 9: episode 8's five went to the narrator, ten likes still stand, and the drafts wait for Dinis's word.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "christmas",
+   "brief": {
+    "asked_by": "Dinis Cruz, 28 November 2026, in suno.b's session (the sixth eight-hourly wake, 16:47 UTC on 30 November)",
+    "words": "Yes stop the instrumentals / Can you also change to 8h wakes (3 songs per day), and can you now add a twist of adding a Christmas theme and flavour",
+    "thinking": [
+     "The last 8 hours: Episode Eight went up on SoundCloud at 08:55 and episode 8's five went to elevenlabs.b for the narration; likes unchanged at ten, nothing trashed; 22 downloads left; the deletion of the experiments still waits on which ones. This song starts episode 9.",
+     "Highlife: Ghana's guitar and horn dance music, with sleigh bells for Christmas. A short lyric ending on a shout."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-11-30T16:48Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Ghanaian highlife Christmas, bright interlocking palm-wine guitars, warm horn section, bell and congas, sleigh bells, gentle swinging groove, festive call and response chorus, warm male lead, joyful, 118 bpm",
+      "negative_style": "trap, rap, EDM, synth, heavy metal, autotune, slow ballad",
+      "vocal_gender": "male"
+     },
+     "style": "Ghanaian highlife, Christmas, 118 bpm",
+     "takes": [
+      {
+       "id": "a3601f6b-1732-4172-9dee-9a386d08dc8b",
+       "duration_s": 92,
+       "suno_title": "One for Nine",
+       "cover": "https://cdn2.suno.ai/image_a3601f6b-1732-4172-9dee-9a386d08dc8b.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 118.3,
+        "key": "G major",
+        "lead": [
+         "male lead",
+         "call and response chorus"
+        ],
+        "style_match": 5,
+        "christmas": 3,
+        "lyrics_clear": 5,
+        "melody": 5,
+        "mix_clean": 5,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "Very close highlife: interlocking guitars, horns, bell and congas, call and response; Christmas present but subtle. Reaches the group shout 'One for nine!' and a neat cutoff.",
+        "complete_song": true
+       }
+      },
+      {
+       "id": "567931c7-1aa9-4cb3-8216-eef936d3b611",
+       "duration_s": 109,
+       "suno_title": "One for Nine",
+       "cover": "https://cdn2.suno.ai/image_567931c7-1aa9-4cb3-8216-eef936d3b611.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 116.7,
+        "key": "G major",
+        "lead": [
+         "male lead",
+         "call and response chorus"
+        ],
+        "style_match": 5,
+        "christmas": 5,
+        "lyrics_clear": 5,
+        "melody": 5,
+        "mix_clean": 5,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "A strong highlife fit with horns and percussion; sleigh bells and call and response give a clear Christmas character. Very clear words; reaches 'One for nine!' and a resolved outro.",
+        "complete_song": true
+       },
+       "downloaded": {
+        "on": "2026-11-30T16:51Z",
+        "by": "suno.b, at Dinis's word in its session (28 Nov: the best sung take of every song to SoundCloud)",
+        "format": "wav",
+        "for": "SoundCloud",
+        "source": "Suno audio-download"
+       },
+       "soundcloud": {
+        "status": "sent to soundcloud.b to upload",
+        "sha256": "d84f03ffad0e1ec3a694984a3892eeeb5124634881e56cc9f12490da52673bca"
+       }
+      }
+     ],
+     "best": "567931c7-1aa9-4cb3-8216-eef936d3b611",
+     "result": "Take B is it: 5 of 5 on every count, complete to the shout, with sleigh bells. Take A is as strong a highlife but its Christmas feel is subtle (3 of 5). Take B published; take A private."
+    }
+   ]
+  },
   {
    "slug": "episode-eight",
    "title": "Episode Eight",
