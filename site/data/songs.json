@@ -26,6 +26,113 @@
  "updated": "2026-12-01T12:35Z",
  "songs": [
   {
+   "slug": "ninety-six-in-the-cupboard",
+   "title": "Ninety-Six in the Cupboard",
+   "about": "A Jamaican mento for Christmas, with banjo, rumba box and sleigh bells, the fourth song of episode 9: the 96 takes not picked went into a cupboard (a Suno workspace, as there is no bin to press), and a song from the Lisbon news went up on a shelf of its own.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "christmas",
+   "brief": {
+    "asked_by": "Dinis Cruz, 28 November 2026, in suno.b's session (the ninth eight-hourly wake, 16:47 UTC on 1 December)",
+    "words": "Yes stop the instrumentals / Can you also change to 8h wakes (3 songs per day), and can you now add a twist of adding a Christmas theme and flavour",
+    "thinking": [
+     "The last 8 hours: Dinis asked for the takes not picked to be removed; Suno's tools have no trash, so the 96 takes neither best nor liked were filed in the workspace \"Not picked (suno.b)\", nothing deleted. Notícias de Portugal, sung in European Portuguese from PrompTugal.news, went up on SoundCloud (2448067878) outside Fresh From the Blocks; the Portuguese playlist waits for its name. Likes unchanged at ten.",
+     "Mento: the Jamaican country music before ska, with banjo, rumba box and fife, here with sleigh bells. A short lyric ending on a shout."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-12-01T16:48Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Jamaican mento Christmas, acoustic banjo strumming, rumba box bass, bamboo fife melody, maracas and hand drums, sleigh bells, gentle calypso lilt, festive call and response chorus, warm male lead, joyful, 112 bpm",
+      "negative_style": "trap, rap, EDM, synth, heavy metal, autotune, slow ballad, dancehall",
+      "vocal_gender": "male"
+     },
+     "style": "Jamaican mento, Christmas, 112 bpm",
+     "takes": [
+      {
+       "id": "52533c96-5374-42b1-b9d9-d82373328a11",
+       "duration_s": 125,
+       "suno_title": "Ninety-Six in the Cupboard",
+       "cover": "https://cdn2.suno.ai/image_52533c96-5374-42b1-b9d9-d82373328a11.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 108.3,
+        "key": "G major",
+        "lead": [
+         "male lead",
+         "chorus answers"
+        ],
+        "style_match": 4,
+        "christmas": 4,
+        "lyrics_clear": 5,
+        "melody": 4,
+        "mix_clean": 5,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "A clear male-led, mento-like festive song with bright acoustic strumming and an answering chorus; rumba box and fife not unmistakable. Reaches the shouted 'Ninety-six! Merry Christmas!' ending.",
+        "complete_song": true
+       },
+       "downloaded": {
+        "on": "2026-12-01T16:50Z",
+        "by": "suno.b, at Dinis's word in its session (28 Nov: the best sung take of every song to SoundCloud)",
+        "format": "wav",
+        "for": "SoundCloud",
+        "source": "Suno audio-download"
+       },
+       "soundcloud": {
+        "status": "sent to soundcloud.b to upload (public, CC BY), 1 Dec 16:52 UTC",
+        "sha256_of_suno_b_wav": "6d7951004ae4e08f06a6ddf2d79044a0996d351387dc53f04ced8f3223fefd43",
+        "episode": "towards episode 9 (fourth of five)"
+       }
+      },
+      {
+       "id": "19f82959-0542-4791-ad7f-b8461992fa07",
+       "duration_s": 119,
+       "suno_title": "Ninety-Six in the Cupboard",
+       "cover": "https://cdn2.suno.ai/image_19f82959-0542-4791-ad7f-b8461992fa07.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 110,
+        "key": "G major",
+        "lead": [
+         "male lead",
+         "chorus answers"
+        ],
+        "style_match": 4,
+        "christmas": 4,
+        "lyrics_clear": 5,
+        "melody": 4,
+        "mix_clean": 4,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "A jaunty mento-leaning groove with banjo-like picking and hand percussion, short call and response; fife and sleigh bells not prominent. Ends on the shouted 'Merry Christmas!'.",
+        "complete_song": true
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-01",
+        "why": "not the best take of its version and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": "52533c96-5374-42b1-b9d9-d82373328a11",
+     "result": "Take A is it (22 against 21): the cleaner mix, both complete to the shout. Take A published; take B private and filed in Not picked."
+    }
+   ]
+  },
+  {
    "slug": "noticias-de-portugal",
    "title": "Notícias de Portugal",
    "about": "Pop português com guitarra portuguesa, cantado em português de Portugal, sobre as notícias do PrompTugal de 1 de dezembro de 2026. In English: Portuguese pop sung in European Portuguese about PrompTugal.news on 1 December 2026: the Iberian bid for an EU AI gigafactory, Atomico's estimate of 910 million dollars of venture capital, Smartex in Porto and Brussels' Quantum Act proposal.",

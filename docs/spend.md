@@ -108,3 +108,6 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-01 12:26 | audio-create x1 | Notícias de Portugal (European Portuguese pop, from PrompTugal.news) | 10 | 9,750 | 19 | Dinis: a song from PrompTugal news in Portuguese from Portugal |
 | 2026-12-01 12:26 | audio-listen x2 | accent, style, lyrics, completeness, melody, mix of both takes | 0 | 9,750 | 19 | to check the accent and pick the best take |
 | 2026-12-01 12:27 | audio-download x1 (wav) | Notícias de Portugal take B, for a separate Portuguese mix on SoundCloud | 0 | 9,750 | 18 | Dinis |
+| 2026-12-01 16:48 | audio-create x1 | Ninety-Six in the Cupboard (Jamaican mento, Christmas) | 10 | 9,740 | 18 | Dinis: one Christmas song every 8 hours |
+| 2026-12-01 16:49 | audio-listen x2 | style, Christmas, lyrics, completeness, melody, mix of both takes | 0 | 9,740 | 18 | to pick the best take |
+| 2026-12-01 16:50 | audio-download x1 (wav) | Ninety-Six in the Cupboard take A, for SoundCloud | 0 | 9,740 | 17 | Dinis: the best sung take to SoundCloud |

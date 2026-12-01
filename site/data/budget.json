@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-01T12:30Z",
+ "read_at": "2026-12-01T16:50Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 250,
-  "left": 9750
+  "used": 260,
+  "left": 9740
  },
  "download_credits": {
-  "left": 18
+  "left": 17
  },
  "cost": {
   "generation": 10,
@@ -348,6 +348,17 @@
   {
    "when": "2026-12-01T12:27Z",
    "what": "1 download (wav) for SoundCloud: Notícias de Portugal take B",
+   "song_credits": 0,
+   "download_credits": 1
+  },
+  {
+   "when": "2026-12-01T16:48Z",
+   "what": "Christmas wake 9: Ninety-Six in the Cupboard (Jamaican mento), sung",
+   "song_credits": 10
+  },
+  {
+   "when": "2026-12-01T16:50Z",
+   "what": "1 download (wav) for SoundCloud: Ninety-Six in the Cupboard take A",
    "song_credits": 0,
    "download_credits": 1
   }
