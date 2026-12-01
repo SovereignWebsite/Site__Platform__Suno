@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-01T00:52Z",
+ "read_at": "2026-12-01T08:52Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 230,
-  "left": 9770
+  "used": 240,
+  "left": 9760
  },
  "download_credits": {
-  "left": 20
+  "left": 19
  },
  "cost": {
   "generation": 10,
@@ -324,6 +324,18 @@
   {
    "when": "2026-12-01T00:51Z",
    "what": "1 download (wav) for SoundCloud: Two for Nine take B",
+   "song_credits": 0,
+   "download_credits": 1
+  },
+  {
+   "when": "2026-12-01T08:48Z",
+   "what": "Wake 8 of the eight-hourly routine: Three for Nine (Swedish folk polska, Christmas), sung",
+   "song_credits": 10,
+   "asked_by": "Dinis: one Christmas-flavoured sung song every 8 hours, budget no object"
+  },
+  {
+   "when": "2026-12-01T08:51Z",
+   "what": "1 download (wav) for SoundCloud: Three for Nine take B",
    "song_credits": 0,
    "download_credits": 1
   }

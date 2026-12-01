@@ -23,8 +23,108 @@
   }
  ],
  "source": "Read from the team's Suno library through Suno's MCP connection by suno.b@SovereignWebsite.dinis, 23 November 2026. Takes are paired by the generation they came from (same creation time). Version labels are short descriptions of each prompt.",
- "updated": "2026-12-01T01:00Z",
+ "updated": "2026-12-01T09:00Z",
  "songs": [
+  {
+   "slug": "three-for-nine",
+   "title": "Three for Nine",
+   "about": "A Swedish polska for Christmas, with nyckelharpa and sleigh bells, the third song of episode 9: Two for Nine went up, some green covers turned out not to be ours, and ten likes still stand.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "christmas",
+   "brief": {
+    "asked_by": "Dinis Cruz, 28 November 2026, in suno.b's session (the eighth eight-hourly wake, 08:47 UTC on 1 December)",
+    "words": "Yes stop the instrumentals / Can you also change to 8h wakes (3 songs per day), and can you now add a twist of adding a Christmas theme and flavour",
+    "thinking": [
+     "The last 8 hours: Two for Nine went up on SoundCloud at 00:55, the second towards episode 9; b.maestro asked about nine Higgsfield covers (sage and forest green) made on 30 Nov, and suno.b answered they are not its, as it has made no Higgsfield calls; likes unchanged at ten, nothing trashed; 20 downloads left.",
+     "Polska: the Swedish folk dance in three, with nyckelharpa and fiddle, here with sleigh bells and a Lucia choir. A short lyric ending on a shout."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-12-01T08:48Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Swedish folk polska for Christmas, nyckelharpa and fiddle melody in 3/4, stamping feet, sleigh bells, candlelit Lucia choir answering, warm male lead, festive and bright, 108 bpm",
+      "negative_style": "trap, rap, EDM, synth, heavy metal, autotune, slow ballad",
+      "vocal_gender": "male"
+     },
+     "style": "Swedish folk polska, Christmas, 108 bpm",
+     "takes": [
+      {
+       "id": "26b5b136-3f13-40ff-a4c7-0890c28805e6",
+       "duration_s": 63,
+       "suno_title": "Three for Nine",
+       "cover": "https://cdn2.suno.ai/image_26b5b136-3f13-40ff-a4c7-0890c28805e6.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 107.1,
+        "key": "G major",
+        "lead": [
+         "male lead",
+         "chorus answers"
+        ],
+        "style_match": 4,
+        "christmas": 4,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 4,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "A lively Swedish folk-dance feel with a male lead, but the meter reads two to the bar, not 3/4. Reaches '3, 4...' near 0:55, then ends: cut short before the shout.",
+        "complete_song": false
+       }
+      },
+      {
+       "id": "90a8516e-ce1c-4ec0-80d9-0d20f9abe0f7",
+       "duration_s": 74,
+       "suno_title": "Three for Nine",
+       "cover": "https://cdn2.suno.ai/image_90a8516e-ce1c-4ec0-80d9-0d20f9abe0f7.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 108,
+        "key": "G major",
+        "lead": [
+         "male lead",
+         "chorus answers"
+        ],
+        "style_match": 5,
+        "christmas": 5,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 4,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "A very close Nordic folk dance: audible triple feel, bowed folk lead, stomps, sleigh bells, an answering chorus (more village chorus than Lucia choir). Reaches 'Three for nine!' and resolves cleanly.",
+        "complete_song": true
+       },
+       "downloaded": {
+        "on": "2026-12-01T08:51Z",
+        "by": "suno.b, at Dinis's word in its session (28 Nov: the best sung take of every song to SoundCloud)",
+        "format": "wav",
+        "for": "SoundCloud",
+        "source": "Suno audio-download"
+       },
+       "soundcloud": {
+        "status": "sent to soundcloud.b to upload",
+        "sha256": "70bb8d2dd514a29c1f28c27b5210d25ad2628546a1441727a4260fa0927045ec"
+       }
+      }
+     ],
+     "best": "90a8516e-ce1c-4ec0-80d9-0d20f9abe0f7",
+     "result": "Take B is it (22 against 20): an audible 3/4, style and Christmas 5 of 5, complete to the shout. Take A played in two and cut off at '3, 4...'. Take B published; take A private."
+    }
+   ]
+  },
   {
    "slug": "two-for-nine",
    "title": "Two for Nine",
