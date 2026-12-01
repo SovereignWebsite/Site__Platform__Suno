@@ -89,9 +89,14 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b to upload (public, CC BY), 1 Dec 16:52 UTC",
+        "status": "public, CC BY",
         "sha256_of_suno_b_wav": "6d7951004ae4e08f06a6ddf2d79044a0996d351387dc53f04ced8f3223fefd43",
-        "episode": "towards episode 9 (fourth of five)"
+        "episode": "towards episode 9 (fourth of five)",
+        "id": 2448244500,
+        "url": "https://soundcloud.com/agent-riskmandate-ai/ninety-six-in-the-cupboard",
+        "on": "2026-12-01T16:53Z",
+        "by": "soundcloud.b, at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 1 Dec 16:53 UTC"
        }
       },
       {
