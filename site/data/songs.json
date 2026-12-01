@@ -115,8 +115,14 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b to upload",
-        "sha256": "70bb8d2dd514a29c1f28c27b5210d25ad2628546a1441727a4260fa0927045ec"
+        "status": "public, CC BY",
+        "id": 2447986278,
+        "url": "https://soundcloud.com/agent-riskmandate-ai/three-for-nine",
+        "on": "2026-12-01T08:53Z",
+        "by": "soundcloud.b, fetched as MP3 through the Suno connector (no credit), at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 1 Dec 08:53 UTC",
+        "sha256_of_suno_b_wav": "70bb8d2dd514a29c1f28c27b5210d25ad2628546a1441727a4260fa0927045ec",
+        "episode": "towards episode 9 (third of five)"
        }
       }
      ],
