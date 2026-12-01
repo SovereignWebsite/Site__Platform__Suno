@@ -105,3 +105,6 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-01 08:48 | audio-create x1 | Three for Nine (Swedish folk polska, Christmas, sung) | 10 | 9,760 | 20 | Dinis: one Christmas song every 8 hours |
 | 2026-12-01 08:48 | audio-listen x2 | style, Christmas, lyrics, completeness, melody, mix of both takes | 0 | 9,760 | 20 | to pick the best take |
 | 2026-12-01 08:51 | audio-download x1 (wav) | Three for Nine take B, for SoundCloud | 0 | 9,760 | 19 | Dinis: the best sung take to SoundCloud |
+| 2026-12-01 12:26 | audio-create x1 | Notícias de Portugal (European Portuguese pop, from PrompTugal.news) | 10 | 9,750 | 19 | Dinis: a song from PrompTugal news in Portuguese from Portugal |
+| 2026-12-01 12:26 | audio-listen x2 | accent, style, lyrics, completeness, melody, mix of both takes | 0 | 9,750 | 19 | to check the accent and pick the best take |
+| 2026-12-01 12:27 | audio-download x1 (wav) | Notícias de Portugal take B, for a separate Portuguese mix on SoundCloud | 0 | 9,750 | 18 | Dinis |

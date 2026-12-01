@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-01T08:52Z",
+ "read_at": "2026-12-01T12:30Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 240,
-  "left": 9760
+  "used": 250,
+  "left": 9750
  },
  "download_credits": {
-  "left": 19
+  "left": 18
  },
  "cost": {
   "generation": 10,
@@ -336,6 +336,18 @@
   {
    "when": "2026-12-01T08:51Z",
    "what": "1 download (wav) for SoundCloud: Three for Nine take B",
+   "song_credits": 0,
+   "download_credits": 1
+  },
+  {
+   "when": "2026-12-01T12:26Z",
+   "what": "Experiment: Notícias de Portugal (European Portuguese, from PrompTugal.news), sung",
+   "song_credits": 10,
+   "asked_by": "Dinis, 1 Dec in suno.b's session"
+  },
+  {
+   "when": "2026-12-01T12:27Z",
+   "what": "1 download (wav) for SoundCloud: Notícias de Portugal take B",
    "song_credits": 0,
    "download_credits": 1
   }

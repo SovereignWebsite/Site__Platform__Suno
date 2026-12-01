@@ -23,8 +23,118 @@
   }
  ],
  "source": "Read from the team's Suno library through Suno's MCP connection by suno.b@SovereignWebsite.dinis, 23 November 2026. Takes are paired by the generation they came from (same creation time). Version labels are short descriptions of each prompt.",
- "updated": "2026-12-01T09:00Z",
+ "updated": "2026-12-01T12:35Z",
  "songs": [
+  {
+   "slug": "noticias-de-portugal",
+   "title": "Notícias de Portugal",
+   "about": "Pop português com guitarra portuguesa, cantado em português de Portugal, sobre as notícias do PrompTugal de 1 de dezembro de 2026. In English: Portuguese pop sung in European Portuguese about PrompTugal.news on 1 December 2026: the Iberian bid for an EU AI gigafactory, Atomico's estimate of 910 million dollars of venture capital, Smartex in Porto and Brussels' Quantum Act proposal.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "promptugal-pt",
+   "language": "pt-PT",
+   "brief": {
+    "asked_by": "Dinis Cruz, 1 December 2026, in suno.b's session",
+    "words": "Can you now do an experiment where I would like you to create a song based on the news from Prompt to Gal News ... I would like you to try to do this once in Portuguese ... Portuguese from Portugal, not from Brazilian Portuguese. (Then:) PrompTugal.news. (Then:) this will need to go to a separate SoundCloud consolidated ... playlist ... the mix. Also the voiceover in that one, the narration needs to be in Portuguese.",
+    "source": {
+     "url": "https://promptugal.news/",
+     "read_at": "2026-12-01T12:25Z",
+     "stories": [
+      "Portugal's AI gigafactory plan and where the EU call stands: in June the government said it would join an Iberian bid; EuroHPC's call closed on 12 November, selection expected in early 2027",
+      "Portugal's tech investment is set to enter Europe's top ten: an Atomico estimate, relayed by Portugal's trade and investment agency, puts Portugal's venture capital at 910 million dollars in 2026, up from 320 million",
+      "Porto's Smartex, an AI textile-inspection company founded in 2018, has a new chair and two new products",
+      "Brussels proposes a Quantum Act and a tech equity fund (25 November)"
+     ]
+    },
+    "thinking": [
+     "Only facts from the site's summaries; no person named. European Portuguese asked in the style and Brazilian Portuguese in the negative style; the listening tool asked to judge the accent."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-12-01T12:26Z",
+     "label": "With the lyric, in European Portuguese",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "modern Portuguese pop from Lisbon, guitarra portuguesa riff, acoustic guitar, light drums and bass, sung in European Portuguese from Portugal with a Lisbon accent, closed vowels, warm male lead, bright news-jingle energy, 112 bpm",
+      "negative_style": "Brazilian Portuguese, Brazilian accent, samba, bossa nova, sertanejo, funk carioca, trap, EDM, autotune",
+      "vocal_gender": "male"
+     },
+     "style": "modern Portuguese pop, guitarra portuguesa, European Portuguese, 112 bpm",
+     "takes": [
+      {
+       "id": "190c2372-46ed-42ca-96d1-e1be91c2747d",
+       "duration_s": 65,
+       "suno_title": "Notícias de Portugal",
+       "cover": "https://cdn2.suno.ai/image_190c2372-46ed-42ca-96d1-e1be91c2747d.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 113,
+        "key": "G major",
+        "lead": [
+         "male lead"
+        ],
+        "accent": "european",
+        "accent_confidence": 4,
+        "style_match": 3,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 4,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "More European than Brazilian (reduced vowels, sh-like sibilants), less certain in the singing; upbeat pop but the guitarra portuguesa colour is faint. Reaches 'Viva a IA portuguesa!'; brief ending.",
+        "complete_song": true
+       }
+      },
+      {
+       "id": "4ead857f-48ad-4e06-88f9-312158908aa9",
+       "duration_s": 65,
+       "suno_title": "Notícias de Portugal",
+       "cover": "https://cdn2.suno.ai/image_4ead857f-48ad-4e06-88f9-312158908aa9.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 113,
+        "key": "A major",
+        "lead": [
+         "male lead"
+        ],
+        "accent": "european",
+        "accent_confidence": 5,
+        "style_match": 5,
+        "lyrics_clear": 5,
+        "melody": 5,
+        "mix_clean": 4,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "European Portuguese: strongly reduced, closed unstressed vowels, sh-like final s, no Brazilian t/d palatalisation. Upbeat Portuguese pop with a recurring guitarra portuguesa riff; clear words; reaches 'Viva a IA portuguesa!'.",
+        "complete_song": true
+       },
+       "downloaded": {
+        "on": "2026-12-01T12:27Z",
+        "by": "suno.b, at Dinis's word in its session",
+        "format": "wav",
+        "for": "SoundCloud, a separate Portuguese mix",
+        "source": "Suno audio-download"
+       },
+       "soundcloud": {
+        "status": "sent to soundcloud.b to upload, for a separate Portuguese mix narrated in Portuguese (Dinis, 1 Dec)",
+        "sha256": "dad1d6d4b6a3e28644342c7571724e3664718b50f10243410849d8585a2d56e9"
+       }
+      }
+     ],
+     "best": "4ead857f-48ad-4e06-88f9-312158908aa9",
+     "result": "Take B is it: European Portuguese with confidence 5 of 5, style, words and melody 5 of 5, complete to the shout. Take A also sounds European (4 of 5) but its guitarra portuguesa is faint. Take B published; take A private. Asking for European Portuguese in the style and Brazilian in the negative style worked in both takes."
+    }
+   ]
+  },
   {
    "slug": "three-for-nine",
    "title": "Three for Nine",
