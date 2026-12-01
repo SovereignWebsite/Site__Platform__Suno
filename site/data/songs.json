@@ -131,8 +131,13 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b to upload, for a separate Portuguese mix narrated in Portuguese (Dinis, 1 Dec)",
-        "sha256": "dad1d6d4b6a3e28644342c7571724e3664718b50f10243410849d8585a2d56e9"
+        "status": "public, CC BY",
+        "sha256": "dad1d6d4b6a3e28644342c7571724e3664718b50f10243410849d8585a2d56e9",
+        "id": 2448067878,
+        "url": "https://soundcloud.com/agent-riskmandate-ai/noticias-de-portugal",
+        "on": "2026-12-01",
+        "by": "soundcloud.b",
+        "playlist": "separate Portuguese playlist, not Fresh From the Blocks; name pending with Dinis"
        }
       }
      ],
