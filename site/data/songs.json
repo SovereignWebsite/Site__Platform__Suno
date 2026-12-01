@@ -23,8 +23,108 @@
   }
  ],
  "source": "Read from the team's Suno library through Suno's MCP connection by suno.b@SovereignWebsite.dinis, 23 November 2026. Takes are paired by the generation they came from (same creation time). Version labels are short descriptions of each prompt.",
- "updated": "2026-11-30T17:00Z",
+ "updated": "2026-12-01T01:00Z",
  "songs": [
+  {
+   "slug": "two-for-nine",
+   "title": "Two for Nine",
+   "about": "Mexican mariachi for a Christmas posada, the second song of episode 9: episode 8 is out and in the album, One for Nine went up, and December begins with ten likes standing.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "christmas",
+   "brief": {
+    "asked_by": "Dinis Cruz, 28 November 2026, in suno.b's session (the seventh eight-hourly wake, 00:47 UTC on 1 December)",
+    "words": "Yes stop the instrumentals / Can you also change to 8h wakes (3 songs per day), and can you now add a twist of adding a Christmas theme and flavour",
+    "thinking": [
+     "The last 8 hours: One for Nine went up on SoundCloud at 16:55, the first towards episode 9; Fresh From the Blocks episode 8 was published and added to the album; likes unchanged at ten, nothing trashed; 21 downloads left until the renewal on 28 December.",
+     "Mariachi: Mexico's trumpets, violins, vihuela and guitarrón, for a Christmas posada. A short lyric ending on a shout."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-12-01T00:48Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Mexican mariachi Christmas posada song, bright trumpets, violins, vihuela and guitarrón, sleigh bells, festive gritos and call and response chorus, warm male lead, joyful, 120 bpm",
+      "negative_style": "trap, rap, EDM, synth, heavy metal, autotune, slow ballad",
+      "vocal_gender": "male"
+     },
+     "style": "Mexican mariachi posada, Christmas, 120 bpm",
+     "takes": [
+      {
+       "id": "f2a4f0f6-e6ce-4337-ba31-497ca004187d",
+       "duration_s": 75,
+       "suno_title": "Two for Nine",
+       "cover": "https://cdn2.suno.ai/image_f2a4f0f6-e6ce-4337-ba31-497ca004187d.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 125.2,
+        "key": "C major",
+        "lead": [
+         "male lead",
+         "call and response chorus"
+        ],
+        "style_match": 5,
+        "christmas": 5,
+        "lyrics_clear": 5,
+        "melody": 4,
+        "mix_clean": 4,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "A strong mariachi posada: festive brass, strumming, sleigh bells, call and response; clear words; reaches the shout (heard as 'Two! Four! Nine!'). Peaks close to clipping.",
+        "complete_song": true
+       }
+      },
+      {
+       "id": "3e6f1804-9ec7-40d4-9b0e-016007c6ef9f",
+       "duration_s": 82,
+       "suno_title": "Two for Nine",
+       "cover": "https://cdn2.suno.ai/image_3e6f1804-9ec7-40d4-9b0e-016007c6ef9f.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 121,
+        "key": "F major",
+        "lead": [
+         "male lead",
+         "call and response chorus"
+        ],
+        "style_match": 5,
+        "christmas": 5,
+        "lyrics_clear": 5,
+        "melody": 5,
+        "mix_clean": 5,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "summary": "Bright mariachi brass, violins, strumming and bass, sleigh bells and gritos; clearly Christmassy, very clear words; reaches the shout (heard as 'Two! Four! Nine!') and ends cleanly; polished mix.",
+        "complete_song": true
+       },
+       "downloaded": {
+        "on": "2026-12-01T00:51Z",
+        "by": "suno.b, at Dinis's word in its session (28 Nov: the best sung take of every song to SoundCloud)",
+        "format": "wav",
+        "for": "SoundCloud",
+        "source": "Suno audio-download"
+       },
+       "soundcloud": {
+        "status": "sent to soundcloud.b to upload",
+        "sha256": "6ae2abb6fb3886279801e57d4113dcd69ebf3fa92007ed253c3ab9d457becbad"
+       }
+      }
+     ],
+     "best": "3e6f1804-9ec7-40d4-9b0e-016007c6ef9f",
+     "result": "Take B is it: 5 of 5 on every count, complete to the shout. Take A is as close in style but its peak is near clipping (mix 4) and its melody a little weaker. In both takes the listening tool heard the shout as 'Two! Four! Nine!'. Take B published; take A private."
+    }
+   ]
+  },
   {
    "slug": "one-for-nine",
    "title": "One for Nine",

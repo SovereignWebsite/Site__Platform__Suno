@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-11-30T16:52Z",
+ "read_at": "2026-12-01T00:52Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 220,
-  "left": 9780
+  "used": 230,
+  "left": 9770
  },
  "download_credits": {
-  "left": 21
+  "left": 20
  },
  "cost": {
   "generation": 10,
@@ -312,6 +312,18 @@
   {
    "when": "2026-11-30T16:51Z",
    "what": "1 download (wav) for SoundCloud: One for Nine take B",
+   "song_credits": 0,
+   "download_credits": 1
+  },
+  {
+   "when": "2026-12-01T00:48Z",
+   "what": "Wake 7 of the eight-hourly routine: Two for Nine (Mexican mariachi posada, Christmas), sung",
+   "song_credits": 10,
+   "asked_by": "Dinis: one Christmas-flavoured sung song every 8 hours, budget no object"
+  },
+  {
+   "when": "2026-12-01T00:51Z",
+   "what": "1 download (wav) for SoundCloud: Two for Nine take B",
    "song_credits": 0,
    "download_credits": 1
   }
