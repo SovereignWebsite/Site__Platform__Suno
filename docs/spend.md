@@ -118,3 +118,7 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-02 00:49 | audio-create x1 | Eighteen Under v2, style held tighter | 10 | 9,695 | 14 | the first version missed the style |
 | 2026-12-02 00:49 | audio-listen x4 | style, Christmas, lyrics, completeness of all four takes | 0 | 9,695 | 14 | to pick the best take |
 | 2026-12-02 00:50 | audio-download x1 (wav) | Eighteen Under v2 take A, for SoundCloud | 0 | 9,695 | 13 | Dinis: the best sung take to SoundCloud |
+| 2026-12-02 08:48 | (not suno.b) | one download credit spent between 00:53 and 08:48 UTC by another session; asked soundcloud.b | 0 | 9,695 | 12 | to be confirmed |
+| 2026-12-02 08:48 | audio-create x1 | One for Ten (Ethiopian ethio-jazz, Christmas) | 10 | 9,685 | 12 | Dinis: one Christmas song every 8 hours |
+| 2026-12-02 08:49 | audio-listen x2 | style, Christmas, lyrics, completeness of both takes | 0 | 9,685 | 12 | to pick the best take |
+| 2026-12-02 08:50 | audio-download x1 (wav) | One for Ten take B, for SoundCloud | 0 | 9,685 | 11 | Dinis: the best sung take to SoundCloud |

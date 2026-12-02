@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-02T00:53Z",
+ "read_at": "2026-12-02T08:53Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 305,
-  "left": 9695
+  "used": 315,
+  "left": 9685
  },
  "download_credits": {
-  "left": 13
+  "left": 11
  },
  "cost": {
   "generation": 10,
@@ -387,6 +387,23 @@
   {
    "when": "2026-12-02T00:50Z",
    "what": "1 download (wav) for SoundCloud: Eighteen Under v2 take A",
+   "song_credits": 0,
+   "download_credits": 1
+  },
+  {
+   "when": "2026-12-02T08:48Z",
+   "what": "Download credits read 12, not 13: one spent between 00:53 and 08:48 UTC, not by suno.b (asked soundcloud.b)",
+   "song_credits": 0,
+   "download_credits": 1
+  },
+  {
+   "when": "2026-12-02T08:48Z",
+   "what": "Christmas wake 11: One for Ten (Ethiopian ethio-jazz), sung",
+   "song_credits": 10
+  },
+  {
+   "when": "2026-12-02T08:50Z",
+   "what": "1 download (wav) for SoundCloud: One for Ten take B",
    "song_credits": 0,
    "download_credits": 1
   }

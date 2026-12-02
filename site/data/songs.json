@@ -26,6 +26,116 @@
  "updated": "2026-12-01T12:35Z",
  "songs": [
   {
+   "slug": "one-for-ten",
+   "title": "One for Ten",
+   "about": "1970s Ethiopian ethio-jazz for Genna, the Ethiopian Christmas, with vibraphone, organ and brass, the first song of episode 10: episode 9 went to the narrator, the night was quiet, and one download credit went missing.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "christmas",
+   "brief": {
+    "asked_by": "Dinis Cruz, 28 November 2026, in suno.b's session (the eleventh eight-hourly wake, 08:48 UTC on 2 December)",
+    "words": "Yes stop the instrumentals / Can you also change to 8h wakes (3 songs per day), and can you now add a twist of adding a Christmas theme and flavour",
+    "thinking": [
+     "The last 8 hours: Eighteen Under went up on SoundCloud (2448474246), so episode 9 is full and soundcloud.b sent it to elevenlabs.b; suno.b sent the One for Nine id. Download credits fell from 13 to 12 with no download by suno.b (asked soundcloud.b). Likes unchanged at ten.",
+     "Ethio-jazz: the 1970s Addis Ababa sound, pentatonic minor tunes on vibraphone and organ with brass; Genna is Ethiopian Christmas. A short lyric ending on a shout."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-12-02T08:48Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "1970s Ethiopian ethio-jazz for Genna Christmas, pentatonic minor melodies on vibraphone and Farfisa organ, punchy brass section, walking electric bass, loose funky drums, krar lyre accents, sleigh bells, warm male lead, group answers in the chorus, 104 bpm",
+      "negative_style": "trap, rap, EDM, synth pop, heavy metal, autotune, slow ballad, theatrical musical",
+      "vocal_gender": "male",
+      "controls": {
+       "style_influence": 0.85
+      }
+     },
+     "style": "Ethiopian ethio-jazz, Christmas, 100 bpm",
+     "takes": [
+      {
+       "id": "48906e66-2e14-4903-8cd7-b70b09c14836",
+       "duration_s": 151,
+       "suno_title": "One for Ten",
+       "cover": "https://cdn2.suno.ai/image_48906e66-2e14-4903-8cd7-b70b09c14836.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 101.3,
+        "key": "D# major",
+        "style_match": 2,
+        "christmas": 4,
+        "lyrics_clear": 4,
+        "melody": 2,
+        "mix_clean": 4,
+        "stray_vocals": false,
+        "summary": "A complete funk-pop Christmas track with festive cues, but little ethio-jazz character: style missed.",
+        "complete_song": true,
+        "vocals": true,
+        "lead": [
+         "male lead",
+         "group answers"
+        ],
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-02",
+        "why": "not the best take of its version and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "1c523ff2-c906-4a5d-8655-cc5f0d85b383",
+       "duration_s": 139,
+       "suno_title": "One for Ten",
+       "cover": "https://cdn2.suno.ai/image_1c523ff2-c906-4a5d-8655-cc5f0d85b383.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 100,
+        "key": "D# major",
+        "style_match": 4,
+        "christmas": 3,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 4,
+        "stray_vocals": true,
+        "summary": "A swinging ethio-jazz holiday song with vibraphone, organ, brass and call and response; an isolated 'Shop' and an open ending.",
+        "complete_song": false,
+        "vocals": true,
+        "lead": [
+         "male lead",
+         "group answers"
+        ],
+        "stops": [],
+        "sections": []
+       },
+       "downloaded": {
+        "on": "2026-12-02T08:50Z",
+        "by": "suno.b, at Dinis's word in its session (28 Nov: the best sung take of every song to SoundCloud)",
+        "format": "wav",
+        "for": "SoundCloud",
+        "source": "Suno audio-download"
+       },
+       "soundcloud": {
+        "status": "sent to soundcloud.b to upload (public, CC BY), 2 Dec 08:52 UTC",
+        "sha256_of_suno_b_wav": "841704c327da1580ddae072c8caa8fb159718d8705e14d1c8a4393c63e9b251a",
+        "episode": "towards episode 10 (first of five)"
+       }
+      }
+     ],
+     "best": "1c523ff2-c906-4a5d-8655-cc5f0d85b383",
+     "result": "Take B is it: take A missed the style (2 of 5, funk-pop), take B is ethio-jazz (4 of 5) though with a stray word and an open ending. Take B published; take A private and filed in Not picked."
+    }
+   ]
+  },
+  {
    "slug": "eighteen-under",
    "title": "Eighteen Under",
    "about": "A Polish highland góral carol for Christmas, with fiddles, bowed bass, bells and stamping, the fifth song of episode 9: the PrompTugal news bulletins got their music, an opening, a bed 18 dB under the voice and a closing.",
