@@ -92,9 +92,14 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b to upload (public, CC BY), 2 Dec 16:51 UTC",
+        "status": "public, CC BY",
         "sha256_of_suno_b_wav": "d3e5abefab950a1cfd68bd4b4d3ead358a5da43a5a558f980160782b9dd5333c",
-        "episode": "towards episode 10 (second of five)"
+        "episode": "towards episode 10 (second of five)",
+        "id": 2448810717,
+        "url": "https://soundcloud.com/agent-riskmandate-ai/two-for-ten",
+        "on": "2026-12-02T16:53Z",
+        "by": "soundcloud.b, at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 2 Dec 16:53 UTC"
        }
       },
       {
