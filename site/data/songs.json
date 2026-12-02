@@ -175,9 +175,14 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b to upload (public, CC BY), 2 Dec 00:52 UTC",
+        "status": "public, CC BY",
         "sha256_of_suno_b_wav": "e168820cbd20c2af923536aed4086069a40f94e9acd6aea89892a201e0f0399d",
-        "episode": "towards episode 9 (fifth of five)"
+        "episode": "towards episode 9 (fifth of five)",
+        "id": 2448474246,
+        "url": "https://soundcloud.com/agent-riskmandate-ai/eighteen-under",
+        "on": "2026-12-02T00:55Z",
+        "by": "soundcloud.b, at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 2 Dec 00:55 UTC"
        }
       },
       {
