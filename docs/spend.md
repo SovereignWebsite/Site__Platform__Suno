@@ -111,3 +111,6 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-01 16:48 | audio-create x1 | Ninety-Six in the Cupboard (Jamaican mento, Christmas) | 10 | 9,740 | 18 | Dinis: one Christmas song every 8 hours |
 | 2026-12-01 16:49 | audio-listen x2 | style, Christmas, lyrics, completeness, melody, mix of both takes | 0 | 9,740 | 18 | to pick the best take |
 | 2026-12-01 16:50 | audio-download x1 (wav) | Ninety-Six in the Cupboard take A, for SoundCloud | 0 | 9,740 | 17 | Dinis: the best sung take to SoundCloud |
+| 2026-12-02 00:13 | audio-create x3 (instrumental) | PrompTugal bulletin set: opening, bed, closing | 25 | 9,715 | 17 | Dinis: "yes, make the Portuguese set" |
+| 2026-12-02 00:14 | audio-listen x6 | fit for a news bulletin, all six takes | 0 | 9,715 | 17 | to pick the best take of each |
+| 2026-12-02 00:15 | audio-download x3 (wav) | the three picks, for soundcloud.b and elevenlabs.b | 0 | 9,715 | 14 | Dinis |

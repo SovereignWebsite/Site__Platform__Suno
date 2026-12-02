@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-01T16:50Z",
+ "read_at": "2026-12-02T00:16Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 260,
-  "left": 9740
+  "used": 285,
+  "left": 9715
  },
  "download_credits": {
-  "left": 17
+  "left": 14
  },
  "cost": {
   "generation": 10,
@@ -361,6 +361,18 @@
    "what": "1 download (wav) for SoundCloud: Ninety-Six in the Cupboard take A",
    "song_credits": 0,
    "download_credits": 1
+  },
+  {
+   "when": "2026-12-02T00:13Z",
+   "what": "PrompTugal bulletin set: opening, bed and closing (3 instrumental generations)",
+   "song_credits": 25,
+   "asked_by": "Dinis, 2 Dec in suno.b's session"
+  },
+  {
+   "when": "2026-12-02T00:15Z",
+   "what": "3 downloads (wav) of the bulletin set picks, for soundcloud.b and elevenlabs.b",
+   "song_credits": 0,
+   "download_credits": 3
   }
  ],
  "limit_note": "No working limit: Dinis, 25 Nov, \"the point here is to use all the credits\". Downloads only for takes picked for release. From 28 Nov, Dinis: upload the liked songs and the best sung take of each other song to SoundCloud, so each SoundCloud song takes one download."

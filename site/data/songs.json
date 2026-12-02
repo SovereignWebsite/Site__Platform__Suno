@@ -26,6 +26,265 @@
  "updated": "2026-12-01T12:35Z",
  "songs": [
   {
+   "slug": "promptugal-bulletin-set",
+   "title": "PrompTugal Bulletin Set",
+   "about": "Three instrumental pieces for the PrompTugal news bulletins: an opening sting, a loopable bed to sit under the voice, and a closing sting, in a modern Lisbon news style. Kept private on Suno; used by soundcloud.b and elevenlabs.b.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": null,
+   "series": "promptugal-bulletin",
+   "brief": {
+    "asked_by": "Dinis Cruz, 2 December 2026, in suno.b's session",
+    "words": "yes, make the Portuguese set",
+    "thinking": [
+     "conductor.b relayed the bulletin project (accounts F and B, twice a day); Dinis had suggested newsreel-style instrumentals. suno.b proposed a Portuguese set (opening, bed, closing) and a 1940s newsreel fallback; Dinis chose the Portuguese set.",
+     "Three instrumental generations with target lengths of 15, 90 and 20 seconds; Suno charged 25 song credits in all, less than the 30 quoted, as the short clips cost less."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-12-02T00:13Z",
+     "label": "Opening sting",
+     "model": "v6",
+     "prompt": {
+      "mode": "custom, instrumental",
+      "style": "short news bulletin opening sting, modern Lisbon news ident, bright guitarra portuguesa motif of four notes, rising pulse of muted pizzicato strings and soft synth pad, light timpani hit, confident and clean, ends on a clear resolved chord, broadcast quality, 100 bpm",
+      "negative_style": "vocals, singing, choir, humming, spoken words, rock guitar, heavy drums, EDM drop, lo-fi",
+      "duration": 15,
+      "duration_strict": false
+     },
+     "style": "Opening sting",
+     "takes": [
+      {
+       "id": "49fa00bc-0bde-455f-99e2-83d1e5dfc4e0",
+       "duration_s": 7,
+       "suno_title": "PrompTugal: Abertura",
+       "cover": "https://cdn2.suno.ai/image_49fa00bc-0bde-455f-99e2-83d1e5dfc4e0.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 101.1,
+        "key": "E minor",
+        "vocals": false,
+        "motif_clear": 4,
+        "clean_start": 5,
+        "resolved_end": 5,
+        "mix_clean": 5,
+        "fit_for_purpose": 4,
+        "summary": "A clean, resolved 7-second ident with a clear brisk motif; its palette leans orchestral and electronic more than Portuguese guitar.",
+        "complete_song": true,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "instrumental"
+        ]
+       },
+       "downloaded": {
+        "on": "2026-12-02T00:15Z",
+        "by": "suno.b, at Dinis's word in its session (2 Dec: \"yes, make the Portuguese set\")",
+        "format": "wav",
+        "for": "PrompTugal news bulletins (soundcloud.b and elevenlabs.b)",
+        "source": "Suno audio-download",
+        "sha256": "2cfea41f347e36ce6478b4f1766c6a9a5203e257ffe2000bbf5cb02c84e8ef12"
+       }
+      },
+      {
+       "id": "abff7169-515a-4d75-a62e-b460ba741246",
+       "duration_s": 8,
+       "suno_title": "PrompTugal: Abertura",
+       "cover": "https://cdn2.suno.ai/image_abff7169-515a-4d75-a62e-b460ba741246.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 100,
+        "key": "D# major",
+        "vocals": false,
+        "motif_clear": 3,
+        "clean_start": 5,
+        "resolved_end": 5,
+        "mix_clean": 4,
+        "fit_for_purpose": 4,
+        "summary": "A polished ident with a clean start and resolved end; the plucked motif does not sound distinctly Portuguese.",
+        "complete_song": true,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "instrumental"
+        ]
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-02",
+        "why": "not the best take of its version and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": "49fa00bc-0bde-455f-99e2-83d1e5dfc4e0",
+     "result": "Take A (23 against 21): clearer motif and cleaner mix."
+    },
+    {
+     "n": 2,
+     "made": "2026-12-02T00:13Z",
+     "label": "Bed under the voice",
+     "model": "v6",
+     "prompt": {
+      "mode": "custom, instrumental",
+      "style": "news bulletin underscore bed for a voice to sit on, modern Lisbon newsroom, steady muted pizzicato strings, soft warm synth pad, light ticking percussion, a sparse guitarra portuguesa motif only now and then, no melody peaks, even dynamics, loopable, unobtrusive and clean, 100 bpm",
+      "negative_style": "vocals, singing, choir, humming, spoken words, loud lead melody, rock guitar, heavy drums, EDM drop, build-ups, lo-fi",
+      "duration": 90,
+      "duration_strict": false
+     },
+     "style": "Bed under the voice",
+     "takes": [
+      {
+       "id": "2492e4a7-7faf-445f-b227-d3a8acdfce14",
+       "duration_s": 90,
+       "suno_title": "PrompTugal: Fundo",
+       "cover": "https://cdn2.suno.ai/image_2492e4a7-7faf-445f-b227-d3a8acdfce14.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 99.7,
+        "key": "C minor",
+        "vocals": false,
+        "even_dynamics": 5,
+        "voice_friendly": 5,
+        "loopable": 5,
+        "mix_clean": 5,
+        "fit_for_purpose": 5,
+        "summary": "A clean, steady bed with room for narration; the end joins the start for looping.",
+        "complete_song": true,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "instrumental"
+        ]
+       },
+       "downloaded": {
+        "on": "2026-12-02T00:15Z",
+        "by": "suno.b, at Dinis's word in its session (2 Dec: \"yes, make the Portuguese set\")",
+        "format": "wav",
+        "for": "PrompTugal news bulletins (soundcloud.b and elevenlabs.b)",
+        "source": "Suno audio-download",
+        "sha256": "8cc07e0f04588f1809131422982994af80072e2c8618d8ff46bd8cdaebc99d42"
+       }
+      },
+      {
+       "id": "351d2a60-2996-4666-a1ab-73823212f3ab",
+       "duration_s": 89,
+       "suno_title": "PrompTugal: Fundo",
+       "cover": "https://cdn2.suno.ai/image_351d2a60-2996-4666-a1ab-73823212f3ab.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 100,
+        "key": "C minor",
+        "vocals": false,
+        "even_dynamics": 4,
+        "voice_friendly": 2,
+        "loopable": 1,
+        "mix_clean": 3,
+        "fit_for_purpose": 2,
+        "summary": "A busy bright guitar line competes with speech, and the fading end does not loop.",
+        "complete_song": true,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "instrumental"
+        ]
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-02",
+        "why": "not the best take of its version and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": "2492e4a7-7faf-445f-b227-d3a8acdfce14",
+     "result": "Take A (25 against 12): voice-friendly and loopable; take B competes with speech."
+    },
+    {
+     "n": 3,
+     "made": "2026-12-02T00:13Z",
+     "label": "Closing sting",
+     "model": "v6",
+     "prompt": {
+      "mode": "custom, instrumental",
+      "style": "short news bulletin closing sting, modern Lisbon news outro, the four-note guitarra portuguesa motif returns over muted pizzicato strings and soft synth pad, gentle timpani, settles and resolves on a final held chord, clean ending, broadcast quality, 100 bpm",
+      "negative_style": "vocals, singing, choir, humming, spoken words, rock guitar, heavy drums, EDM drop, fade-in, lo-fi",
+      "duration": 20,
+      "duration_strict": false
+     },
+     "style": "Closing sting",
+     "takes": [
+      {
+       "id": "205ed658-00e2-43aa-b8be-a800b40c0c2d",
+       "duration_s": 11,
+       "suno_title": "PrompTugal: Fecho",
+       "cover": "https://cdn2.suno.ai/image_205ed658-00e2-43aa-b8be-a800b40c0c2d.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 100,
+        "key": "D# major",
+        "vocals": false,
+        "motif_clear": 5,
+        "clean_start": 5,
+        "resolved_end": 5,
+        "mix_clean": 4,
+        "fit_for_purpose": 5,
+        "summary": "A concise outro with a clear returning motif and held-chord end; peaks close to full scale.",
+        "complete_song": true,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "instrumental"
+        ]
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-02",
+        "why": "not the best take of its version and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "b893b001-1442-4089-9470-b747b9962d60",
+       "duration_s": 20,
+       "suno_title": "PrompTugal: Fecho",
+       "cover": "https://cdn2.suno.ai/image_b893b001-1442-4089-9470-b747b9962d60.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 100,
+        "key": "C major",
+        "vocals": false,
+        "motif_clear": 5,
+        "clean_start": 4,
+        "resolved_end": 5,
+        "mix_clean": 5,
+        "fit_for_purpose": 5,
+        "summary": "A polished outro with a clear plucked motif and a clean, resolved held-chord end.",
+        "complete_song": true,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "instrumental"
+        ]
+       },
+       "downloaded": {
+        "on": "2026-12-02T00:15Z",
+        "by": "suno.b, at Dinis's word in its session (2 Dec: \"yes, make the Portuguese set\")",
+        "format": "wav",
+        "for": "PrompTugal news bulletins (soundcloud.b and elevenlabs.b)",
+        "source": "Suno audio-download",
+        "sha256": "f846f62bf12ac6686eba946888372d955b1b6c0686a355bd05d38e0bf9c03f34"
+       }
+      }
+     ],
+     "best": "b893b001-1442-4089-9470-b747b9962d60",
+     "result": "A tie (24 each), settled on the cleaner mix: take B. Its C major also sits with the bed's C minor."
+    }
+   ]
+  },
+  {
    "slug": "ninety-six-in-the-cupboard",
    "title": "Ninety-Six in the Cupboard",
    "about": "A Jamaican mento for Christmas, with banjo, rumba box and sleigh bells, the fourth song of episode 9: the 96 takes not picked went into a cupboard (a Suno workspace, as there is no bin to press), and a song from the Lisbon news went up on a shelf of its own.",
