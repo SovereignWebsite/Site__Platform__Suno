@@ -114,3 +114,7 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-02 00:13 | audio-create x3 (instrumental) | PrompTugal bulletin set: opening, bed, closing | 25 | 9,715 | 17 | Dinis: "yes, make the Portuguese set" |
 | 2026-12-02 00:14 | audio-listen x6 | fit for a news bulletin, all six takes | 0 | 9,715 | 17 | to pick the best take of each |
 | 2026-12-02 00:15 | audio-download x3 (wav) | the three picks, for soundcloud.b and elevenlabs.b | 0 | 9,715 | 14 | Dinis |
+| 2026-12-02 00:48 | audio-create x1 | Eighteen Under v1 (Polish góral carol, Christmas): style missed | 10 | 9,705 | 14 | Dinis: one Christmas song every 8 hours |
+| 2026-12-02 00:49 | audio-create x1 | Eighteen Under v2, style held tighter | 10 | 9,695 | 14 | the first version missed the style |
+| 2026-12-02 00:49 | audio-listen x4 | style, Christmas, lyrics, completeness of all four takes | 0 | 9,695 | 14 | to pick the best take |
+| 2026-12-02 00:50 | audio-download x1 (wav) | Eighteen Under v2 take A, for SoundCloud | 0 | 9,695 | 13 | Dinis: the best sung take to SoundCloud |

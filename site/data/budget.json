@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-02T00:16Z",
+ "read_at": "2026-12-02T00:53Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 285,
-  "left": 9715
+  "used": 305,
+  "left": 9695
  },
  "download_credits": {
-  "left": 14
+  "left": 13
  },
  "cost": {
   "generation": 10,
@@ -373,6 +373,22 @@
    "what": "3 downloads (wav) of the bulletin set picks, for soundcloud.b and elevenlabs.b",
    "song_credits": 0,
    "download_credits": 3
+  },
+  {
+   "when": "2026-12-02T00:48Z",
+   "what": "Christmas wake 10: Eighteen Under (Polish góral carol), version 1, style missed",
+   "song_credits": 10
+  },
+  {
+   "when": "2026-12-02T00:49Z",
+   "what": "Eighteen Under version 2, style held tighter",
+   "song_credits": 10
+  },
+  {
+   "when": "2026-12-02T00:50Z",
+   "what": "1 download (wav) for SoundCloud: Eighteen Under v2 take A",
+   "song_credits": 0,
+   "download_credits": 1
   }
  ],
  "limit_note": "No working limit: Dinis, 25 Nov, \"the point here is to use all the credits\". Downloads only for takes picked for release. From 28 Nov, Dinis: upload the liked songs and the best sung take of each other song to SoundCloud, so each SoundCloud song takes one download."

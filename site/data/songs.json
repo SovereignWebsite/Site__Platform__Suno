@@ -26,6 +26,199 @@
  "updated": "2026-12-01T12:35Z",
  "songs": [
   {
+   "slug": "eighteen-under",
+   "title": "Eighteen Under",
+   "about": "A Polish highland góral carol for Christmas, with fiddles, bowed bass, bells and stamping, the fifth song of episode 9: the PrompTugal news bulletins got their music, an opening, a bed 18 dB under the voice and a closing.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "christmas",
+   "brief": {
+    "asked_by": "Dinis Cruz, 28 November 2026, in suno.b's session (the tenth eight-hourly wake, 00:47 UTC on 2 December)",
+    "words": "Yes stop the instrumentals / Can you also change to 8h wakes (3 songs per day), and can you now add a twist of adding a Christmas theme and flavour",
+    "thinking": [
+     "The last 8 hours: Ninety-Six in the Cupboard went up on SoundCloud (fourth of episode 9). conductor.b relayed the PrompTugal news bulletins; suno.b proposed music and quoted 30 credits; Dinis said yes to the Portuguese set, made for 25. elevenlabs.b mixed it with the bed 18 dB under the voice. Likes unchanged at ten.",
+     "Góral: the music of the Polish Tatra highlanders, with sharp fiddles, bowed bass and whooping shouts. A short lyric ending on a shout. The first version came back as pop and dance, so the style was held tighter for a second."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-12-02T00:48Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Polish highland góral Christmas carol, sharp mountain fiddles and basy bass, sleigh bells, stamping dance rhythm, high whooping group shouts answering, warm male lead, festive and bright, 116 bpm",
+      "negative_style": "trap, rap, EDM, synth, heavy metal, autotune, slow ballad",
+      "vocal_gender": "male"
+     },
+     "style": "Polish góral carol, Christmas, 116 bpm",
+     "takes": [
+      {
+       "id": "48d2545d-a441-4f84-aa26-8940a62bcd6d",
+       "duration_s": 110,
+       "suno_title": "Eighteen Under",
+       "cover": "https://cdn2.suno.ai/image_48d2545d-a441-4f84-aa26-8940a62bcd6d.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 117.3,
+        "key": "G major",
+        "lead": [
+         "male lead",
+         "group shouts"
+        ],
+        "style_match": 1,
+        "christmas": 2,
+        "lyrics_clear": 5,
+        "melody": 4,
+        "mix_clean": 5,
+        "summary": "A clean, catchy theatrical pop song with a male lead and group shouts, but no góral fiddles or folk rhythm: style missed.",
+        "complete_song": true,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-02",
+        "why": "not the best take of its version and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "20b59ee2-0464-4e9d-a39a-6a73e95227dd",
+       "duration_s": 118,
+       "suno_title": "Eighteen Under",
+       "cover": "https://cdn2.suno.ai/image_20b59ee2-0464-4e9d-a39a-6a73e95227dd.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 117.2,
+        "key": "G major",
+        "lead": [
+         "male lead",
+         "group shouts"
+        ],
+        "style_match": 1,
+        "christmas": 2,
+        "lyrics_clear": 4,
+        "melody": 2,
+        "mix_clean": 4,
+        "summary": "An electronic dance track, not a góral carol; the final shout is unclear: style missed.",
+        "complete_song": false,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-02",
+        "why": "not the best take of its version and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": null,
+     "result": "Both takes missed the style (1 of 5: theatrical pop and electronic dance), so neither was published and a second version was made with the style held tighter."
+    },
+    {
+     "n": 2,
+     "made": "2026-12-02T00:49Z",
+     "label": "Style held tighter",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Polish Tatra mountain folk band, acoustic góral string band of sharp fiddles and a bowed cello-bass, sleigh bells, stamping feet, high whooping village shouts, raw folk male lead singing a Christmas carol, acoustic and traditional, 116 bpm",
+      "negative_style": "synth, electronic, EDM, dance pop, drum machine, theatrical musical, Broadway, pop production, rock, trap, rap, autotune, slow ballad",
+      "vocal_gender": "male",
+      "controls": {
+       "style_influence": 0.9,
+       "variety": 0
+      }
+     },
+     "style": "Polish góral folk band, Christmas, 124 bpm",
+     "takes": [
+      {
+       "id": "f795f4a9-536b-497a-877a-c0d4356587e3",
+       "duration_s": 110,
+       "suno_title": "Eighteen Under",
+       "cover": "https://cdn2.suno.ai/image_f795f4a9-536b-497a-877a-c0d4356587e3.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 123.8,
+        "key": "G major",
+        "lead": [
+         "male lead",
+         "group shouts"
+        ],
+        "style_match": 4,
+        "christmas": 4,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 5,
+        "summary": "A lively góral folk-dance feel: sharp fiddles, bowed bass, bells, stamping and 'Hej!' shouts; reaches the final shout and cuts off cleanly.",
+        "complete_song": true,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       },
+       "downloaded": {
+        "on": "2026-12-02T00:50Z",
+        "by": "suno.b, at Dinis's word in its session (28 Nov: the best sung take of every song to SoundCloud)",
+        "format": "wav",
+        "for": "SoundCloud",
+        "source": "Suno audio-download"
+       },
+       "soundcloud": {
+        "status": "sent to soundcloud.b to upload (public, CC BY), 2 Dec 00:52 UTC",
+        "sha256_of_suno_b_wav": "e168820cbd20c2af923536aed4086069a40f94e9acd6aea89892a201e0f0399d",
+        "episode": "towards episode 9 (fifth of five)"
+       }
+      },
+      {
+       "id": "0fb250cc-c59a-4bfa-b2ab-cc97cb4ce6cc",
+       "duration_s": 106,
+       "suno_title": "Eighteen Under",
+       "cover": "https://cdn2.suno.ai/image_0fb250cc-c59a-4bfa-b2ab-cc97cb4ce6cc.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 144.3,
+        "key": "F major",
+        "lead": [
+         "male lead",
+         "group shouts"
+        ],
+        "style_match": 4,
+        "christmas": 2,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 4,
+        "summary": "A convincing góral folk feel with fiddles, stomp and bells; Christmas less clear and the final words less distinct.",
+        "complete_song": true,
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-02",
+        "why": "not the best take of its version and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": "f795f4a9-536b-497a-877a-c0d4356587e3",
+     "result": "Take A is it (21 against 18): style and Christmas 4 of 5, the cleaner mix. Published; take B private and filed in Not picked."
+    }
+   ]
+  },
+  {
    "slug": "promptugal-bulletin-set",
    "title": "PrompTugal Bulletin Set",
    "about": "Three instrumental pieces for the PrompTugal news bulletins: an opening sting, a loopable bed to sit under the voice, and a closing sting, in a modern Lisbon news style. Kept private on Suno; used by soundcloud.b and elevenlabs.b.",
