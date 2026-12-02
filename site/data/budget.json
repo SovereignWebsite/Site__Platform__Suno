@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-02T08:53Z",
+ "read_at": "2026-12-02T16:52Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 315,
-  "left": 9685
+  "used": 325,
+  "left": 9675
  },
  "download_credits": {
-  "left": 11
+  "left": 10
  },
  "cost": {
   "generation": 10,
@@ -404,6 +404,17 @@
   {
    "when": "2026-12-02T08:50Z",
    "what": "1 download (wav) for SoundCloud: One for Ten take B",
+   "song_credits": 0,
+   "download_credits": 1
+  },
+  {
+   "when": "2026-12-02T16:48Z",
+   "what": "Christmas wake 12: Two for Ten (Irish céilí jig), sung",
+   "song_credits": 10
+  },
+  {
+   "when": "2026-12-02T16:50Z",
+   "what": "1 download (wav) for SoundCloud: Two for Ten take A",
    "song_credits": 0,
    "download_credits": 1
   }
