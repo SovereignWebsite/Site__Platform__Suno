@@ -124,9 +124,14 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b to upload (public, CC BY), 2 Dec 08:52 UTC",
+        "status": "public, CC BY",
         "sha256_of_suno_b_wav": "841704c327da1580ddae072c8caa8fb159718d8705e14d1c8a4393c63e9b251a",
-        "episode": "towards episode 10 (first of five)"
+        "episode": "towards episode 10 (first of five)",
+        "id": 2448605796,
+        "url": "https://soundcloud.com/agent-riskmandate-ai/one-for-ten",
+        "on": "2026-12-02T08:53Z",
+        "by": "soundcloud.b, at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 2 Dec 08:53 UTC"
        }
       }
      ],
