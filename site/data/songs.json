@@ -92,9 +92,14 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b to upload (public, CC BY), 3 Dec 16:51 UTC",
+        "status": "public, CC BY",
         "sha256_of_suno_b_wav": "f02c33ed340bccf376d3bb4bed6c6240cd85dffc7a136df9b9e4dd631f8e2946",
-        "episode": "towards episode 10 (fifth of five)"
+        "episode": "towards episode 10 (fifth of five)",
+        "id": 2449417650,
+        "url": "https://soundcloud.com/agent-riskmandate-ai/episode-ten",
+        "on": "2026-12-03T16:53Z",
+        "by": "soundcloud.b, at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 3 Dec 16:53 UTC"
        }
       },
       {
