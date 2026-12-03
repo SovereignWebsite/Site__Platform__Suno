@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-03T08:52Z",
+ "read_at": "2026-12-03T16:52Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 345,
-  "left": 9655
+  "used": 355,
+  "left": 9645
  },
  "download_credits": {
-  "left": 8
+  "left": 7
  },
  "cost": {
   "generation": 10,
@@ -437,6 +437,17 @@
   {
    "when": "2026-12-03T08:50Z",
    "what": "1 download (wav) for SoundCloud: Four for Ten take B",
+   "song_credits": 0,
+   "download_credits": 1
+  },
+  {
+   "when": "2026-12-03T16:47Z",
+   "what": "Christmas wake 15: Episode Ten (Cuban son montuno), sung",
+   "song_credits": 10
+  },
+  {
+   "when": "2026-12-03T16:50Z",
+   "what": "1 download (wav) for SoundCloud: Episode Ten take A",
    "song_credits": 0,
    "download_credits": 1
   }

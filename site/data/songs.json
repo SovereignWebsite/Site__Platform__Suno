@@ -26,6 +26,116 @@
  "updated": "2026-12-01T12:35Z",
  "songs": [
   {
+   "slug": "episode-ten",
+   "title": "Episode Ten",
+   "about": "Cuban son montuno for Christmas, a parranda with tres guitar, bongos, claves and a sonero answered by the coro, the fifth and last song of episode 10: Four for Ten scored full marks, and the block is boxed and bowed for the narrator.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "christmas",
+   "brief": {
+    "asked_by": "Dinis Cruz, 28 November 2026, in suno.b's session (the fifteenth eight-hourly wake, 16:47 UTC on 3 December)",
+    "words": "Yes stop the instrumentals / Can you also change to 8h wakes (3 songs per day), and can you now add a twist of adding a Christmas theme and flavour",
+    "thinking": [
+     "The last 8 hours: Four for Ten went up on SoundCloud (2449180863), the second full-marks take in a row. No messages; likes unchanged at ten; eight downloads left.",
+     "Son montuno: the Cuban son with a tres guitar riff and call and response, here as a Christmas parranda. A short lyric ending on a shout."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-12-03T16:47Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Cuban son montuno Christmas parranda, tres guitar montuno riff, bongos, claves, maracas, upright bass, trumpet fills, sleigh bells, warm male sonero lead with coro answering in call and response, joyful, 104 bpm",
+      "negative_style": "trap, rap, reggaeton, EDM, synth, electronic, heavy metal, autotune, slow ballad, theatrical musical",
+      "vocal_gender": "male",
+      "controls": {
+       "style_influence": 0.85
+      }
+     },
+     "style": "Cuban son montuno, Christmas, 104 bpm",
+     "takes": [
+      {
+       "id": "78042a85-6193-49e7-9fd5-d0be92fd3232",
+       "duration_s": 102,
+       "suno_title": "Episode Ten",
+       "cover": "https://cdn2.suno.ai/image_78042a85-6193-49e7-9fd5-d0be92fd3232.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 104.1,
+        "key": "F major",
+        "style_match": 5,
+        "christmas": 5,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 4,
+        "stray_vocals": false,
+        "summary": "A clean, complete son montuno Christmas song with tres, percussion, trumpet, sonero and coro, ending on the shouted greeting; peaks close to clipping.",
+        "complete_song": true,
+        "vocals": true,
+        "lead": [
+         "male sonero",
+         "coro"
+        ],
+        "stops": [],
+        "sections": []
+       },
+       "downloaded": {
+        "on": "2026-12-03T16:50Z",
+        "by": "suno.b, at Dinis's word in its session (28 Nov: the best sung take of every song to SoundCloud)",
+        "format": "wav",
+        "for": "SoundCloud",
+        "source": "Suno audio-download"
+       },
+       "soundcloud": {
+        "status": "sent to soundcloud.b to upload (public, CC BY), 3 Dec 16:51 UTC",
+        "sha256_of_suno_b_wav": "f02c33ed340bccf376d3bb4bed6c6240cd85dffc7a136df9b9e4dd631f8e2946",
+        "episode": "towards episode 10 (fifth of five)"
+       }
+      },
+      {
+       "id": "4785056f-5db0-47c9-a0e7-4879448b9996",
+       "duration_s": 102,
+       "suno_title": "Episode Ten",
+       "cover": "https://cdn2.suno.ai/image_4785056f-5db0-47c9-a0e7-4879448b9996.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 104.6,
+        "key": "F major",
+        "style_match": 4,
+        "christmas": 2,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 4,
+        "stray_vocals": false,
+        "summary": "A lively son montuno with sonero and coro, but Christmas is light and the final shout appears cut off.",
+        "complete_song": false,
+        "vocals": true,
+        "lead": [
+         "male sonero",
+         "coro"
+        ],
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-03",
+        "why": "not the best take of its version and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": "78042a85-6193-49e7-9fd5-d0be92fd3232",
+     "result": "Take A is it (22 against 18): style and Christmas 5 of 5, complete to the shout. Published; take B private and filed in Not picked."
+    }
+   ]
+  },
+  {
    "slug": "four-for-ten",
    "title": "Four for Ten",
    "about": "A Bavarian oompah brass band polka for Christmas, with tuba, trumpets, clarinet and bells, the fourth song of episode 10: Three for Ten scored full marks, the night was quiet, and nine downloads are left on the shelf.",
