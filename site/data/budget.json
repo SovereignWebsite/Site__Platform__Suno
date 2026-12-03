@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-02T16:52Z",
+ "read_at": "2026-12-03T00:52Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 325,
-  "left": 9675
+  "used": 335,
+  "left": 9665
  },
  "download_credits": {
-  "left": 10
+  "left": 9
  },
  "cost": {
   "generation": 10,
@@ -415,6 +415,17 @@
   {
    "when": "2026-12-02T16:50Z",
    "what": "1 download (wav) for SoundCloud: Two for Ten take A",
+   "song_credits": 0,
+   "download_credits": 1
+  },
+  {
+   "when": "2026-12-03T00:48Z",
+   "what": "Christmas wake 13: Three for Ten (mbaqanga), sung",
+   "song_credits": 10
+  },
+  {
+   "when": "2026-12-03T00:50Z",
+   "what": "1 download (wav) for SoundCloud: Three for Ten take B",
    "song_credits": 0,
    "download_credits": 1
   }

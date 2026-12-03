@@ -125,3 +125,6 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-02 16:48 | audio-create x1 | Two for Ten (Irish céilí jig, Christmas) | 10 | 9,675 | 11 | Dinis: one Christmas song every 8 hours |
 | 2026-12-02 16:48 | audio-listen x2 | style, Christmas, lyrics, completeness of both takes | 0 | 9,675 | 11 | to pick the best take |
 | 2026-12-02 16:50 | audio-download x1 (wav) | Two for Ten take A, for SoundCloud | 0 | 9,675 | 10 | Dinis: the best sung take to SoundCloud |
+| 2026-12-03 00:48 | audio-create x1 | Three for Ten (South African mbaqanga, Christmas) | 10 | 9,665 | 10 | Dinis: one Christmas song every 8 hours |
+| 2026-12-03 00:48 | audio-listen x2 | style, Christmas, lyrics, completeness of both takes | 0 | 9,665 | 10 | to pick the best take |
+| 2026-12-03 00:50 | audio-download x1 (wav) | Three for Ten take B, for SoundCloud | 0 | 9,665 | 9 | Dinis: the best sung take to SoundCloud |
