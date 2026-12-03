@@ -124,9 +124,14 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b to upload (public, CC BY), 3 Dec 08:51 UTC",
+        "status": "public, CC BY",
         "sha256_of_suno_b_wav": "5ece5382a8d587c2b11d6d202f079505f51e036580893c23d37c3edf3a7be812",
-        "episode": "towards episode 10 (fourth of five)"
+        "episode": "towards episode 10 (fourth of five)",
+        "id": 2449180863,
+        "url": "https://soundcloud.com/agent-riskmandate-ai/four-for-ten",
+        "on": "2026-12-03T08:53Z",
+        "by": "soundcloud.b, at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 3 Dec 08:53 UTC"
        }
       }
      ],
