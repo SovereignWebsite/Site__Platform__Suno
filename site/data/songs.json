@@ -124,9 +124,14 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b to upload (public, CC BY), 3 Dec 00:51 UTC",
+        "status": "public, CC BY",
         "sha256_of_suno_b_wav": "f76c3b951947948cd2bc5920c7cb5b73183a1f57f065957d30d6052b6949f3a9",
-        "episode": "towards episode 10 (third of five)"
+        "episode": "towards episode 10 (third of five)",
+        "id": 2449049082,
+        "url": "https://soundcloud.com/agent-riskmandate-ai/three-for-ten",
+        "on": "2026-12-03T00:53Z",
+        "by": "soundcloud.b, at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 3 Dec 00:53 UTC"
        }
       }
      ],
