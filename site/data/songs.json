@@ -26,6 +26,116 @@
  "updated": "2026-12-01T12:35Z",
  "songs": [
   {
+   "slug": "four-for-ten",
+   "title": "Four for Ten",
+   "about": "A Bavarian oompah brass band polka for Christmas, with tuba, trumpets, clarinet and bells, the fourth song of episode 10: Three for Ten scored full marks, the night was quiet, and nine downloads are left on the shelf.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "christmas",
+   "brief": {
+    "asked_by": "Dinis Cruz, 28 November 2026, in suno.b's session (the fourteenth eight-hourly wake, 08:48 UTC on 3 December)",
+    "words": "Yes stop the instrumentals / Can you also change to 8h wakes (3 songs per day), and can you now add a twist of adding a Christmas theme and flavour",
+    "thinking": [
+     "The last 8 hours: Three for Ten went up on SoundCloud (2449049082), the first take to score 5 of 5 on every count. No messages, likes unchanged at ten, nine downloads left.",
+     "Oompah: the Bavarian brass band with tuba on the downbeat and a beer-hall chorus. A short lyric ending on a shout."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-12-03T08:48Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Bavarian oompah brass band Christmas, tuba bass on the downbeat, trumpets and trombones, clarinet runs, accordion, glockenspiel, sleigh bells, beer-hall singalong chorus with clinking steins, hearty male lead, festive, 2/4 polka march, 116 bpm",
+      "negative_style": "trap, rap, EDM, synth, electronic, heavy metal, autotune, slow ballad, theatrical musical, pop production",
+      "vocal_gender": "male",
+      "controls": {
+       "style_influence": 0.85
+      }
+     },
+     "style": "Bavarian oompah polka, Christmas, 118 bpm",
+     "takes": [
+      {
+       "id": "e5131b7b-d6ce-47ef-9002-f98cbea0f83e",
+       "duration_s": 99,
+       "suno_title": "Four for Ten",
+       "cover": "https://cdn2.suno.ai/image_e5131b7b-d6ce-47ef-9002-f98cbea0f83e.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 118,
+        "key": "G# major",
+        "style_match": 5,
+        "christmas": 4,
+        "lyrics_clear": 5,
+        "melody": 4,
+        "mix_clean": 5,
+        "stray_vocals": false,
+        "summary": "A clear brass-led Bavarian Christmas singalong with a hearty lead and a complete final shout; tracker reads 4 beats to the bar.",
+        "complete_song": true,
+        "vocals": true,
+        "lead": [
+         "hearty male baritone",
+         "beer-hall chorus"
+        ],
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-03",
+        "why": "not the best take of its version and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "8315da53-47ef-4fc4-9e70-6247161b7902",
+       "duration_s": 101,
+       "suno_title": "Four for Ten",
+       "cover": "https://cdn2.suno.ai/image_8315da53-47ef-4fc4-9e70-6247161b7902.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 117.5,
+        "key": "G# major",
+        "style_match": 5,
+        "christmas": 5,
+        "lyrics_clear": 5,
+        "melody": 5,
+        "mix_clean": 5,
+        "stray_vocals": false,
+        "summary": "A complete Bavarian Christmas polka in 2/4 with oom-pah tuba, brass and bells, a hearty lead and the final shouted refrain.",
+        "complete_song": true,
+        "vocals": true,
+        "lead": [
+         "hearty male baritone",
+         "beer-hall chorus"
+        ],
+        "stops": [],
+        "sections": []
+       },
+       "downloaded": {
+        "on": "2026-12-03T08:50Z",
+        "by": "suno.b, at Dinis's word in its session (28 Nov: the best sung take of every song to SoundCloud)",
+        "format": "wav",
+        "for": "SoundCloud",
+        "source": "Suno audio-download"
+       },
+       "soundcloud": {
+        "status": "sent to soundcloud.b to upload (public, CC BY), 3 Dec 08:51 UTC",
+        "sha256_of_suno_b_wav": "5ece5382a8d587c2b11d6d202f079505f51e036580893c23d37c3edf3a7be812",
+        "episode": "towards episode 10 (fourth of five)"
+       }
+      }
+     ],
+     "best": "8315da53-47ef-4fc4-9e70-6247161b7902",
+     "result": "Take B is it (25 against 23): a true 2/4 polka, every score 5. Published; take A private and filed in Not picked."
+    }
+   ]
+  },
+  {
    "slug": "three-for-ten",
    "title": "Three for Ten",
    "about": "South African mbaqanga township jive for Christmas, with twangy guitar, bouncing bass, accordion and close harmonies, the third song of episode 10: Two for Ten went up, the visuals credits rose by 150 and stayed untouched, and the missing download credit is still a mystery.",

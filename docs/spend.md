@@ -128,3 +128,6 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-03 00:48 | audio-create x1 | Three for Ten (South African mbaqanga, Christmas) | 10 | 9,665 | 10 | Dinis: one Christmas song every 8 hours |
 | 2026-12-03 00:48 | audio-listen x2 | style, Christmas, lyrics, completeness of both takes | 0 | 9,665 | 10 | to pick the best take |
 | 2026-12-03 00:50 | audio-download x1 (wav) | Three for Ten take B, for SoundCloud | 0 | 9,665 | 9 | Dinis: the best sung take to SoundCloud |
+| 2026-12-03 08:48 | audio-create x1 | Four for Ten (Bavarian oompah, Christmas) | 10 | 9,655 | 9 | Dinis: one Christmas song every 8 hours |
+| 2026-12-03 08:48 | audio-listen x2 | style, Christmas, lyrics, completeness of both takes | 0 | 9,655 | 9 | to pick the best take |
+| 2026-12-03 08:50 | audio-download x1 (wav) | Four for Ten take B, for SoundCloud | 0 | 9,655 | 8 | Dinis: the best sung take to SoundCloud |
