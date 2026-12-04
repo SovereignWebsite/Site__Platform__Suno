@@ -226,11 +226,10 @@
         "stops": [],
         "sections": []
        },
-       "filed": {
-        "workspace": "Not picked (suno.b)",
-        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
-        "on": "2026-12-04",
-        "why": "not the best take of the song and not liked; nothing deleted"
+       "liked": {
+        "by": "Dinis",
+        "seen": "2026-12-04T22:00Z",
+        "note": "taken out of Not picked; kept private"
        }
       }
      ],

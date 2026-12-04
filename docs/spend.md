@@ -145,3 +145,4 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-04 16:49 | audio-create x1 | Colder Than London v2 (the guitar in front) | 10 | 9,595 | 5 | v1 had no Portuguese guitar audible |
 | 2026-12-04 16:50 | audio-listen x4 | style, guitar, Christmas, lyrics, completeness of four takes | 0 | 9,595 | 5 | to pick the best take |
 | 2026-12-04 16:50 | audio-download x1 (wav) | Colder Than London v2 take A, for SoundCloud | 0 | 9,595 | 4 | Dinis: the best sung take to SoundCloud |
+| 2026-12-04 17:49 to 19:15 | audio-create x2, download x4 (not suno.b) | Feet Fables: A Website You Own; How This Works (instrumentals, another session on the account) | 20 | 9,575 | 0 | seen by suno.b at 22:00; not its spend |
