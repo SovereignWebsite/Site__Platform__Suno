@@ -30,7 +30,7 @@
    "title": "Colder Than London",
    "about": "Rockabilly Christmas with a Portuguese guitar lead, the first weather song and the third of episode 11: on Friday 4 December Faro reached 18.8° and London 12.6° with drizzle, while Vila Real topped out at 8.3°, colder than London.",
    "stage": "experiment",
-   "pick": null,
+   "pick": "1026b85f-21ca-44ca-9b95-b49f16631f83",
    "lyrics_by": "suno.b@SovereignWebsite.dinis",
    "series": "christmas",
    "weather": {
@@ -198,6 +198,11 @@
         "on": "2026-12-04T16:53Z",
         "by": "soundcloud.b, at Dinis's word in its session",
         "source": "soundcloud.b's message to suno.b, 4 Dec 16:53 UTC"
+       },
+       "dinis": {
+        "on": "2026-12-04",
+        "said": "I deleted the version you published and liked the other one",
+        "after": "set private by suno.b at 22:10 UTC; still listed in the library then"
        }
       },
       {
@@ -229,12 +234,12 @@
        "liked": {
         "by": "Dinis",
         "seen": "2026-12-04T22:00Z",
-        "note": "taken out of Not picked; kept private"
+        "note": "Dinis's pick; made public by suno.b at 22:10 UTC"
        }
       }
      ],
-     "best": "d30b3972-8b4c-4abb-b000-ac75b99cee96",
-     "result": "Take A is it (24 against 21): the Portuguese guitar in front, every number clear, complete to the shout. Published; take B filed in Not picked."
+     "best": "1026b85f-21ca-44ca-9b95-b49f16631f83",
+     "result": "Dinis's pick is take B: on 4 Dec, after suno.b had published take A (24 against 21 on Suno's listening scores), Dinis liked take B and said they deleted take A on Suno. Take B is now public and in the playlists; take A set private (the delete did not show through the API at 22:10). SoundCloud carries take A (2450140074), uploaded before Dinis's pick; no download credit is left to replace it."
     }
    ]
   },
