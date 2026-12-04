@@ -93,9 +93,14 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b, waiting for the upload",
+        "status": "public, CC BY",
         "sha256_of_suno_b_wav": "daa23b9794291a0cf082a1a6758d4b7bd2b15c46ba24cc0307dd47ccb30eb694",
-        "episode": "towards episode 11 (first of five)"
+        "episode": "towards episode 11 (first of five)",
+        "id": 2449785975,
+        "url": "https://soundcloud.com/agent-riskmandate-ai/the-five-hour-nap",
+        "on": "2026-12-04T00:52Z",
+        "by": "soundcloud.b, at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 4 Dec 00:52 UTC"
        }
       },
       {
