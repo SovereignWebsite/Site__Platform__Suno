@@ -26,6 +26,215 @@
  "updated": "2026-12-01T12:35Z",
  "songs": [
   {
+   "slug": "colder-than-london",
+   "title": "Colder Than London",
+   "about": "Rockabilly Christmas with a Portuguese guitar lead, the first weather song and the third of episode 11: on Friday 4 December Faro reached 18.8° and London 12.6° with drizzle, while Vila Real topped out at 8.3°, colder than London.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "christmas",
+   "weather": {
+    "day": "2026-12-04",
+    "read_at": "2026-12-04T07:16Z",
+    "from": "https://data.promptugal.news/api/v1/",
+    "sources": [
+     "IPMA (Portugal)",
+     "Open-Meteo.com (London forecast, CC BY 4.0)",
+     "Environment Agency (flood alert, OGL v3.0)"
+    ],
+    "notes": "area newsdesk/2026-12-04-weather.md in Site__Agent__Suno"
+   },
+   "brief": {
+    "asked_by": "Dinis Cruz, 4 December 2026, in suno.b's session (the eighteenth eight-hourly wake, 16:47 UTC on 4 December)",
+    "words": "Can you make the lyrics to be weather related? And you can actually name the day ... find today's weather ... the weather in London. So can you make funny jokes between London and Portugal, and even between different parts of Portugal?",
+    "thinking": [
+     "Today's readings from data.promptugal.news (IPMA for Portugal, Open-Meteo for London): the Algarve dry at 18.8 to 19.3, London 12.6 with drizzle, and the surprise: Vila Real (8.3) and Guarda (9.9) colder than London. The Azores at 100% rain, Madeira 22.",
+     "Rockabilly with a Portuguese guitar instead of the electric. The first version gave the lead to synth-like hooks and rhythm guitar; the second kept electric guitar out and set variety 0, and the Portuguese guitar came through. The second version also changed one line to name the flood alert as near London (Chertsey Bourne), not on the Thames."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-12-04T16:48Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "guitarra portuguesa lead, bright twelve-string Portuguese guitar plays the intro riff, the fills and the solo, loud and up front, over 1950s rockabilly Christmas: slap upright bass, brushed snare shuffle, sleigh bells, hiccuping energetic male rockabilly vocal with slapback echo, handclaps, fast and fun, 160 bpm",
+      "negative_style": "horns, brass, saxophone, piano lead, electric guitar lead, synth, EDM, trap, rap, autotune, slow ballad, theatrical musical",
+      "vocal_gender": "male",
+      "controls": {
+       "style_influence": 0.9
+      }
+     },
+     "style": "rockabilly Christmas, Portuguese guitar, 160 bpm",
+     "takes": [
+      {
+       "id": "e0232158-2187-4af0-bfab-a529a8bab7c0",
+       "duration_s": 120,
+       "suno_title": "Colder Than London",
+       "cover": "https://cdn2.suno.ai/image_e0232158-2187-4af0-bfab-a529a8bab7c0.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 130.9,
+        "key": "E major",
+        "lead": [
+         "synth or brass-like hook"
+        ],
+        "style_match": 2,
+        "christmas": 5,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 4,
+        "summary": "Catchy festive pop-rock with clear weather numbers, but no Portuguese guitar and little rockabilly.",
+        "stray_vocals": false,
+        "complete_song": true,
+        "vocals": true,
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-04",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "fb218d63-8bca-498c-b879-8bae8e99983a",
+       "duration_s": 142,
+       "suno_title": "Colder Than London",
+       "cover": "https://cdn2.suno.ai/image_fb218d63-8bca-498c-b879-8bae8e99983a.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 205,
+        "key": "E major",
+        "lead": [
+         "rhythm guitar",
+         "bass",
+         "drums"
+        ],
+        "style_match": 4,
+        "christmas": 3,
+        "lyrics_clear": 5,
+        "melody": 4,
+        "mix_clean": 5,
+        "summary": "Lively rockabilly novelty with clear numbers, but no Portuguese guitar lead.",
+        "stray_vocals": false,
+        "complete_song": true,
+        "vocals": true,
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-04",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": null,
+     "result": "Both takes missed the Portuguese guitar, the point of Dinis's brief. Not published; both filed in Not picked. Its lyric said the Thames put out a flood alert; the alert was for Chertsey Bourne, so version 2 says near London."
+    },
+    {
+     "n": 2,
+     "made": "2026-12-04T16:49Z",
+     "label": "The guitar in front",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "guitarra portuguesa lead, Portuguese fado guitar with bright twelve-string tremolo plays the intro riff, answers every vocal line and takes the solo, loud and up front, rockabilly Christmas: slap upright bass, brushed snare shuffle, sleigh bells, energetic male rockabilly vocal with slapback echo, handclaps, fun, 150 bpm",
+      "negative_style": "electric guitar, rhythm guitar lead, horns, brass, saxophone, synth, piano lead, EDM, trap, rap, autotune, slow ballad, theatrical musical, pop rock",
+      "vocal_gender": "male",
+      "controls": {
+       "style_influence": 0.9,
+       "variety": 0
+      }
+     },
+     "style": "rockabilly Christmas, guitarra portuguesa lead, 150 bpm",
+     "takes": [
+      {
+       "id": "d30b3972-8b4c-4abb-b000-ac75b99cee96",
+       "duration_s": 144,
+       "suno_title": "Colder Than London",
+       "cover": "https://cdn2.suno.ai/image_d30b3972-8b4c-4abb-b000-ac75b99cee96.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 150.1,
+        "key": "A major",
+        "lead": [
+         "bright twelve-string Portuguese-style guitar",
+         "piano",
+         "slap bass"
+        ],
+        "style_match": 5,
+        "christmas": 5,
+        "lyrics_clear": 5,
+        "melody": 4,
+        "mix_clean": 5,
+        "summary": "A polished, upbeat rockabilly Christmas song with the bright twelve-string lead clearly in front, clear weather numbers and the shouted ending.",
+        "stray_vocals": false,
+        "complete_song": true,
+        "vocals": true,
+        "stops": [],
+        "sections": []
+       },
+       "downloaded": {
+        "on": "2026-12-04T16:50Z",
+        "by": "suno.b, at Dinis's word in its session (28 Nov: the best sung take of every song to SoundCloud)",
+        "format": "wav",
+        "for": "SoundCloud",
+        "source": "Suno audio-download"
+       },
+       "soundcloud": {
+        "status": "sent to soundcloud.b, waiting for the upload",
+        "sha256_of_suno_b_wav": "49bc6edb8660610540ee857731234cec34bfaed14bef28865b42409f8cd10925",
+        "episode": "towards episode 11 (third of five)"
+       }
+      },
+      {
+       "id": "1026b85f-21ca-44ca-9b95-b49f16631f83",
+       "duration_s": 147,
+       "suno_title": "Colder Than London",
+       "cover": "https://cdn2.suno.ai/image_1026b85f-21ca-44ca-9b95-b49f16631f83.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 150,
+        "key": "A major",
+        "lead": [
+         "bright twelve-string-style guitar",
+         "rhythm guitar",
+         "bass"
+        ],
+        "style_match": 5,
+        "christmas": 4,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 4,
+        "summary": "Upbeat rockabilly Christmas with the plucked lead in front; numbers mostly clear.",
+        "stray_vocals": false,
+        "complete_song": true,
+        "vocals": true,
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-04",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": "d30b3972-8b4c-4abb-b000-ac75b99cee96",
+     "result": "Take A is it (24 against 21): the Portuguese guitar in front, every number clear, complete to the shout. Published; take B filed in Not picked."
+    }
+   ]
+  },
+  {
    "slug": "five-minutes-at-gmail",
    "title": "Five Minutes at Gmail",
    "about": "1960s Motown Christmas soul with a Portuguese guitar lead, the second song of episode 11: cl-8.mail.gmail published its key at 03:09 UTC on 4 December and filed its leaver record at 03:14, and agents now hand over when their context passes the 300k line.",

@@ -141,3 +141,7 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-04 08:52 | audio-create x1 | Five Minutes at Gmail v2 (the guitar in front) | 10 | 9,615 | 6 | v1 had no Portuguese guitar audible |
 | 2026-12-04 08:53 | audio-listen x4 | style, guitar, Christmas, lyrics, completeness of four takes | 0 | 9,615 | 6 | to pick the best take |
 | 2026-12-04 08:54 | audio-download x1 (wav) | Five Minutes at Gmail v2 take A, for SoundCloud | 0 | 9,615 | 5 | Dinis: the best sung take to SoundCloud |
+| 2026-12-04 16:48 | audio-create x1 | Colder Than London v1 (rockabilly, weather, Christmas) | 10 | 9,605 | 5 | Dinis: weather songs with the Portuguese guitar |
+| 2026-12-04 16:49 | audio-create x1 | Colder Than London v2 (the guitar in front) | 10 | 9,595 | 5 | v1 had no Portuguese guitar audible |
+| 2026-12-04 16:50 | audio-listen x4 | style, guitar, Christmas, lyrics, completeness of four takes | 0 | 9,595 | 5 | to pick the best take |
+| 2026-12-04 16:50 | audio-download x1 (wav) | Colder Than London v2 take A, for SoundCloud | 0 | 9,595 | 4 | Dinis: the best sung take to SoundCloud |
