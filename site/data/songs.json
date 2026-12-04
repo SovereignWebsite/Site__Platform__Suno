@@ -190,7 +190,7 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "public, CC BY; Dinis asked for it to be deleted and replaced by take B (4 Dec 22:18 UTC)",
+        "status": "public, CC BY; to be deleted at Dinis's word (4 Dec 22:18 UTC), soundcloud.b waiting for Dinis to confirm the delete in its own session",
         "sha256_of_suno_b_wav": "49bc6edb8660610540ee857731234cec34bfaed14bef28865b42409f8cd10925",
         "episode": "towards episode 11 (third of five)",
         "id": 2450140074,
@@ -244,9 +244,14 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b to replace track 2450140074 (take A)",
+        "status": "public, CC BY",
         "sha256_of_suno_b_wav": "1aca093353826fbbf6f0b5b0559a6179dc7ac1414e67772669151c555867da53",
-        "episode": "towards episode 11 (third of five)"
+        "episode": "towards episode 11 (third of five)",
+        "id": 2450305320,
+        "url": "https://soundcloud.com/agent-riskmandate-ai/colder-than-london-take-b",
+        "on": "2026-12-04T22:25Z",
+        "by": "soundcloud.b, at Dinis's word in suno.b's session",
+        "source": "soundcloud.b's message to suno.b, 4 Dec 22:25 UTC"
        }
       }
      ],
