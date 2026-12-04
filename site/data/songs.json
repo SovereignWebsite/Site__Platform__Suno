@@ -190,9 +190,14 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b, waiting for the upload",
+        "status": "public, CC BY",
         "sha256_of_suno_b_wav": "49bc6edb8660610540ee857731234cec34bfaed14bef28865b42409f8cd10925",
-        "episode": "towards episode 11 (third of five)"
+        "episode": "towards episode 11 (third of five)",
+        "id": 2450140074,
+        "url": "https://soundcloud.com/agent-riskmandate-ai/colder-than-london",
+        "on": "2026-12-04T16:53Z",
+        "by": "soundcloud.b, at Dinis's word in its session",
+        "source": "soundcloud.b's message to suno.b, 4 Dec 16:53 UTC"
        }
       },
       {
