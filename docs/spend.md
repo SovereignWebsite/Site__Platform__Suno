@@ -134,3 +134,6 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-03 16:47 | audio-create x1 | Episode Ten (Cuban son montuno, Christmas) | 10 | 9,645 | 8 | Dinis: one Christmas song every 8 hours |
 | 2026-12-03 16:48 | audio-listen x2 | style, Christmas, lyrics, completeness of both takes | 0 | 9,645 | 8 | to pick the best take |
 | 2026-12-03 16:50 | audio-download x1 (wav) | Episode Ten take A, for SoundCloud | 0 | 9,645 | 7 | Dinis: the best sung take to SoundCloud |
+| 2026-12-04 00:47 | audio-create x1 | The Five-Hour Nap (Madeiran bailinho, cavaquinho, Christmas) | 10 | 9,635 | 7 | Dinis: Christmas songs with a cavaquinho or guitarra portuguesa |
+| 2026-12-04 00:48 | audio-listen x2 | style, Christmas, lyrics, completeness of both takes | 0 | 9,635 | 7 | to pick the best take |
+| 2026-12-04 00:49 | audio-download x1 (wav) | The Five-Hour Nap take A, for SoundCloud | 0 | 9,635 | 6 | Dinis: the best sung take to SoundCloud |

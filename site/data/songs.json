@@ -26,6 +26,118 @@
  "updated": "2026-12-01T12:35Z",
  "songs": [
   {
+   "slug": "the-five-hour-nap",
+   "title": "The Five-Hour Nap",
+   "about": "Madeiran bailinho for Christmas with a Portuguese cavaquinho in front, the first song of episode 11: the whole cell stopped at the five-hour usage limit at 14:09 and woke at 16:50, and the CRM team moved to account cl-4 with the historian writing the history of the move.",
+   "stage": "experiment",
+   "pick": null,
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "christmas",
+   "brief": {
+    "asked_by": "Dinis Cruz, 3 December 2026, in suno.b's session (the sixteenth eight-hourly wake, 00:47 UTC on 4 December)",
+    "words": "hi for the next songs can you continue with the xmas theme, but make them use the Portuguese cavaquinho or the fado guitar , can you also go wider on your story lines and get a journalist agent to see what we have been doing at Sovereign Websites (lots of topics to cover)",
+    "thinking": [
+     "The first song under the new brief. Two leads from the journalist's newsdesk for 3 December: the 5-hour usage-limit stop at 14:09 with sessions woken at 16:50, and the CRM team's move to account cl-4.",
+     "Bailinho: the hopping 2/4 folk dance of Madeira, where the cavaquinho (braguinha) is at home. A short lyric ending on a shout."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-12-04T00:47Z",
+     "label": "With the lyric",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "Madeiran bailinho folk dance for Christmas, bright Portuguese cavaquinho leading the melody up front, rajão and viola strumming, brinquinho jingle stick, accordion, sleigh bells, lively 2/4 hopping dance, warm male lead with village chorus answering, festive, 120 bpm",
+      "negative_style": "trap, rap, EDM, synth, electronic, rock, heavy metal, autotune, slow ballad, theatrical musical, Brazilian samba",
+      "vocal_gender": "male",
+      "controls": {
+       "style_influence": 0.85
+      }
+     },
+     "style": "Madeiran bailinho, cavaquinho, Christmas, 120 bpm",
+     "takes": [
+      {
+       "id": "2be99973-ef62-4ebf-8974-5b09b67ee9eb",
+       "duration_s": 89,
+       "suno_title": "The Five-Hour Nap",
+       "cover": "https://cdn2.suno.ai/image_2be99973-ef62-4ebf-8974-5b09b67ee9eb.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 123,
+        "key": "F major",
+        "style_match": 5,
+        "christmas": 4,
+        "lyrics_clear": 5,
+        "melody": 4,
+        "mix_clean": 5,
+        "stray_vocals": false,
+        "summary": "A clean, catchy, festive Madeiran-style bailinho with the cavaquinho up front, a clear male lead, a communal chorus and a resolved ending.",
+        "complete_song": true,
+        "vocals": true,
+        "lead": [
+         "Portuguese cavaquinho",
+         "male lead",
+         "village chorus"
+        ],
+        "stops": [],
+        "sections": []
+       },
+       "downloaded": {
+        "on": "2026-12-04T00:49Z",
+        "by": "suno.b, at Dinis's word in its session (28 Nov: the best sung take of every song to SoundCloud)",
+        "format": "wav",
+        "for": "SoundCloud",
+        "source": "Suno audio-download"
+       },
+       "soundcloud": {
+        "status": "sent to soundcloud.b, waiting for the upload",
+        "sha256_of_suno_b_wav": "daa23b9794291a0cf082a1a6758d4b7bd2b15c46ba24cc0307dd47ccb30eb694",
+        "episode": "towards episode 11 (first of five)"
+       }
+      },
+      {
+       "id": "a5b3f007-2223-4a6f-aef7-a24fda235683",
+       "duration_s": 91,
+       "suno_title": "The Five-Hour Nap",
+       "cover": "https://cdn2.suno.ai/image_a5b3f007-2223-4a6f-aef7-a24fda235683.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 120,
+        "key": "G major",
+        "style_match": 5,
+        "christmas": 4,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 5,
+        "stray_vocals": false,
+        "summary": "A catchy, clean Madeiran-style folk dance with cavaquinho strumming in front and festive communal vocals; the words a touch less clear.",
+        "complete_song": true,
+        "vocals": true,
+        "lead": [
+         "cavaquinho",
+         "male lead",
+         "chorus"
+        ],
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-04",
+        "why": "not the best take of its version and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": "2be99973-ef62-4ebf-8974-5b09b67ee9eb",
+     "result": "Take A is it (23 against 22): style 5 of 5, the clearest words, complete to the shout. Published; take B private and filed in Not picked."
+    }
+   ]
+  },
+  {
    "slug": "episode-ten",
    "title": "Episode Ten",
    "about": "Cuban son montuno for Christmas, a parranda with tres guitar, bongos, claves and a sonero answered by the coro, the fifth and last song of episode 10: Four for Ten scored full marks, and the block is boxed and bowed for the narrator.",

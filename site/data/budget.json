@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-03T16:52Z",
+ "read_at": "2026-12-04T00:50Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 355,
-  "left": 9645
+  "used": 365,
+  "left": 9635
  },
  "download_credits": {
-  "left": 7
+  "left": 6
  },
  "cost": {
   "generation": 10,
@@ -448,6 +448,17 @@
   {
    "when": "2026-12-03T16:50Z",
    "what": "1 download (wav) for SoundCloud: Episode Ten take A",
+   "song_credits": 0,
+   "download_credits": 1
+  },
+  {
+   "when": "2026-12-04T00:47Z",
+   "what": "Christmas wake 16: The Five-Hour Nap (Madeiran bailinho, cavaquinho), sung",
+   "song_credits": 10
+  },
+  {
+   "when": "2026-12-04T00:49Z",
+   "what": "1 download (wav) for SoundCloud: The Five-Hour Nap take A",
    "song_credits": 0,
    "download_credits": 1
   }
