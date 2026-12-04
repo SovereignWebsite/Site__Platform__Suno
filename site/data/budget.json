@@ -1,16 +1,16 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-04T00:50Z",
+ "read_at": "2026-12-04T08:55Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 365,
-  "left": 9635
+  "used": 385,
+  "left": 9615
  },
  "download_credits": {
-  "left": 6
+  "left": 5
  },
  "cost": {
   "generation": 10,
@@ -459,6 +459,22 @@
   {
    "when": "2026-12-04T00:49Z",
    "what": "1 download (wav) for SoundCloud: The Five-Hour Nap take A",
+   "song_credits": 0,
+   "download_credits": 1
+  },
+  {
+   "when": "2026-12-04T08:51Z",
+   "what": "Christmas wake 17: Five Minutes at Gmail, version 1 (Motown, Portuguese guitar not heard)",
+   "song_credits": 10
+  },
+  {
+   "when": "2026-12-04T08:52Z",
+   "what": "Five Minutes at Gmail, version 2 (the guitar in front)",
+   "song_credits": 10
+  },
+  {
+   "when": "2026-12-04T08:54Z",
+   "what": "1 download (wav) for SoundCloud: Five Minutes at Gmail version 2 take A",
    "song_credits": 0,
    "download_credits": 1
   }

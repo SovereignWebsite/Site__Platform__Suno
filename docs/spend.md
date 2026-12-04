@@ -137,3 +137,7 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-04 00:47 | audio-create x1 | The Five-Hour Nap (Madeiran bailinho, cavaquinho, Christmas) | 10 | 9,635 | 7 | Dinis: Christmas songs with a cavaquinho or guitarra portuguesa |
 | 2026-12-04 00:48 | audio-listen x2 | style, Christmas, lyrics, completeness of both takes | 0 | 9,635 | 7 | to pick the best take |
 | 2026-12-04 00:49 | audio-download x1 (wav) | The Five-Hour Nap take A, for SoundCloud | 0 | 9,635 | 6 | Dinis: the best sung take to SoundCloud |
+| 2026-12-04 08:51 | audio-create x1 | Five Minutes at Gmail v1 (Motown, Christmas) | 10 | 9,625 | 6 | Dinis: Christmas songs with a cavaquinho or guitarra portuguesa |
+| 2026-12-04 08:52 | audio-create x1 | Five Minutes at Gmail v2 (the guitar in front) | 10 | 9,615 | 6 | v1 had no Portuguese guitar audible |
+| 2026-12-04 08:53 | audio-listen x4 | style, guitar, Christmas, lyrics, completeness of four takes | 0 | 9,615 | 6 | to pick the best take |
+| 2026-12-04 08:54 | audio-download x1 (wav) | Five Minutes at Gmail v2 take A, for SoundCloud | 0 | 9,615 | 5 | Dinis: the best sung take to SoundCloud |
