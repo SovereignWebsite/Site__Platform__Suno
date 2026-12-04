@@ -190,7 +190,7 @@
         "source": "Suno audio-download"
        },
        "soundcloud": {
-        "status": "public, CC BY",
+        "status": "public, CC BY; Dinis asked for it to be deleted and replaced by take B (4 Dec 22:18 UTC)",
         "sha256_of_suno_b_wav": "49bc6edb8660610540ee857731234cec34bfaed14bef28865b42409f8cd10925",
         "episode": "towards episode 11 (third of five)",
         "id": 2450140074,
@@ -235,6 +235,18 @@
         "by": "Dinis",
         "seen": "2026-12-04T22:00Z",
         "note": "Dinis's pick; made public by suno.b at 22:10 UTC"
+       },
+       "downloaded": {
+        "on": "2026-12-04T22:19Z",
+        "by": "suno.b, at Dinis's word in its session (4 Dec: download that version and put it on SoundCloud in place of the other)",
+        "format": "wav",
+        "for": "SoundCloud",
+        "source": "Suno audio-download"
+       },
+       "soundcloud": {
+        "status": "sent to soundcloud.b to replace track 2450140074 (take A)",
+        "sha256_of_suno_b_wav": "1aca093353826fbbf6f0b5b0559a6179dc7ac1414e67772669151c555867da53",
+        "episode": "towards episode 11 (third of five)"
        }
       }
      ],

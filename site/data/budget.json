@@ -1,6 +1,6 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-04T22:00Z",
+ "read_at": "2026-12-04T22:19Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
@@ -10,7 +10,7 @@
   "left": 9575
  },
  "download_credits": {
-  "left": 0
+  "left": 9
  },
  "cost": {
   "generation": 10,
@@ -499,6 +499,18 @@
    "what": "not suno.b: another session on this Suno account made two instrumental generations (Feet Fables: A Website You Own, 17:49; How This Works, 19:15) and downloaded all four takes",
    "song_credits": 20,
    "download_credits": 4
+  },
+  {
+   "when": "2026-12-04T22:15Z",
+   "what": "Dinis bought 10 download credits",
+   "download_credits": -10
+  },
+  {
+   "when": "2026-12-04T22:19Z",
+   "what": "1 download (wav) for SoundCloud: Colder Than London take B (Dinis's pick, to replace take A)",
+   "song_credits": 0,
+   "download_credits": 1,
+   "asked_by": "Dinis: \"can you download that version of Colder Than London\""
   }
  ],
  "limit_note": "No working limit: Dinis, 25 Nov, \"the point here is to use all the credits\". Downloads only for takes picked for release. From 28 Nov, Dinis: upload the liked songs and the best sung take of each other song to SoundCloud, so each SoundCloud song takes one download."
