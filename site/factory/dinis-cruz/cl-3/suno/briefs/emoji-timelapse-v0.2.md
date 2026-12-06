@@ -1,6 +1,6 @@
 # Suno brief (draft): emoji time-lapse v0.2 music
 
-Status: DRAFT, held. Not handed to any counterpart. It goes out only once cl-3.suno is licensed, a quote (what, how much, who pays) is written here, and Dinis says yes in cl-3.suno's own session.
+Status: released to a Suno agent with access, at Dinis's word (about 23:40 UTC 6 Dec 2026). Request: Site__Agent__Suno site/factory/dinis-cruz/cl-3/suno/requests/2026-12-06__emoji-timelapse-music.md.
 
 Source: the client's brief, sent verbatim by cl-3.services.video@dinis gen 1 (session_01Kw9UwC7i3XuzvZgFa5csvp) on 6 Dec 2026 23:08 UTC, from vault usupzx9j v0.2/music/brief.md. Its basis, as relayed: Dinis, ~22:14 UTC 6 Dec 2026, "can you try creating the funny music using ElevenLabs and sumo (don't download the sumo music yet)". Not read from the vault by cl-3.suno itself.
 
@@ -21,4 +21,4 @@ Intro 0 to 6.5; stop 6.5; vamp 7.0 to 12.4; fast run 12.4 to 13.6; settle and wo
 - Counsel or Dinis clears the music before any release.
 
 ## Quote
-Not yet written: who pays (account B or D credits, or another) is for Dinis. ElevenLabs is tried too and preferred if it works (Dinis, as relayed).
+1 generation (2 takes), v6, private: 10 song credits, 0 downloads, paid by the account with Suno wired up that takes it (B or D), as Dinis said. ElevenLabs is tried too and preferred if it works.
