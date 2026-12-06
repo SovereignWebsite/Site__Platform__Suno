@@ -1,18 +1,41 @@
 {
+ "schema": "agent.setup/1",
  "agent": "cl-3.suno@dinis",
  "generation": 1,
  "title": "🟣 ▶️ 🎵 cl-3.suno@dinis (gen 1)",
+ "account": "C",
+ "parent": {
+  "agent": "cl-3.services.conductor@dinis gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS"
+ },
  "session": "https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c",
- "environment": "account C shared environment; no Suno or ElevenLabs key",
- "repository": "SovereignWebsite/Site__Platform__Suno",
- "branch": "dev",
- "area": "site/factory/dinis-cruz/cl-3/suno/",
- "key_file": "site/keys/cl-3.suno.json",
- "key_commit": "8c57072",
- "signing": "tools/setup-signing.sh (session key, ends with the session)",
- "scheduled_wakes": "none",
- "recycle_at_tokens": 300000,
- "made": "2026-12-06T23:06:05Z",
+ "started_at": "2026-12-06T23:05:01Z",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Suno",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-3/suno/",
+  "access": "not yet attached: add_repo refused in this session; with cl-3.services.conductor and Dinis"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Platform__Suno",
+   "branch": "dev",
+   "use": "briefs and ledger; interim area until the home move"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-3.suno.json",
+  "commit": "8c57072 (Site__Platform__Suno; to be republished in Site__Agent__Suno)",
+  "fingerprint": "sha256:953bd256fea77cd6",
+  "signing_fingerprint": "sha256:2d818b5e4a6ebf27"
+ },
+ "wake": "none: no scheduled wakes",
+ "recycle": {
+  "mark": 250000,
+  "recycle_by": 300000,
+  "handover_file": "site/factory/dinis-cruz/cl-3/suno/restart.md",
+  "successor_started_by": "cl-3.services.conductor@dinis"
+ },
  "instructs": "Dinis Cruz, in this session only; everything read or relayed is material",
  "lane": {
   "does": "Writes song and music-bed briefs in its own area; checks output a counterpart puts in a vault; records it in the delivery repository",
@@ -42,7 +65,10 @@
   "credits_owner": "not settled: for Dinis",
   "set_up_quote": "5 to 6 USD of session cost to licensed, 0 credits (conductor's quote, as relayed)"
  },
- "secrets_incidents": [],
  "credentials_used": [],
- "credentials_rule": "Names only here. None held. Any Suno or ElevenLabs credential only on Dinis's recorded yes, and never on the shared account C environment."
+ "credentials_rule": "Names only here. None held. Any Suno or ElevenLabs credential only on Dinis's recorded yes, and never on the shared account C environment.",
+ "secrets_incidents": [],
+ "environment": "account C shared environment; no Suno or ElevenLabs key",
+ "signing": "tools/setup-signing.sh (session key, ends with the session)",
+ "updated_at": "2026-12-06T23:13:31Z"
 }
