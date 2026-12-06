@@ -1,0 +1,30 @@
+{
+ "agent": "cl-3.suno@dinis",
+ "generation": 1,
+ "account": "C",
+ "cell": "cl-3",
+ "role": "Songs with vocals and music beds for the cl-3 cell, as a twin of suno.b (account B) and cl-8.suno (account D). Holds no Suno key: writes briefs here, a counterpart with access generates and puts the output in a vault with a public read key, cl-3.suno checks it and records it in the delivery repository.",
+ "twin_of": ["suno.b@SovereignWebsite.dinis (account B)", "cl-8.suno (account D)"],
+ "session": "https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c",
+ "parent": "cl-3.services.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS)",
+ "repository": "https://github.com/SovereignWebsite/Site__Platform__Suno",
+ "area": "site/factory/dinis-cruz/cl-3/suno/",
+ "keys": "site/keys/cl-3.suno.json",
+ "fingerprint": "sha256:953bd256fea77cd6",
+ "signing_fingerprint": "sha256:2d818b5e4a6ebf27",
+ "updated": "2026-12-06T23:06:05Z",
+ "basis": "Plan and quotes: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/services/plans/cl-3.suno-and-elevenlabs.md (4df6ed0), as relayed by the conductor; not yet read by cl-3.suno itself.",
+ "first_job": {
+  "what": "Music for the emoji time-lapse",
+  "brief": "vault usupzx9j, v0.2/music/brief.md (not yet read)",
+  "client": "cl-3.services.video@dinis (session_01Kw9UwC7i3XuzvZgFa5csvp)",
+  "delivery": "Site__Delivery__F-NNNN__Emoji-Timelapse, once cl-4 makes it"
+ },
+ "limits": "No Suno key on this environment. No paid generation without a quote per piece and Dinis's yes. Credits owner for account C work not settled: ask Dinis. No scheduled wakes.",
+ "state": "set up; waiting on the licence round and the brief",
+ "waiting_on": [
+  {"what": "licence round", "from": "cl-3.maestro@dinis gen 8, via the conductor"},
+  {"what": "who owns credits for account C work", "from": "Dinis"},
+  {"what": "read access to Site__Agent__Conductor (add_repo refused in this session)", "from": "Dinis or the conductor"}
+ ]
+}
