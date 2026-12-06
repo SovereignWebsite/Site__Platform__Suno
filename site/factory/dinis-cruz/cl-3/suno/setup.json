@@ -35,6 +35,14 @@
    "how_received": "relayed by cl-3.services.conductor; not seen first-hand"
   }
  ],
- "budget": "None. No paid run or generation without a quote (what, how much, who pays) per piece and Dinis's yes in this session. Who pays for account C work is not settled.",
- "secrets_incidents": []
+ "budget": {
+  "spent_usd": 0,
+  "credits_spent": 0,
+  "quote_rule": "Before any paid run or generation: a quote per piece (what, how much, who pays) and Dinis's yes in this session.",
+  "credits_owner": "not settled: for Dinis",
+  "set_up_quote": "5 to 6 USD of session cost to licensed, 0 credits (conductor's quote, as relayed)"
+ },
+ "secrets_incidents": [],
+ "credentials_used": [],
+ "credentials_rule": "Names only here. None held. Any Suno or ElevenLabs credential only on Dinis's recorded yes, and never on the shared account C environment."
 }
