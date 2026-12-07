@@ -1,13 +1,13 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-07T04:50Z",
+ "read_at": "2026-12-07T04:58Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 465,
-  "left": 9535
+  "used": 495,
+  "left": 9505
  },
  "download_credits": {
   "left": 8
@@ -540,6 +540,18 @@
    "song_credits": 0,
    "download_credits": 1,
    "asked_by": "Dinis: \"yes download it and put it under the video with a fade\""
+  },
+  {
+   "when": "2026-12-07T04:55Z",
+   "what": "Factory City, version 5 (rock, about 1:04, syncopation)",
+   "song_credits": 10,
+   "asked_by": "Dinis: the songs about 1:04, more syncopation in the middle"
+  },
+  {
+   "when": "2026-12-07T04:56Z",
+   "what": "Factory City, version 6 (two generations: breakdown where the video slows, crash where it speeds up)",
+   "song_credits": 20,
+   "asked_by": "Dinis: the period near the end where the action slows down before speeding up again"
   }
  ],
  "limit_note": "No working limit: Dinis, 25 Nov, \"the point here is to use all the credits\". Downloads only for takes picked for release. From 28 Nov, Dinis: upload the liked songs and the best sung take of each other song to SoundCloud, so each SoundCloud song takes one download."

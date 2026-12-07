@@ -39,7 +39,8 @@
     "thinking": [
      "Watched the video as frames every 4 s. Its captions: 'Factory City. Every tower is an agent. Every spark is a commit it made. Real data, 27 Nov to 7 Dec 2026'; 'Pink comets are messages'; 'Mint arcs are handovers'; 'Ten days of the Factory building itself'; 'Tonight: F-0021, the Black Hat presentation' (account cl-4); '201 agent identities. Every step on the record, in git.' The counter reaches 7,205 commits.",
      "The lyric walks the same order, one caption per line, so the song explains the picture. Version 1 was capped at 66 s and both takes cut off the final shout; version 2 had no cap, an [End] tag and the code spelled out (F, zero, zero, two, one).",
-     "Dinis, 7 Dec: \"lyrics are great, but since this is blackhat, this needs a nice rock songs and vocals (nickleback or offspring style)\". Artist names are not put in Suno prompts, so the style describes them: 2000s post-grunge arena rock with 90s Californian punk drive, raspy male lead, gang-vocal chorus. Version 3 at 150 bpm blurred words (comments for comets, Black Cat); version 4 at 138 bpm asked for crisp diction, and its take A is clear on every word."
+     "Dinis, 7 Dec: \"lyrics are great, but since this is blackhat, this needs a nice rock songs and vocals (nickleback or offspring style)\". Artist names are not put in Suno prompts, so the style describes them: 2000s post-grunge arena rock with 90s Californian punk drive, raspy male lead, gang-vocal chorus. Version 3 at 150 bpm blurred words (comments for comets, Black Cat); version 4 at 138 bpm asked for crisp diction, and its take A is clear on every word.",
+     "Dinis, 7 Dec, after the video with a fade: \"only prob is the fade out, can you to create the songs with 1:04 (ish) length\", \"and maybe a but more syncopation in the middle\", \"and we have that period of close to the end of the video where the action slows down, before speding up again\". Frames every 2 s: the video is fast to about 38 s, slow and quiet on cl-4 from about 38 to 51 s, bursts again at about 52 s, and holds the closing card from about 58 s. Version 6 asks for that shape: syncopated stop-start verse 2, a quiet half-time breakdown for the F-0021 lines, a drum build, the band crashing back in, one final chord; no intro, no guitar solo, no length cap."
     ]
    },
    "versions": [
@@ -369,6 +370,219 @@
      ],
      "best": "00d52706-ee1f-42f8-935a-9cfdace8cce7",
      "result": "Take A is it: rock with every word clear, ends cleanly at 71 s (the video is 64 s: the last 7 s ring out past it, or the video holds its final card). Published. Not downloaded: waits for Dinis to name it."
+    },
+    {
+     "n": 5,
+     "made": "2026-12-07T04:55Z",
+     "label": "Rock, about 1:04, more syncopation",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "anthemic alternative rock, 2000s post-grunge arena rock with 90s Californian punk drive, starts straight away with the band, big distorted power chords, palm-muted verses, syncopated stop-start riffs and off-beat accents in the middle section, band hits and breaks around the vocal in the bridge, pounding drums, punchy bass, raspy male lead with crisp clear diction, shouted gang-vocal chorus, short song, ends on one big final chord, 142 bpm",
+      "negative_style": "synth, EDM, electronic, pop, ballad, rap, trap, autotune, female vocal, mumbled vocals, slurred words, long intro, long outro, guitar solo outro, fade out, theatrical musical",
+      "vocal_gender": "male",
+      "controls": {
+       "style_influence": 0.9,
+       "variety": 0
+      }
+     },
+     "style": "post-grunge and punk rock, 142 bpm",
+     "takes": [
+      {
+       "id": "021a4018-7ae9-429f-96dc-375984a8ed1c",
+       "duration_s": 74,
+       "suno_title": "Factory City (Black Hat rock)",
+       "cover": "https://cdn2.suno.ai/image_021a4018-7ae9-429f-96dc-375984a8ed1c.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 142.6,
+        "key": "G# major",
+        "lead": [
+         "raspy male vocal"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 5,
+        "melody": 4,
+        "mix_clean": 4,
+        "complete_song": true,
+        "summary": "Syncopated and clear, but 74 s long.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-07",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "bad33db0-108b-4300-b362-cac435ae14f8",
+       "duration_s": 66,
+       "suno_title": "Factory City (Black Hat rock)",
+       "cover": "https://cdn2.suno.ai/image_bad33db0-108b-4300-b362-cac435ae14f8.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 147.6,
+        "key": "D# major",
+        "lead": [
+         "raspy male vocal"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 5,
+        "complete_song": true,
+        "summary": "66 s with a ringing last chord, but little syncopation and no slow section.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-07",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": null,
+     "result": "Neither has the slow section Dinis then asked for. Filed in Not picked."
+    },
+    {
+     "n": 6,
+     "made": "2026-12-07T04:56Z",
+     "label": "Shaped to the video: breakdown and crash",
+     "model": "v6",
+     "credits": 20,
+     "prompt": {
+      "mode": "custom, with lyrics (two generations, four takes)",
+      "style": "anthemic alternative rock, 2000s post-grunge arena rock with 90s Californian punk drive, starts straight away with the band, syncopated stop-start riffs and off-beat accents, raspy male lead with crisp clear diction, shouted gang-vocal chorus, then a quiet half-time breakdown with clean muted guitar and soft vocal, a drum build, the full band crashing back in fast for the last chorus, ends on one big final chord, short song about one minute, 146 bpm",
+      "negative_style": "synth, EDM, electronic, pop, ballad, rap, trap, autotune, female vocal, mumbled vocals, slurred words, long intro, long outro, guitar solo, fade out, theatrical musical",
+      "vocal_gender": "male",
+      "controls": {
+       "style_influence": 0.9,
+       "variety": 0
+      }
+     },
+     "style": "post-grunge and punk rock with a half-time breakdown, 146 bpm",
+     "takes": [
+      {
+       "id": "886892f9-b741-47fe-9619-e3dceb006c60",
+       "duration_s": 103,
+       "suno_title": "Factory City (Black Hat rock)",
+       "cover": "https://cdn2.suno.ai/image_886892f9-b741-47fe-9619-e3dceb006c60.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": null,
+        "key": null,
+        "lead": [
+         "raspy male vocal"
+        ],
+        "style_match": null,
+        "lyrics_clear": null,
+        "melody": null,
+        "mix_clean": null,
+        "complete_song": true,
+        "summary": "103 s: far too long for the video; not listened to.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-07",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "3f827cbc-2e3f-44a0-aa55-e8cdd8284e9a",
+       "duration_s": 62,
+       "suno_title": "Factory City (Black Hat rock)",
+       "cover": "https://cdn2.suno.ai/image_3f827cbc-2e3f-44a0-aa55-e8cdd8284e9a.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 148,
+        "key": null,
+        "lead": [
+         "raspy male vocal"
+        ],
+        "style_match": 4,
+        "lyrics_clear": 4,
+        "melody": null,
+        "mix_clean": 4,
+        "complete_song": true,
+        "summary": "Breakdown at 36 s, crash at 50 s, ends at 62 s, but the code sounds like 'camp-0021'.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-07",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "d75b4adc-f9c6-44c9-8e26-72df64140875",
+       "duration_s": 67,
+       "suno_title": "Factory City (Black Hat rock)",
+       "cover": "https://cdn2.suno.ai/image_d75b4adc-f9c6-44c9-8e26-72df64140875.jpeg",
+       "side": "C",
+       "listen": {
+        "bpm": 145.4,
+        "key": null,
+        "lead": [
+         "raspy male vocal",
+         "gang vocals"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 5,
+        "melody": null,
+        "mix_clean": 5,
+        "complete_song": true,
+        "summary": "Verse 2 at 13 s, chorus 26 s, quiet half-time breakdown 38 s (where the video slows), band crashes back 49 s (video speeds up at about 52 s), shout 60 s, the last chord stops at about 64.5 s; every key word clear.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       }
+      },
+      {
+       "id": "3b70c4a0-9a2f-432d-b7dd-674f95b7a5cc",
+       "duration_s": 64,
+       "suno_title": "Factory City (Black Hat rock)",
+       "cover": "https://cdn2.suno.ai/image_3b70c4a0-9a2f-432d-b7dd-674f95b7a5cc.jpeg",
+       "side": "D",
+       "listen": {
+        "bpm": 146.6,
+        "key": null,
+        "lead": [
+         "raspy male vocal"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 5,
+        "melody": null,
+        "mix_clean": 5,
+        "complete_song": true,
+        "summary": "All clear, but the shape runs early: breakdown 36.5 s, crash 47.5 s, the last chord stops at 58 s. Kept private as the alternative.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       }
+      }
+     ],
+     "best": "d75b4adc-f9c6-44c9-8e26-72df64140875",
+     "result": "Take C fits the video's shape best and ends on its own chord at about 64.5 s. Published. Not downloaded until Dinis names it."
     }
    ]
   },
