@@ -1,13 +1,13 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-07T04:40Z",
+ "read_at": "2026-12-07T04:47Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 445,
-  "left": 9555
+  "used": 465,
+  "left": 9535
  },
  "download_credits": {
   "left": 9
@@ -521,6 +521,17 @@
   {
    "when": "2026-12-07T04:37Z",
    "what": "Factory City, version 2 (no cap)",
+   "song_credits": 10
+  },
+  {
+   "when": "2026-12-07T04:44Z",
+   "what": "Factory City, version 3 (rock, 150 bpm)",
+   "song_credits": 10,
+   "asked_by": "Dinis: a rock song for Black Hat"
+  },
+  {
+   "when": "2026-12-07T04:45Z",
+   "what": "Factory City, version 4 (rock, 138 bpm, clear diction)",
    "song_credits": 10
   }
  ],

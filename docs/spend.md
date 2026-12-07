@@ -151,3 +151,5 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-07 04:36 | audio-create x1 | Factory City v1 (for the Factory City video, capped at 66 s) | 10 | 9,565 | 9 | Dinis: a song for the Factory City video |
 | 2026-12-07 04:37 | audio-create x1 | Factory City v2 (no cap, clean end) | 10 | 9,555 | 9 | v1 cut off the final shout |
 | 2026-12-07 04:38 | audio-listen x4 | sections, timing, ending of four takes | 0 | 9,555 | 9 | to fit the 64 s video |
+| 2026-12-07 04:44 | audio-create x1 | Factory City v3 (rock for Black Hat, 150 bpm) | 10 | 9,545 | 9 | Dinis: "this needs a nice rock songs and vocals" |
+| 2026-12-07 04:45 | audio-create x1 | Factory City v4 (rock, 138 bpm, clear diction) | 10 | 9,535 | 9 | v3 blurred the words |

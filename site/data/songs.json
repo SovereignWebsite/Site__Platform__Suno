@@ -38,7 +38,8 @@
     "words": "can you take a look at this really cool video that one of the agentic teams has done, and can you create a cool suno song to go with this. I think for this one we can actually go with lyrics, but would be cool if the lyrics where also explaining what is going on",
     "thinking": [
      "Watched the video as frames every 4 s. Its captions: 'Factory City. Every tower is an agent. Every spark is a commit it made. Real data, 27 Nov to 7 Dec 2026'; 'Pink comets are messages'; 'Mint arcs are handovers'; 'Ten days of the Factory building itself'; 'Tonight: F-0021, the Black Hat presentation' (account cl-4); '201 agent identities. Every step on the record, in git.' The counter reaches 7,205 commits.",
-     "The lyric walks the same order, one caption per line, so the song explains the picture. Version 1 was capped at 66 s and both takes cut off the final shout; version 2 had no cap, an [End] tag and the code spelled out (F, zero, zero, two, one)."
+     "The lyric walks the same order, one caption per line, so the song explains the picture. Version 1 was capped at 66 s and both takes cut off the final shout; version 2 had no cap, an [End] tag and the code spelled out (F, zero, zero, two, one).",
+     "Dinis, 7 Dec: \"lyrics are great, but since this is blackhat, this needs a nice rock songs and vocals (nickleback or offspring style)\". Artist names are not put in Suno prompts, so the style describes them: 2000s post-grunge arena rock with 90s Californian punk drive, raspy male lead, gang-vocal chorus. Version 3 at 150 bpm blurred words (comments for comets, Black Cat); version 4 at 138 bpm asked for crisp diction, and its take A is clear on every word."
     ]
    },
    "versions": [
@@ -193,6 +194,167 @@
      ],
      "best": "c7e5ad9a-44f9-49d6-a400-1c9698059f54",
      "result": "Take B fits the video (66.8 s, clean end, every line sung). Published. Take A is the longer alternative (76 s), private. Neither downloaded: downloads wait for Dinis to name one."
+    },
+    {
+     "n": 3,
+     "made": "2026-12-07T04:44Z",
+     "label": "Rock for Black Hat",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "high-energy alternative rock, 2000s post-grunge arena rock meets 90s Californian punk rock, crunchy palm-muted distorted guitars, big power chords, driving punk drums, punchy bass, raspy gritty male lead vocal with attitude, shouted gang-vocal chorus, catchy anthem hook, short guitar solo, tight and fast, clean big ending, 150 bpm",
+      "negative_style": "synth, EDM, electronic, pop, ballad, rap, trap, autotune, female vocal, long intro, fade out, theatrical musical",
+      "vocal_gender": "male",
+      "controls": {
+       "style_influence": 0.9
+      }
+     },
+     "style": "post-grunge and punk rock, 150 bpm",
+     "takes": [
+      {
+       "id": "f596ee08-d228-4ae5-920b-9579e3b7a334",
+       "duration_s": 58,
+       "suno_title": "Factory City (Black Hat rock)",
+       "cover": "https://cdn2.suno.ai/image_f596ee08-d228-4ae5-920b-9579e3b7a334.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 157.1,
+        "key": "G# major",
+        "lead": [
+         "raspy male vocal",
+         "electric guitar"
+        ],
+        "style_match": 4,
+        "lyrics_clear": 3,
+        "melody": 4,
+        "mix_clean": 4,
+        "complete_song": true,
+        "summary": "High-energy rock, but 'comments' for comets and 'black cat' for Black Hat.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-07",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "d95ad5e3-f2d4-41c4-9ccf-fa674d208ba2",
+       "duration_s": 61,
+       "suno_title": "Factory City (Black Hat rock)",
+       "cover": "https://cdn2.suno.ai/image_d95ad5e3-f2d4-41c4-9ccf-fa674d208ba2.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 153.9,
+        "key": "C# major",
+        "lead": [
+         "raspy male vocal",
+         "gang vocals"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 3,
+        "melody": 4,
+        "mix_clean": 4,
+        "complete_song": false,
+        "summary": "Strong punk energy, but the code is blurred and the final shout cut off.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-07",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": null,
+     "result": "Too fast for the words. Not published; filed in Not picked."
+    },
+    {
+     "n": 4,
+     "made": "2026-12-07T04:45Z",
+     "label": "Rock, every word clear",
+     "model": "v6",
+     "credits": 10,
+     "prompt": {
+      "mode": "custom, with lyrics",
+      "style": "anthemic alternative rock, 2000s post-grunge arena rock with 90s Californian punk rock drive, big distorted power chords, palm-muted verses, pounding drums, punchy bass, raspy male lead vocal with crisp clear diction, every word understood, huge shouted gang-vocal chorus, short guitar solo, big clean ending on the last chord, 138 bpm",
+      "negative_style": "synth, EDM, electronic, pop, ballad, rap, trap, autotune, female vocal, mumbled vocals, slurred words, long intro, fade out, theatrical musical",
+      "vocal_gender": "male",
+      "controls": {
+       "style_influence": 0.9,
+       "variety": 0
+      }
+     },
+     "style": "post-grunge and punk rock, 138 bpm",
+     "takes": [
+      {
+       "id": "00d52706-ee1f-42f8-935a-9cfdace8cce7",
+       "duration_s": 71,
+       "suno_title": "Factory City (Black Hat rock)",
+       "cover": "https://cdn2.suno.ai/image_00d52706-ee1f-42f8-935a-9cfdace8cce7.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 138.5,
+        "key": "D# minor",
+        "lead": [
+         "raspy male vocal",
+         "gang vocals",
+         "distorted guitars"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 5,
+        "melody": 4,
+        "mix_clean": 5,
+        "complete_song": true,
+        "summary": "Anthemic post-grunge and punk rock, every section sung, 'comets', 'F, zero, zero, two, one' and 'Black Hat' clear; verse 2 at 18 s, chorus 34 s, bridge 48 s, shout 59 s, clean end at 71 s.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       }
+      },
+      {
+       "id": "115fa167-2d35-4e38-aabc-784b73739100",
+       "duration_s": 79,
+       "suno_title": "Factory City (Black Hat rock)",
+       "cover": "https://cdn2.suno.ai/image_115fa167-2d35-4e38-aabc-784b73739100.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 139.1,
+        "key": "A# major",
+        "lead": [
+         "raspy male vocal"
+        ],
+        "style_match": 5,
+        "lyrics_clear": 4,
+        "melody": 4,
+        "mix_clean": 5,
+        "complete_song": false,
+        "summary": "Punchy, but the F of the code blurs and verse 2 becomes a pre-chorus.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": []
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-07",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": "00d52706-ee1f-42f8-935a-9cfdace8cce7",
+     "result": "Take A is it: rock with every word clear, ends cleanly at 71 s (the video is 64 s: the last 7 s ring out past it, or the video holds its final card). Published. Not downloaded: waits for Dinis to name it."
     }
    ]
   },
