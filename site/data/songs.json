@@ -30,7 +30,7 @@
    "title": "Factory City",
    "about": "Cinematic electro-pop written for the Factory City video (64 s): every tower is an agent, every spark a commit, pink comets are messages between maestros, mint arcs are handovers; ten days, F-0021 the Black Hat presentation, 201 agent identities, every step in git.",
    "stage": "experiment",
-   "pick": "00d52706-ee1f-42f8-935a-9cfdace8cce7",
+   "pick": "d75b4adc-f9c6-44c9-8e26-72df64140875",
    "lyrics_by": "suno.b@SovereignWebsite.dinis",
    "series": "factory-city",
    "brief": {
@@ -554,6 +554,21 @@
         "stray_vocals": false,
         "stops": [],
         "sections": []
+       },
+       "downloaded": {
+        "on": "2026-12-07T05:02Z",
+        "by": "suno.b, at Dinis's word in its session (7 Dec: \"yes download it and put it under the video\")",
+        "format": "wav",
+        "for": "the Factory City video",
+        "source": "Suno audio-download",
+        "sha256": "91d8214fb1c0c59806f6ad1495c1cbdd2591d5b583f4e4a9f095e7792695cd16",
+        "bytes": 12839418
+       },
+       "video": {
+        "made": "2026-12-07T05:03Z",
+        "what": "laid under the Factory City video with ffmpeg: the song from 0 s, no fade; the video's last frame held 2.8 s so the last chord ends on its own (66.8 s in all); H.264 CRF 18, AAC 256k",
+        "sent_to": "Dinis, in suno.b's session",
+        "note": "the music is loud to about 66.4 s, near silent by 66.8 s"
        }
       },
       {
