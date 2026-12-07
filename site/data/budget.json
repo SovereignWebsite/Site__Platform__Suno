@@ -1,13 +1,13 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-04T22:19Z",
+ "read_at": "2026-12-07T04:40Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
  "song_credits": {
   "monthly_limit": 10000,
-  "used": 425,
-  "left": 9575
+  "used": 445,
+  "left": 9555
  },
  "download_credits": {
   "left": 9
@@ -511,6 +511,17 @@
    "song_credits": 0,
    "download_credits": 1,
    "asked_by": "Dinis: \"can you download that version of Colder Than London\""
+  },
+  {
+   "when": "2026-12-07T04:36Z",
+   "what": "Factory City, version 1 (capped at 66 s)",
+   "song_credits": 10,
+   "asked_by": "Dinis: a Suno song for the Factory City video, with lyrics explaining it"
+  },
+  {
+   "when": "2026-12-07T04:37Z",
+   "what": "Factory City, version 2 (no cap)",
+   "song_credits": 10
   }
  ],
  "limit_note": "No working limit: Dinis, 25 Nov, \"the point here is to use all the credits\". Downloads only for takes picked for release. From 28 Nov, Dinis: upload the liked songs and the best sung take of each other song to SoundCloud, so each SoundCloud song takes one download."
