@@ -161,3 +161,4 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-14 02:03 | audio-create x2 | The Agent Observatory v2 (112 bpm) | 20 | 9,465 | 7 | v1 ran 53 to 63 s, short of 70 to 80 |
 | 2026-12-14 02:04 | audio-listen x3 | sections, words, ending of three takes | 0 | 9,465 | 7 | to pick the take |
 | 2026-12-08 01:58 | audio-create x1, download x2 (not suno.b) | F-0028 Gold and Black (run 1), another session on the account | 10 | 9,455 | 5 | seen by suno.b on 14 Dec; not its spend |
+| 2026-12-14 02:10 | audio-download x1 (wav) | The Agent Observatory v2 take C, for b.social | 0 | 9,455 | 4 | Dinis: "yes download it" |

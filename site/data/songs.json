@@ -252,7 +252,17 @@
         "lead": [
          "female vocal"
         ]
-       }
+       },
+       "downloaded": {
+        "on": "2026-12-14T02:10Z",
+        "by": "suno.b, at Dinis's word in its session (14 Dec: \"yes download it ... is great\")",
+        "format": "wav",
+        "for": "b.social's Observatory video",
+        "source": "Suno audio-download",
+        "sha256": "7e89300ef1d6f45358d64281169c8df3fabc0b8534d455e50775090fb9399073",
+        "bytes": 13960698
+       },
+       "liked_by_dinis": "14 Dec: \"is great\""
       },
       {
        "id": "ebcc1f8b-fe67-45a5-a1e6-2fdd687008d7",

@@ -1,6 +1,6 @@
 {
  "about": "The Suno account's credits, read from Suno (account-usage) by suno.b. Song credits pay for generations (10 per generation of two takes, measured); download credits pay for full-quality downloads (1 each). Updated each time suno.b spends.",
- "read_at": "2026-12-14T02:07Z",
+ "read_at": "2026-12-14T02:10Z",
  "plan": "Premier Plan",
  "period": "month",
  "renews_on": "2026-12-28",
@@ -10,7 +10,7 @@
   "left": 9455
  },
  "download_credits": {
-  "left": 5
+  "left": 4
  },
  "cost": {
   "generation": 10,
@@ -576,6 +576,13 @@
    "what": "not suno.b: another session on this Suno account made one generation, F-0028 Gold and Black (run 1), a 35 s instrumental, and downloaded both takes; seen by suno.b on 14 Dec 02:06",
    "song_credits": 10,
    "download_credits": 2
+  },
+  {
+   "when": "2026-12-14T02:10Z",
+   "what": "1 download (wav): The Agent Observatory v2 take C, for b.social's video",
+   "song_credits": 0,
+   "download_credits": 1,
+   "asked_by": "Dinis: \"yes download it\""
   }
  ],
  "limit_note": "No working limit: Dinis, 25 Nov, \"the point here is to use all the credits\". Downloads only for takes picked for release. From 28 Nov, Dinis: upload the liked songs and the best sung take of each other song to SoundCloud, so each SoundCloud song takes one download."
