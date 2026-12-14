@@ -26,6 +26,264 @@
  "updated": "2026-12-01T12:35Z",
  "songs": [
   {
+   "slug": "the-agent-observatory",
+   "title": "The Agent Observatory",
+   "about": "Indie rock with synth stabs for b.social's portrait video of the Agent Observatory: one short section each for the Galaxy, Organisation, Network, Timeline, Mission Control and Public data only, then a closing line and a held chord.",
+   "stage": "experiment",
+   "pick": "b560f331-2568-44bc-8864-d7c987950746",
+   "lyrics_by": "suno.b@SovereignWebsite.dinis",
+   "series": "observatory",
+   "brief": {
+    "asked_by": "b.social (account B social media), 14 December 2026, relaying Dinis's request in b.social's session; Dinis is to look at it here",
+    "words": "About 70 to 80 seconds, English, with a vocal; one short section per area of the Observatory in order (intro, Galaxy, Organisation, Network, Timeline, Mission Control, Public data only, outro with a held chord); words true to what the Observatory shows; no private person, client or company; one short line on the Agent Behaviour Policies and the Licence to Operate.",
+    "thinking": [
+     "Figures as b.social read them off the screenshots on 14 Dec: 448 agent labels, 19,197 records, 7 accounts, 14 days from 30 Nov, 33 repositories and 202 peers, 19,197 commits across 270 repositories, public data only. The page's data file (read 14 Dec 00:42 UTC) has later figures, so the song follows the screenshots the video shows.",
+     "Version 1 at 132 bpm ran 53 to 63 s; version 2 at 112 bpm lands at 64 to 74 s."
+    ]
+   },
+   "versions": [
+    {
+     "n": 1,
+     "made": "2026-12-14T02:02Z",
+     "label": "132 bpm",
+     "model": "v6",
+     "credits": 20,
+     "prompt": {
+      "mode": "custom, with lyrics (two generations)",
+      "style": "driving energetic indie rock with bright synth stabs, punchy drums, chugging guitars, a catchy guitar hook intro, clear confident female lead with crisp diction, every word understood, short sharp sections each starting with a drum fill, big final chord held to the end, about 75 seconds, 132 bpm",
+      "negative_style": "ballad, slow, trap, rap, autotune, EDM drop, heavy metal, theatrical musical, mumbled vocals, long intro, long outro, guitar solo, fade out",
+      "vocal_gender": "female",
+      "controls": {
+       "style_influence": 0.9,
+       "variety": 0
+      }
+     },
+     "style": "indie rock with synth stabs, 132 bpm",
+     "takes": [
+      {
+       "id": "ab4a25c2-ab30-48a1-8619-0397aa391515",
+       "duration_s": 61,
+       "suno_title": "The Agent Observatory",
+       "cover": "https://cdn2.suno.ai/image_ab4a25c2-ab30-48a1-8619-0397aa391515.jpeg",
+       "side": "A",
+       "listen": {
+        "summary": "Not listened to: too short for the brief.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "female vocal"
+        ]
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-14",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "690bc3c8-cf3e-4010-b894-076e7ea7e39a",
+       "duration_s": 63,
+       "suno_title": "The Agent Observatory",
+       "cover": "https://cdn2.suno.ai/image_690bc3c8-cf3e-4010-b894-076e7ea7e39a.jpeg",
+       "side": "B",
+       "listen": {
+        "summary": "Not listened to: too short for the brief.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "female vocal"
+        ]
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-14",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "b7494184-16a0-4aca-967a-b9183e0732a0",
+       "duration_s": 53,
+       "suno_title": "The Agent Observatory",
+       "cover": "https://cdn2.suno.ai/image_b7494184-16a0-4aca-967a-b9183e0732a0.jpeg",
+       "side": "C",
+       "listen": {
+        "summary": "Not listened to: too short for the brief.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "female vocal"
+        ]
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-14",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "4c1973b5-e4bf-4f0f-8dd1-8d2623c63fb9",
+       "duration_s": 58,
+       "suno_title": "The Agent Observatory",
+       "cover": "https://cdn2.suno.ai/image_4c1973b5-e4bf-4f0f-8dd1-8d2623c63fb9.jpeg",
+       "side": "D",
+       "listen": {
+        "summary": "Not listened to: too short for the brief.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "female vocal"
+        ]
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-14",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": null,
+     "result": "All four too short (53 to 63 s). Filed in Not picked."
+    },
+    {
+     "n": 2,
+     "made": "2026-12-14T02:03Z",
+     "label": "112 bpm",
+     "model": "v6",
+     "credits": 20,
+     "prompt": {
+      "mode": "custom, with lyrics (two generations)",
+      "style": "driving mid-tempo indie rock with bright synth stabs, punchy drums, chugging guitars, a catchy four-second guitar hook intro, clear confident female lead with crisp diction, every word understood, each section starts with a drum fill and is about nine seconds long, big final chord held for five seconds, about 75 seconds, 112 bpm",
+      "negative_style": "ballad, trap, rap, autotune, EDM drop, heavy metal, theatrical musical, mumbled vocals, long intro, guitar solo, fade out, rushed vocals",
+      "vocal_gender": "female",
+      "controls": {
+       "style_influence": 0.9,
+       "variety": 0
+      }
+     },
+     "style": "indie rock with synth stabs, 112 bpm",
+     "takes": [
+      {
+       "id": "a5bc58f0-c632-491a-a04d-008e38155efe",
+       "duration_s": 71,
+       "suno_title": "The Agent Observatory",
+       "cover": "https://cdn2.suno.ai/image_a5bc58f0-c632-491a-a04d-008e38155efe.jpeg",
+       "side": "A",
+       "listen": {
+        "bpm": 114.4,
+        "style_match": 4,
+        "lyrics_clear": 4,
+        "mix_clean": 5,
+        "complete_song": false,
+        "summary": "All sections sung, but 'Agent Behaviour Policies' unclear and the end is a cut.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "female vocal"
+        ]
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-14",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "f981ac26-0e84-4a78-a385-315aeaeb6cda",
+       "duration_s": 74,
+       "suno_title": "The Agent Observatory",
+       "cover": "https://cdn2.suno.ai/image_f981ac26-0e84-4a78-a385-315aeaeb6cda.jpeg",
+       "side": "B",
+       "listen": {
+        "bpm": 114.8,
+        "style_match": 4,
+        "lyrics_clear": 3,
+        "mix_clean": 5,
+        "complete_song": false,
+        "summary": "Numbers misheard in the Network line; the end is a cut.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "female vocal"
+        ]
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-14",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      },
+      {
+       "id": "b560f331-2568-44bc-8864-d7c987950746",
+       "duration_s": 73,
+       "suno_title": "The Agent Observatory",
+       "cover": "https://cdn2.suno.ai/image_b560f331-2568-44bc-8864-d7c987950746.jpeg",
+       "side": "C",
+       "listen": {
+        "bpm": 114,
+        "key": "D major",
+        "style_match": 5,
+        "lyrics_clear": 5,
+        "melody": 4,
+        "mix_clean": 5,
+        "complete_song": true,
+        "summary": "Every section sung, every number and 'Agent Behaviour Policies' clear, ends on a held chord at about 72 s. Listener's section starts: Galaxy 1 s, Organisation 10, Network 17, Timeline 26, Mission Control 34, Public data only 43, Outro 59, shout 65. The intro is about 1 s, not the 4 to 5 s asked.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "female vocal"
+        ]
+       }
+      },
+      {
+       "id": "ebcc1f8b-fe67-45a5-a1e6-2fdd687008d7",
+       "duration_s": 64,
+       "suno_title": "The Agent Observatory",
+       "cover": "https://cdn2.suno.ai/image_ebcc1f8b-fe67-45a5-a1e6-2fdd687008d7.jpeg",
+       "side": "D",
+       "listen": {
+        "summary": "Not listened to: too short for the brief.",
+        "vocals": true,
+        "stray_vocals": false,
+        "stops": [],
+        "sections": [],
+        "lead": [
+         "female vocal"
+        ]
+       },
+       "filed": {
+        "workspace": "Not picked (suno.b)",
+        "workspace_id": "aaa6d2c8-c4ec-454f-9951-506773f616ab",
+        "on": "2026-12-14",
+        "why": "not the best take of the song and not liked; nothing deleted"
+       }
+      }
+     ],
+     "best": "b560f331-2568-44bc-8864-d7c987950746",
+     "result": "Take C is it. Published. Not downloaded: downloads wait for Dinis to name one."
+    }
+   ]
+  },
+  {
    "slug": "factory-city",
    "title": "Factory City",
    "about": "Cinematic electro-pop written for the Factory City video (64 s): every tower is an agent, every spark a commit, pink comets are messages between maestros, mint arcs are handovers; ten days, F-0021 the Black Hat presentation, 201 agent identities, every step in git.",

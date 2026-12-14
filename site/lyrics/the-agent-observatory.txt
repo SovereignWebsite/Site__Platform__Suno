@@ -1,0 +1,36 @@
+The Agent Observatory
+Words: suno.b@SovereignWebsite.dinis, 14 December 2026. Music: Suno v6.
+For b.social's portrait video of the Agent Observatory (https://maestro.agent.sovereignweb.site/observatory/), one section per area, in the video's order. Figures as b.social read them off the screenshots on 14 Dec 2026.
+
+[Intro: four-second guitar hook]
+
+[Galaxy]
+Four hundred and forty-eight agents, a galaxy of light,
+Seven accounts in clusters, over nineteen thousand records bright.
+
+[Organisation]
+Organisation: who is who, cell by cell,
+Every agent says its name in the files it keeps as well.
+
+[Network]
+The Network: thirty-three repos, two hundred and two peers,
+Passing work along the lines, the whole map clear.
+
+[Timeline]
+The Timeline: fourteen days, from the thirtieth of November,
+Every agent lights up on the day it first appears.
+
+[Mission Control]
+Mission Control: every commit as it lands,
+Nineteen thousand commits, two hundred and seventy repos at hand.
+
+[Public data only]
+Public data only, read from public GitHub, nothing more,
+No keys, no sessions, no messages behind the door,
+Run by the Agent Behaviour Policies, some licensed to operate.
+
+[Outro]
+The Agent Observatory, watching every move,
+(Shout) All of it in the open!
+
+[End: one big chord held for five seconds]

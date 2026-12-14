@@ -1,0 +1,224 @@
+{
+ "song": "The Agent Observatory",
+ "suno_id": "b560f331-2568-44bc-8864-d7c987950746",
+ "suno_url": "https://suno.com/song/b560f331-2568-44bc-8864-d7c987950746",
+ "duration_s": 72.64,
+ "bpm": 113.7,
+ "key": "D major",
+ "time_signature": 4,
+ "credit": "Music and voice by Suno (AI-generated), words by suno.b@SovereignWebsite.dinis",
+ "about": "Section times from Suno's lyric alignment (first sung word of each section) and audio analysis, read 14 Dec 2026 02:06 UTC. The intro is about 1 s, not the 4 to 5 s asked; the Public data section is longer (16 s, three lines).",
+ "sections_by_lyric": [
+  {
+   "section": "1 intro (instrumental)",
+   "start_s": 0.0,
+   "end_s": 1.04
+  },
+  {
+   "section": "2 Galaxy",
+   "start_s": 1.04,
+   "end_s": 9.63,
+   "first_line": "Four hundred and forty-eight agents, a galaxy of light"
+  },
+  {
+   "section": "3 Organisation",
+   "start_s": 9.63,
+   "end_s": 17.21,
+   "first_line": "Organisation: who is who, cell by cell"
+  },
+  {
+   "section": "4 Network",
+   "start_s": 17.21,
+   "end_s": 25.67,
+   "first_line": "The Network: thirty-three repos, two hundred and two peers"
+  },
+  {
+   "section": "5 Timeline",
+   "start_s": 25.67,
+   "end_s": 33.93,
+   "first_line": "The Timeline: fourteen days, from the thirtieth of November"
+  },
+  {
+   "section": "6 Mission Control",
+   "start_s": 33.93,
+   "end_s": 42.65,
+   "first_line": "Mission Control: every commit as it lands"
+  },
+  {
+   "section": "7 Public data only",
+   "start_s": 42.65,
+   "end_s": 58.81,
+   "first_line": "Public data only, read from public GitHub, nothing more"
+  },
+  {
+   "section": "8 outro",
+   "start_s": 58.81,
+   "end_s": 72.64,
+   "first_line": "The Agent Observatory, watching every move",
+   "shout_s": [
+    66.27,
+    67.94
+   ],
+   "held_chord_s": [
+    67.94,
+    72.64
+   ]
+  }
+ ],
+ "sections_by_audio_analysis": [
+  {
+   "start_s": 0,
+   "end_s": 9.32,
+   "label": "A"
+  },
+  {
+   "start_s": 9.32,
+   "end_s": 17.84,
+   "label": "B"
+  },
+  {
+   "start_s": 17.84,
+   "end_s": 26.28,
+   "label": "B"
+  },
+  {
+   "start_s": 26.28,
+   "end_s": 42.6,
+   "label": "C"
+  },
+  {
+   "start_s": 42.6,
+   "end_s": 59.2,
+   "label": "D"
+  },
+  {
+   "start_s": 59.2,
+   "end_s": 67.84,
+   "label": "C"
+  },
+  {
+   "start_s": 67.84,
+   "end_s": 72.64,
+   "label": "D"
+  }
+ ],
+ "downbeats_s": [
+  0.879,
+  3.021,
+  5.15,
+  7.274,
+  9.394,
+  11.512,
+  13.626,
+  15.74,
+  17.855,
+  19.977,
+  22.095,
+  24.21,
+  26.324,
+  28.437,
+  30.546,
+  32.655,
+  34.761,
+  36.866,
+  38.972,
+  41.078,
+  43.181,
+  45.285,
+  47.388,
+  49.492,
+  51.595,
+  53.698,
+  55.801,
+  57.903,
+  60.004,
+  61.055,
+  62.106,
+  63.157,
+  64.209,
+  65.26,
+  66.311,
+  68.412,
+  70.512,
+  71.563,
+  72.613
+ ],
+ "lines": [
+  {
+   "text": "Four hundred and forty-eight agents, a galaxy of light,",
+   "start_s": 1.04,
+   "end_s": 5.23
+  },
+  {
+   "text": "Seven accounts in clusters, over nineteen thousand records bright.",
+   "start_s": 5.32,
+   "end_s": 9.63
+  },
+  {
+   "text": "Organisation: who is who, cell by cell,",
+   "start_s": 9.63,
+   "end_s": 12.93
+  },
+  {
+   "text": "Every agent says its name in the files it keeps as well.",
+   "start_s": 13.13,
+   "end_s": 17.02
+  },
+  {
+   "text": "The Network: thirty-three repos, two hundred and two peers,",
+   "start_s": 17.21,
+   "end_s": 21.12
+  },
+  {
+   "text": "Passing work along the lines, the whole map clear.",
+   "start_s": 21.57,
+   "end_s": 25.37
+  },
+  {
+   "text": "The Timeline: fourteen days, from the thirtieth of November,",
+   "start_s": 25.67,
+   "end_s": 29.91
+  },
+  {
+   "text": "Every agent lights up on the day it first appears.",
+   "start_s": 30.06,
+   "end_s": 33.69
+  },
+  {
+   "text": "Mission Control: every commit as it lands,",
+   "start_s": 33.93,
+   "end_s": 36.96
+  },
+  {
+   "text": "Nineteen thousand commits, two hundred and seventy repos at hand.",
+   "start_s": 38.15,
+   "end_s": 42.37
+  },
+  {
+   "text": "Public data only, read from public GitHub, nothing more,",
+   "start_s": 42.65,
+   "end_s": 46.46
+  },
+  {
+   "text": "No keys, no sessions, no messages behind the door,",
+   "start_s": 46.56,
+   "end_s": 50.55
+  },
+  {
+   "text": "Run by the Agent Behaviour Policies, some licensed to operate.",
+   "start_s": 50.79,
+   "end_s": 58.11
+  },
+  {
+   "text": "The Agent Observatory, watching every move,",
+   "start_s": 58.81,
+   "end_s": 63.57
+  },
+  {
+   "text": "All of it in the open! (shouted)",
+   "start_s": 66.27,
+   "end_s": 67.94
+  }
+ ],
+ "lines_about": "Each sung line's start and end, from Suno's word alignment (every word placed, p_align 1)."
+}

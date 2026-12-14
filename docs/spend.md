@@ -157,3 +157,7 @@ Measured: one generation (two takes) costs 10 song credits. Publishing, listing 
 | 2026-12-07 04:55 | audio-create x1 | Factory City v5 (rock, about 1:04, syncopation) | 10 | 9,525 | 8 | Dinis: no fade, 1:04, more syncopation |
 | 2026-12-07 04:56 | audio-create x2 | Factory City v6 (breakdown and crash shaped to the video) | 20 | 9,505 | 8 | Dinis: the slow part near the end of the video |
 | 2026-12-07 05:02 | audio-download x1 (wav) | Factory City (Black Hat rock) v6 take C, for the video | 0 | 9,505 | 7 | Dinis: "yes download it and put it under the video" |
+| 2026-12-14 02:02 | audio-create x2 | The Agent Observatory v1 (132 bpm) | 20 | 9,485 | 7 | b.social relaying Dinis: a song for the Observatory video |
+| 2026-12-14 02:03 | audio-create x2 | The Agent Observatory v2 (112 bpm) | 20 | 9,465 | 7 | v1 ran 53 to 63 s, short of 70 to 80 |
+| 2026-12-14 02:04 | audio-listen x3 | sections, words, ending of three takes | 0 | 9,465 | 7 | to pick the take |
+| 2026-12-08 01:58 | audio-create x1, download x2 (not suno.b) | F-0028 Gold and Black (run 1), another session on the account | 10 | 9,455 | 5 | seen by suno.b on 14 Dec; not its spend |
