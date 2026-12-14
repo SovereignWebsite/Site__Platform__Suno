@@ -262,7 +262,13 @@
         "sha256": "7e89300ef1d6f45358d64281169c8df3fabc0b8534d455e50775090fb9399073",
         "bytes": 13960698
        },
-       "liked_by_dinis": "14 Dec: \"is great\""
+       "liked_by_dinis": "14 Dec: \"is great\"",
+       "soundcloud": {
+        "status": "sent to soundcloud.b, waiting for the upload",
+        "asked_by": "Dinis, 14 Dec in suno.b's session: \"put the Observatory song on SoundCloud too\"",
+        "sha256_of_suno_b_wav": "7e89300ef1d6f45358d64281169c8df3fabc0b8534d455e50775090fb9399073",
+        "episode": "standalone"
+       }
       },
       {
        "id": "ebcc1f8b-fe67-45a5-a1e6-2fdd687008d7",
