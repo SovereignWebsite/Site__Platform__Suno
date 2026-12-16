@@ -848,6 +848,13 @@
         "what": "laid under the Factory City video with ffmpeg: the song from 0 s, no fade; the video's last frame held 2.8 s so the last chord ends on its own (66.8 s in all); H.264 CRF 18, AAC 256k",
         "sent_to": "Dinis, in suno.b's session",
         "note": "the music is loud to about 66.4 s, near silent by 66.8 s"
+       },
+       "soundcloud": {
+        "status": "sent to soundcloud.b, waiting for the upload",
+        "asked_by": "Dinis, 16 Dec in suno.b's session: \"put the Factory City rock song on SoundCloud too\"",
+        "sha256_of_suno_b_wav": "91d8214fb1c0c59806f6ad1495c1cbdd2591d5b583f4e4a9f095e7792695cd16",
+        "episode": "standalone",
+        "note": "a fresh Suno link for a take already downloaded spent no download credit (count stayed at 4)"
        }
       },
       {
