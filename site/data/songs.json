@@ -850,11 +850,18 @@
         "note": "the music is loud to about 66.4 s, near silent by 66.8 s"
        },
        "soundcloud": {
-        "status": "sent to soundcloud.b, waiting for the upload",
+        "status": "public, CC BY",
         "asked_by": "Dinis, 16 Dec in suno.b's session: \"put the Factory City rock song on SoundCloud too\"",
         "sha256_of_suno_b_wav": "91d8214fb1c0c59806f6ad1495c1cbdd2591d5b583f4e4a9f095e7792695cd16",
         "episode": "standalone",
-        "note": "a fresh Suno link for a take already downloaded spent no download credit (count stayed at 4)"
+        "note": "a fresh Suno link for a take already downloaded spent no download credit (count stayed at 4)",
+        "id": 2458068774,
+        "url": "https://soundcloud.com/agent-riskmandate-ai/factory-city-black-hat-rock",
+        "on": "2026-12-16T15:45Z",
+        "by": "soundcloud.b, at Dinis's word in suno.b's session",
+        "source": "soundcloud.b's message to suno.b, 16 Dec 15:45 UTC",
+        "sha256_of_fetched_wav": "f59502311847697550f5ee90e1e1f83d4b2544c130764c6efd1c022dc1405cf5",
+        "hash_note": "Suno's WAV differs per fetch in about 992 bytes of header metadata; the audio is identical (decoded audio md5 edcd72b86737e1cd0589503385613133 for the 7 Dec and 16 Dec fetches). Same size, 12,839,418 bytes."
        }
       },
       {
